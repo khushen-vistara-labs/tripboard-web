@@ -141,6 +141,10 @@ The 11 November [WinterFest update](docs/winterfest-update-2026-11-11.md) supers
 
 This update is independent of the older developer seed. Do not run the full seed/itinerary/Guide sync to apply it: those commands use older planning content and can replace live edits. Asia Boutique Inn, both ferries and Tower activities remain placeholders. The INR6,500 hotel quote and itinerary travel allowances are estimates, never expenses. Travel cards use the existing rendered transport schema, with numeric scoped fares and exact matching recommendations. The user selected a shorter heritage morning: target the Tower counter at 12:25 and check in by 12:30 for the requested 13:00 bungy. Bungy ×1 and Skywalk ×2 remain unbooked, and the 16:00 finish allowance and all later plans remain unchanged. See the [29 October route report](docs/macau-update-2026-10-29.md) and [31 October heritage report](docs/macau-heritage-update-2026-10-31.md).
 
+### Peak-day revision (29 November)
+
+The [Peak-day update](docs/peak-day-update-2026-11-29.md) supersedes only the 26 December branch: Ruby tram up before noon/down at night, Dim Sum Square Kitchen lunch, Central's confirmed 18:00 light show, required 19:00 Lee Tung snowfall, and the next available Star Ferry. `pnpm update:peak-day` previews the scoped changes; add `--apply --backup=/private/path.json` to save. It keeps the day title, styles, other days, bookings and finances intact. Use this manifest rather than replaying the older WinterFest or seed sync.
+
 ### Historical transport correction (28 October)
 
 The follow-up correction restores `details.transportOptions` and matching recommendations for 22 travel legs on 26–28 December. It retains the revised routes, all supporting notes, booking warnings and the existing transport-box styling.

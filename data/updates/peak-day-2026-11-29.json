@@ -1,0 +1,828 @@
+{
+  "tripId": "73c7883d-cff1-4abd-a0b0-ec8a5a543e1f",
+  "timezone": "Asia/Hong_Kong",
+  "changes": [
+    {
+      "table": "places",
+      "id": "4d5d6bf1-4766-4ee6-85f2-a2e43f276859",
+      "label": "Dim Sum Square Kitchen — December 26 lunch",
+      "match": {
+        "name": "Dim Sum Square Kitchen",
+        "address": "LG/F, Tern Centre Tower 2, 78 Jervois Street, Sheung Wan"
+      },
+      "values": {
+        "name": "Dim Sum Square Kitchen",
+        "address": "LG/F, Tern Centre Tower 2, 78 Jervois Street, Sheung Wan",
+        "neighbourhood": "Sheung Wan",
+        "category": "Dim Sum",
+        "opening_hours_notes": "Listed daily 10:00–22:00; 26 Dec public-holiday operation not confirmed. Call +852 3521 0868 before travel.",
+        "notes": "For two: har gow, siu mai, spring-roll rice roll, crispy BBQ pork buns and tea; add lotus-leaf sticky rice with chicken only if hungry. No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear. https://www.openrice.com/en/hongkong/r-dim-sum-square-kitchen-sheung-wan-guangdong-dim-sum-r669336",
+        "priority": "MUST",
+        "expected_duration_minutes": 75,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dim%20Sum%20Square%20Kitchen%20LG%2FF%2C%20Tern%20Centre%20Tower%202%2C%2078%20Jervois%20Street%2C%20Sheung%20Wan"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "913fff9f-75a0-478e-b74b-3663e8abe27f",
+      "label": "Peak Tram up",
+      "values": {
+        "description": "Ruby priority tram uphill before noon; save the return ride for tonight.",
+        "transport_instructions": "Use the Ruby priority access at Garden Road for the morning uphill ride; keep the same return ticket for the night descent after a road ascent. For harbour/city views, prefer the RIGHT side when facing uphill, if seats are available.",
+        "estimated_cost": 684,
+        "details": {
+          "booking": "required",
+          "weather": "First Peak visit is daylight / Lugard Road; Sky Terrace 428 is optional.",
+          "crowdNote": "Ruby gives priority access, not immediate boarding or a reserved seat. The 07:30 target can slip; retain queue allowance and keep the first ride before noon.",
+          "quickNote": "Planned product: Peak Tram Ruby Special return + one Sky Terrace 428 entry. Right side facing uphill for harbour/city views. No Ruby booking/voucher is linked in the trip yet; check the actual ticket.",
+          "fareForTwo": "About HK$684/two for the whole return package, counted once here.",
+          "recommended": "Peak Tram — Ruby priority",
+          "farePerPerson": "Ruby Special reference about HK$342/adult for the package; recheck checkout price.",
+          "transportOptions": [
+            {
+              "name": "Peak Tram — Ruby priority",
+              "route": "Garden Road Lower Terminus → The Peak; return tram downhill tonight.",
+              "approxDurationMinutes": 15,
+              "approxCost": "About HK$342/adult · HK$684/two, whole return package",
+              "notes": "Prefer right side facing uphill; seats and immediate boarding are not guaranteed."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "costStatus": "Planning allowance, not a recorded payment or confirmed booking.",
+          "planningAssumption": "Operator terms: first ride before 12:00 noon; both tram rides and any included Terrace admission on 26 Dec. Return has no specific timeslot restriction; current last tram 23:00. Confirm the actual Ruby voucher terms.",
+          "operatingHours": "Peak Tram 07:30–23:00 daily; recheck holiday notices."
+        }
+      },
+      "before": {
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "ea92a4511cf172e485ab20f155013920f28774eedac62863da4774be8ae7c0bc",
+        "estimated_cost": "3f9807cb9ae9fb6c30942af6139909d27753a5e03fe5a5c6e93b014f5b17366f",
+        "details": "9a8802f2ea1aaba35c9f1ced69e3105de7e5b78bb7ce6ac9d5d105d469a0b19f"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c6b01b51-78a7-4070-9315-e66cee089e64",
+      "label": "Victoria Peak and Lugard Road",
+      "values": {
+        "details": {
+          "crowdNote": "Keep this efficient; the second Peak visit tonight is for skyline lights.",
+          "quickNote": "Keep the daylight Lugard Road / Peak Circle walk. If the Ruby package includes one Sky Terrace 428 entry, save it for tonight; no Terrace re-entry is assumed."
+        }
+      },
+      "before": {
+        "details": "f7e91ee8121c4ddfb99943456332435834702850063762451501fe89434a87fc"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e5defb6a-e0a6-4e5f-a3e3-b1e1e3e30d74",
+      "label": "Bus 15 down from The Peak",
+      "values": {
+        "transport_instructions": "Board Central-bound Citybus 15 at The Peak bus terminus. Alight at WAH YAN COLLEGE HONG KONG, Queen’s Road East (stop 002487), before the bus continues west to Central. The separate next block covers the Happy Valley transfer.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Wah%20Yan%20College%20Hong%20Kong%20Citybus%20stop%20Queen's%20Road%20East",
+        "details": {
+          "crowdNote": "Allow about 35–50 min including a possible wait and holiday traffic. A long queue can use the snack buffer; taxi directly to Cheung Hing if necessary.",
+          "fareForTwo": "HK$26/two; onward walk is free.",
+          "recommended": "Bus 15",
+          "farePerPerson": "Citybus 15 HK$13 adult full fare.",
+          "transportOptions": [
+            {
+              "name": "Bus 15",
+              "route": "The Peak terminus → Stubbs Road → Wah Yan College Hong Kong, Queen’s Road East; alight before Central.",
+              "approxDurationMinutes": 50,
+              "approxCost": "HK$13/adult · HK$26/two",
+              "notes": "35–50 min estimated with waiting; Happy Valley walk is the next row."
+            },
+            {
+              "name": "Taxi",
+              "route": "Peak Galleria taxi rank → Cheung Hing, 9–11 Yik Yam Street, Happy Valley; omit the next walking transfer.",
+              "approxDurationMinutes": 35,
+              "approxCost": "HK$100–160/car, estimate",
+              "notes": "About 25–40 min including pickup; use only if the bus queue/traffic makes sense."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "quickNote": "Leave the bus in Wan Chai for Happy Valley; keep the unused Ruby downhill ride for tonight.",
+          "timingType": "TARGET"
+        }
+      },
+      "before": {
+        "transport_instructions": "3b2f1fd1b7c9a727b3ad2be53be39c70f057f36650f12cac2178d4b22267c13e",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "2656639bbbd0a214e782656f144bca974b45edd3e786dd52424f59764969cdd3"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "8113c676-b150-419a-9cd2-62772006700f",
+      "label": "Transfer to Happy Valley",
+      "values": {
+        "planned_end_time": "10:55:00",
+        "expected_duration_minutes": 30,
+        "transport_instructions": "From Wah Yan College stop walk back east along Queen’s Road East to Morrison Hill Road, then follow Wong Nai Chung Road beside the racecourse and Sing Woo Road to Yik Yam Street. Allow 25–30 min including crossings to Cheung Hing, G/F 9–11 Yik Yam Street. No journey to Central is needed.",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Wah%20Yan%20College%20Hong%20Kong%20bus%20stop%20Queen's%20Road%20East&destination=Cheung%20Hing%20Coffee%20Shop%209-11%20Yik%20Yam%20Street%20Happy%20Valley&travelmode=walking",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "details": {
+          "timingType": "TARGET",
+          "recommended": "Walk",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "Wah Yan College stop → Morrison Hill Road → Wong Nai Chung Road → Sing Woo Road → Yik Yam Street → Cheung Hing.",
+              "approxDurationMinutes": 30,
+              "approxCost": "HK$0",
+              "notes": "25–30 min estimated; allow crossings and follow walking navigation."
+            },
+            {
+              "name": "Taxi",
+              "route": "Legal pickup near Wah Yan College → Cheung Hing, 9–11 Yik Yam Street.",
+              "approxDurationMinutes": 20,
+              "approxCost": "HK$40–65/car, estimate",
+              "notes": "About 15–25 min with pickup; useful for rain/tiredness. Replaces the walk."
+            }
+          ],
+          "quickNote": "A 30-min walking transfer replaces the vague 15-min connection. Use the signed pedestrian route at crossings.",
+          "farePerPerson": "Walk HK$0.",
+          "fareForTwo": "Walk HK$0.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_end_time": "d5c3289b5ef64afc60eac1a486d5ec9405a8797fcf5b8900fe53c9755db033b4",
+        "expected_duration_minutes": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+        "transport_instructions": "9051dd2e8e0622257662c2a7ad347752858ff6f0292d0a411706a46a7890cd41",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost_currency": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "441ea024394bed47a9534c4fdcca90439b05ce83ffb03d8d687bbfdd58421007"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6491b580-d1a3-415a-acd5-726e13863abd",
+      "label": "Cheung Hing — light bun and tea stop",
+      "values": {
+        "planned_start_time": "10:55:00",
+        "expected_duration_minutes": 30,
+        "transport_instructions": "Share a pineapple bun and egg tart, with Hong Kong milk tea. Keep it a light snack so there is room for the 12:25 Dim Sum Square Kitchen lunch; no full breakfast order.",
+        "details": {
+          "quickNote": "Order pineapple bun, egg tart and Hong Kong milk tea; share the food.",
+          "dietaryNote": "No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+          "crowdNote": "30-min target including ordering; use takeaway or reduce the snack if queues are long."
+        }
+      },
+      "before": {
+        "planned_start_time": "d5c3289b5ef64afc60eac1a486d5ec9405a8797fcf5b8900fe53c9755db033b4",
+        "expected_duration_minutes": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c",
+        "transport_instructions": "fa9e48abed8005b82ccc1ced789a548909fa4492e986299c6eda130c35a387c2",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c290eaa5-8227-44c9-a584-770e548089ea",
+      "label": "Happy Valley → Sheung Wan by Ding Ding",
+      "values": {
+        "transport_instructions": "From the Happy Valley tram terminus take a westbound Ding Ding towards Kennedy Town serving Sheung Wan; confirm the destination before boarding. Alight near Western Market / Sheung Wan. If no through westbound car, change at Canal Road West; the following 15-min block covers the Jervois Street walk.",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Happy%20Valley%20Tram%20Terminus&destination=Western%20Market%20Sheung%20Wan&travelmode=transit",
+        "details": {
+          "crowdNote": "Allow the full 11:25–12:25 travel/walk window; lunch stays 12:25–13:40.",
+          "timingType": "TARGET",
+          "recommended": "Ding Ding to Sheung Wan",
+          "transportOptions": [
+            {
+              "name": "Ding Ding to Sheung Wan",
+              "route": "Happy Valley terminus → westbound tram towards Kennedy Town → Sheung Wan / Western Market area.",
+              "approxDurationMinutes": 45,
+              "approxCost": "HK$3.30/adult · HK$6.60/two per ride",
+              "notes": "45-min ride target plus next 15-min walk. If a change at Canal Road West is needed, budget a second tram fare; traffic can use lunch queue slack."
+            },
+            {
+              "name": "MTR + walk",
+              "route": "Happy Valley → walk to Causeway Bay MTR → Island line towards Kennedy Town → Sheung Wan Exit A2 → Jervois Street.",
+              "approxDurationMinutes": 55,
+              "approxCost": "MTR fare to recheck; Octopus",
+              "notes": "45–60 min door to door, estimate; go straight to the restaurant and omit the separate walking row if needed."
+            },
+            {
+              "name": "Taxi",
+              "route": "Happy Valley → Dim Sum Square Kitchen, 78 Jervois Street, Sheung Wan.",
+              "approxDurationMinutes": 40,
+              "approxCost": "Metered fare; confirm locally",
+              "notes": "About 30–45 min with pickup/traffic; replaces tram and the separate walk."
+            }
+          ]
+        }
+      },
+      "before": {
+        "transport_instructions": "4671044370f3c6e42eb2ab1bed045428aea6dbf0fb17a1098b2e7335792e021b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "5e6c25bc77079eba3a54d625deeffc23a8e34f83681f3a8eab40af7bd7c79a11"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e19cb408-f37f-54b8-956c-5d238064612f",
+      "label": "Walk to Luk On Kui",
+      "values": {
+        "title": "Walk to Dim Sum Square Kitchen",
+        "place_id": "4d5d6bf1-4766-4ee6-85f2-a2e43f276859",
+        "transport_instructions": "From the actual Sheung Wan / Western Market tram stop walk to LG/F, Tern Centre Tower 2, 78 Jervois Street. Allow 10–15 min for crossings and finding the lower-ground entrance; Sheung Wan MTR Exit A2 is nearby.",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Western%20Market%20Sheung%20Wan&destination=Dim%20Sum%20Square%20Kitchen%2078%20Jervois%20Street&travelmode=walking",
+        "details": {
+          "timingType": "TARGET",
+          "recommended": "Walk",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "Sheung Wan / Western Market tram stop → Jervois Street → Dim Sum Square Kitchen, LG/F, Tern Centre Tower 2.",
+              "approxDurationMinutes": 15,
+              "approxCost": "HK$0",
+              "notes": "Allow crossings and finding the entrance; no old Des Voeux Road West lunch detour."
+            }
+          ]
+        }
+      },
+      "before": {
+        "title": "77704a726b11ad177c4fcaaba99c967b25734946b64c0fa4ca5bfc54bd3777f2",
+        "place_id": "50a55ff67740c0126e742a6d7e29314c074da7ad1b3cf4c1c50ea26b6c486e5b",
+        "transport_instructions": "e5daaf9af88758caa415231b9458c1a73f425a186d897382fe174139aea63caf",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "c933146e1108b7e6fff030790029de0bf68bc278143e66d5499c54c91f15c387"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "86650a0d-0e3e-488e-aaf4-14e35cbbd83e",
+      "label": "Luk On Kui old-school dim sum",
+      "values": {
+        "title": "Dim Sum Square Kitchen dim sum",
+        "place_id": "4d5d6bf1-4766-4ee6-85f2-a2e43f276859",
+        "transport_instructions": "Main dim sum lunch for two: har gow, siu mai, spring-roll rice roll, crispy BBQ pork buns and tea. Add lotus-leaf sticky rice with chicken only if still hungry. Keep the earlier Cheung Hing snack shared and light.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Dim%20Sum%20Square%20Kitchen%20LG%2FF%2C%20Tern%20Centre%20Tower%202%2C%2078%20Jervois%20Street%2C%20Sheung%20Wan",
+        "details": {
+          "crowdNote": "12:25–13:40 slot retained, including queue/order time. Recheck holiday service and arrive on time.",
+          "quickNote": "LG/F, Tern Centre Tower 2, 78 Jervois Street, Sheung Wan. Start with four shared dim sum dishes and tea.",
+          "timingType": "TARGET",
+          "dietaryNote": "No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+          "operatingHours": "Listed Mon–Sun 10:00–22:00; Boxing Day service is not confirmed. Call +852 3521 0868.",
+          "hoursStatus": "Address and regular hours checked 29 Nov; holiday operation needs direct confirmation."
+        }
+      },
+      "before": {
+        "title": "57a0ce1cb1db8b2156a6ce27e1985258d9d54cdbebeae3680e7256869ef8d988",
+        "place_id": "50a55ff67740c0126e742a6d7e29314c074da7ad1b3cf4c1c50ea26b6c486e5b",
+        "transport_instructions": "70c0ecba54d1b0e19e07b212864409eb33d80e1c22eca0517304362636af616d",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "b000c60ea10b5ac2e49bc30f23fda2daee0a25274e2d5cebf863c57d2dd0c76b"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "d7fa560f-22da-4383-b00b-5e15b4942de6",
+      "label": "Walk Luk On Kui → Man Mo Temple",
+      "values": {
+        "title": "Walk Dim Sum Square Kitchen → Man Mo Temple",
+        "transport_instructions": "Walk uphill from 78 Jervois Street via Hillier Street / the pedestrian streets towards Hollywood Road and Man Mo Temple, 124–126 Hollywood Road. Keep 20 min for slopes, steps and crossings.",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Dim%20Sum%20Square%20Kitchen%2078%20Jervois%20Street&destination=Man%20Mo%20Temple%20124-126%20Hollywood%20Road&travelmode=walking",
+        "details": {
+          "timingType": "TARGET",
+          "recommended": "Walk",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "78 Jervois Street → uphill pedestrian streets → Man Mo Temple, 124–126 Hollywood Road.",
+              "approxDurationMinutes": 20,
+              "approxCost": "HK$0",
+              "notes": "15–20 min estimated, with slopes/steps and crossings."
+            },
+            {
+              "name": "Taxi",
+              "route": "Legal pickup near 78 Jervois Street → permitted Man Mo Temple drop-off.",
+              "approxDurationMinutes": 20,
+              "approxCost": "Metered fare; confirm locally",
+              "notes": "Rain/mobility alternative; pickup and the final walk may offset time saved."
+            }
+          ]
+        }
+      },
+      "before": {
+        "title": "7dd8864144c5e1bfbbfe6e93ab34c0483087272d97ee0590ba16166bf1230e81",
+        "transport_instructions": "66254aa09b1c76db550d6f9e70d80e4b8800901e28dc5b96cdeeb2e80945c025",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "f3bdfa787156790cfbefbcf1e6fcdb43014c3246e97736e9b027439efc441551"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2ceda501-9931-4897-b8e9-2fb43fa9d352",
+      "label": "Central festive atmosphere / harbourfront and rest buffer",
+      "values": {
+        "planned_end_time": "17:00:00",
+        "expected_duration_minutes": 105,
+        "transport_instructions": "Keep this as food/rest slack. Optional only if hungry and holiday opening is confirmed: use up to 75–90 min for Central ↔ Wan Chai MTR, walks and ONE shared char siu or roast-pork portion at Joy Hing, G/F 265–267 Hennessy Road. Ask for fatty or half-fat char siu if available. Return to Central by 17:00; skip if closed, queueing or tired.",
+        "details": {
+          "timingType": "BUFFER",
+          "quickNote": "Joy Hing is optional within this buffer, not another fixed full meal. Confirm +852 2519 6639 before leaving Central; holiday listings conflict.",
+          "foodNearby": [
+            "Optional Joy Hing: one shared char siu or roast-pork portion; fatty/half-fat char siu if available."
+          ],
+          "dietaryNote": "No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+          "fallback": "Rest/eat lightly in Central if Joy Hing is closed or would consume the WinterFest margin.",
+          "planningAssumption": "Optional loop: Central → Island line towards Chai Wan → Wan Chai, food-side exit/walk to Hennessy Road; reverse towards Kennedy Town to Central. Allow 20–30 min each way plus 20–30 min ordering/eating; HK$5.90/adult per MTR ride reference (HK$23.60/two return), food extra. Keep queues under 10 min."
+        }
+      },
+      "before": {
+        "planned_end_time": "c46e3eade6c7673886392b7628850de33cec785195d43d485646f237fa9e4962",
+        "expected_duration_minutes": "38d66d9692ac590000a91b03a88da1c88d51fab2b78f63171f553ecc551a0c6f",
+        "transport_instructions": "8ce5c49e99c20d4e5c00e4d8b5bebb8f4a7d0d106d1c28bebee3afcc3e71b6b0",
+        "details": "8a4b032e5a902bf5321d7af7ebffce68b022455e8dedef133b14f43b244eea11"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2d70a3e5-9b47-4e0f-ac77-d08f82be01c8",
+      "label": "Walk Central → Statue Square Gardens",
+      "values": {
+        "planned_start_time": "17:00:00",
+        "planned_end_time": "17:20:00",
+        "details": {
+          "timingType": "TARGET",
+          "recommended": "Walk",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "notes": "Allow crossings and holiday crowds; follow on-site access controls.",
+              "route": "Central / City Hall area → North and South Statue Square Gardens (Central Exit K).",
+              "approxCost": "HK$0",
+              "approxDurationMinutes": 20
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "quickNote": "Arrive around 17:20 to browse before the 18:00 light show; this is earlier than the previous plan."
+        }
+      },
+      "before": {
+        "planned_start_time": "c46e3eade6c7673886392b7628850de33cec785195d43d485646f237fa9e4962",
+        "planned_end_time": "497e5b31af015828d0651fcad24ce560c98976be42ca883f27424beacb575c25",
+        "details": "c43b7da8f6facc252db8a62c66ebb0caf90a099dbe18c266ab9cf45790c292b3"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "f6bb5a2f-03dc-4a2b-98f9-b004c55f48e0",
+      "label": "Statue Square Gardens WinterFest",
+      "values": {
+        "planned_start_time": "17:20:00",
+        "planned_end_time": "18:20:00",
+        "expected_duration_minutes": 60,
+        "description": "Christmas Town/tree and market, then the 18:00 light show before Wan Chai.",
+        "transport_instructions": "Browse Christmas Town, the tree and Christmas Market from about 17:20. Find a viewing spot at South Statue Square by 17:45–17:50 for the 18:00 light show; depart after the show, around 18:15–18:20, for Wan Chai. Allow holiday entry/exit crowds.",
+        "details": {
+          "booking": "not-required",
+          "fallback": "If entry/crowds delay browsing, shorten market time first. Do not wait for the 18:30 cycle at the expense of 19:00 snowfall.",
+          "quickNote": "18:00 projection target; leave by about 18:20 to protect the required 19:00 Lee Tung snowfall.",
+          "timingType": "TARGET",
+          "recommended": "Walk",
+          "operatingHours": "26 Dec: Christmas Town 11:00–01:30 on 27 Dec; tree lights from 18:00. Market Sat/Sun/public holidays 12:00–22:00. Light show from 18:00 every 30 min, extended to 01:00 on 27 Dec.",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "North/South Statue Square Gardens Christmas Town and market → South Statue Square viewing area.",
+              "approxDurationMinutes": 10,
+              "approxCost": "HK$0",
+              "notes": "Walking is within this visit; reach a viewing spot 10–15 min early."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "eventStatus": "HKTB current page checked 29 Nov confirms market hours and 18:00 light-show start; recheck crowd-control notices."
+        }
+      },
+      "before": {
+        "planned_start_time": "497e5b31af015828d0651fcad24ce560c98976be42ca883f27424beacb575c25",
+        "planned_end_time": "8c01967ba47ae2adceab408d872307674a51c299bb210f449238c0062ade03e6",
+        "expected_duration_minutes": "1253e9373e781b7500266caa55150e08e210bc8cd8cc70d89985e3600155e860",
+        "description": "cfe139d1fd23db848797b1646e49528f2ecacb93d97ea976bb7ff351ce9da69a",
+        "transport_instructions": "e678308290fcf40b297483afcda312df40b67dacb9f463236fa1c0960af3a2eb",
+        "details": "36e29dfc03684b894d1753c190da803e3b6146ff18fea67bc8e21e2ee87934c9"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7632f1f4-f14f-4b47-a39a-cfdc7ec9a957",
+      "label": "Central → Lee Tung Avenue",
+      "values": {
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "date": "2026-12-26",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "estimated_cost_currency": "HKD",
+        "title": "Central → Lee Tung Avenue",
+        "item_type": "transport",
+        "sequence": 121,
+        "place_id": "55f33bf1-001e-4d37-9b5a-574538b9ee62",
+        "planned_start_time": "18:20:00",
+        "planned_end_time": "18:50:00",
+        "expected_duration_minutes": 30,
+        "recommended_departure_time": "18:20:00",
+        "estimated_cost": 11.8,
+        "transport_instructions": "After the 18:00 light show, walk 5–10 min to Central MTR. Take the Island line towards Chai Wan, via Admiralty to Wan Chai, then Exit D for Lee Tung Avenue. Allow train wait, station passages and Christmas crowds; target arrival by 18:50, before 19:00 snowfall.",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Statue%20Square%20Central&destination=Lee%20Tung%20Avenue%20Wan%20Chai&travelmode=transit",
+        "details": {
+          "timingType": "TARGET",
+          "recommended": "MTR + walk",
+          "farePerPerson": "HK$5.90/adult reference; recheck.",
+          "fareForTwo": "HK$11.80/two.",
+          "crowdNote": "30-min door-to-door block: walking/station access 10–15 min, wait/train about 10 min, exit/crowds 5–10 min. Leave promptly after the 18:00 show.",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "route": "Statue Square → Central MTR → Island line towards Chai Wan → Wan Chai Exit D → Lee Tung Avenue.",
+              "approxDurationMinutes": 30,
+              "approxCost": "HK$5.90/adult · HK$11.80/two",
+              "notes": "25–35 min estimated including walks, waiting and crowd buffer."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "3b114702-cb01-4187-9e2a-3d58bdf3165f",
+      "label": "Lee Tung Avenue Christmas lights + Let It Snow!",
+      "values": {
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "date": "2026-12-26",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "estimated_cost_currency": "HKD",
+        "title": "Lee Tung Avenue Christmas lights + Let It Snow!",
+        "item_type": "attraction",
+        "sequence": 122,
+        "place_id": "55f33bf1-001e-4d37-9b5a-574538b9ee62",
+        "planned_start_time": "18:50:00",
+        "planned_end_time": "19:15:00",
+        "expected_duration_minutes": 25,
+        "estimated_cost": 0,
+        "transport_instructions": "Required stop: be along Lee Tung Avenue before the 19:00 “Let It Snow!” session, about 10 min. Use the early arrival for lights/photos and allow 5 min to exit after snowfall before walking to the Peak-bound bus.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Lee%20Tung%20Avenue%20Wan%20Chai",
+        "details": {
+          "booking": "not-required",
+          "timingType": "FIXED",
+          "scheduleSensitive": true,
+          "quickNote": "19:00 snowfall target; this is part of the route, followed by the night Peak.",
+          "operatingHours": "26 Dec listing: 19:00, 19:30, 20:00, 20:30 and 21:00; about 10 min/session. Festive lights from 17:00, extended to midnight on 24–26 Dec.",
+          "eventStatus": "Current Starry Presents event listing includes 26 Dec. Recheck Lee Tung Avenue organiser notices for changes/weather cancellations.",
+          "crowdNote": "Arrive about 10 min early; follow street access controls.",
+          "fallback": "If the 19:00 session is missed, take 19:30 and shift the Peak/return targets about 30 min. Keep 30–45 min of night views; leave the viewpoint earlier if the tram queue grows. Later snow sessions need a fresh return-time check.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "36ed3473-77fd-4241-937c-9ab561ff20cf",
+      "label": "Statue Square → Victoria Peak",
+      "values": {
+        "title": "Lee Tung Avenue → Victoria Peak",
+        "planned_start_time": "19:15:00",
+        "planned_end_time": "20:20:00",
+        "expected_duration_minutes": 65,
+        "recommended_departure_time": "19:15:00",
+        "description": "Citybus 15 from nearby Amoy Street; avoids a return to Central after snowfall.",
+        "estimated_cost": 26,
+        "transport_instructions": "After snowfall walk about 5–10 min to the Peak-bound AMOY STREET stop on Queen’s Road East (002481). Board Citybus 15 signed The Peak, not a Central-bound bus across the road. Allow 10–20 min waiting, about 30–40 min uphill and a short viewpoint walk; target Peak arrival around 20:20.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Amoy%20Street%20Queen's%20Road%20East%20Citybus%2015%20stop",
+        "details": {
+          "fallback": "If Bus 15 has a long wait, use a legal taxi pickup if roads are moving. Central/Hong Kong Station for GMB1 remains an alternative, not the default Wan Chai route.",
+          "crowdNote": "Allow 55–70 min door to door; check Citybus live arrivals. If the first bus is full, allow for the next; shorten views slightly if delayed.",
+          "fareForTwo": "Recommended Bus 15 HK$26/two. Minibus alternative about HK$35.40/two including Wan Chai→Central MTR.",
+          "timingType": "TARGET",
+          "recommended": "Citybus 15",
+          "farePerPerson": "Citybus 15 HK$13/adult; Green Minibus 1 HK$11.80/adult plus MTR to Central.",
+          "transportOptions": [
+            {
+              "name": "Citybus 15",
+              "route": "Lee Tung Avenue → 5–10 min walk to Amoy Street, Queen’s Road East, stop 002481 → Bus 15 signed The Peak → Peak Galleria/viewpoint.",
+              "approxDurationMinutes": 65,
+              "approxCost": "HK$13/adult · HK$26/two",
+              "notes": "55–70 min estimated including walk/wait; best default from Wan Chai."
+            },
+            {
+              "name": "MTR + Green Minibus 1",
+              "route": "Wan Chai → Island line towards Kennedy Town → Central → walk through Hong Kong Station to IFC PTI → GMB1 to The Peak.",
+              "approxDurationMinutes": 75,
+              "approxCost": "HK$5.90 MTR + HK$11.80 GMB/adult · HK$35.40/two",
+              "notes": "65–85 min door to door estimated. Minibus ride 25–30 min; fewer seats can mean waiting for the next. Returns to Hong Kong Station/IFC, not the pier."
+            },
+            {
+              "name": "Taxi",
+              "route": "Legal Wan Chai pickup near Lee Tung Avenue → Peak Galleria.",
+              "approxDurationMinutes": 40,
+              "approxCost": "HK$100–160/car, estimate",
+              "notes": "About 30–50 min with pickup/traffic and viewpoint walk; alternative only."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "quickNote": "Bus 15 boards close to Lee Tung and saves the Central backtrack. Both road journey times and holiday waits are estimates.",
+          "planningAssumption": "Bus 15: scenic double-decker via Central/Wan Chai, about 45–50 min for the full Central–Peak run in ordinary conditions, HK$13; reaches the Central ferry-pier area. Green Minibus 1: more direct, about 25–30 min ride, HK$11.80; fewer seats, may need the next vehicle. Its Central terminus is Hong Kong Station/IFC, then a 10–15 min pier walk.",
+          "operatingHours": "Bus 15 published Central departures about 06:15–00:15; Peak departures on public holidays about 07:00–01:00. GMB1 from Hong Kong Station 06:20–00:00 daily; Peak→Central on public holidays 07:00–00:00. Recheck Citybus/TD holiday notices."
+        }
+      },
+      "before": {
+        "title": "3a1f070b8d966b82b688d9711066aacb3d5c5b3dd6e8799d701e8f37bc86362b",
+        "planned_start_time": "8c01967ba47ae2adceab408d872307674a51c299bb210f449238c0062ade03e6",
+        "planned_end_time": "522acfb99bfc5e5ea7078f3e77aee3f71c7a057e5990181ddbe88f57c29e1014",
+        "expected_duration_minutes": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc",
+        "recommended_departure_time": "8c01967ba47ae2adceab408d872307674a51c299bb210f449238c0062ade03e6",
+        "description": "f122a7ab55a28ce9d4fdc3c14a24213feab656be4f80b5bbb91502c706ac5fd3",
+        "estimated_cost": "60ec5676a742460b583659aa5b80a1ede14e60675582a79a34a52301ca12ba60",
+        "transport_instructions": "e2714f9fc000bf55ef006d791b138d9f964628b378d1363a381faaead6e97bb7",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "714c393cd849c475b77088e71840855375a00624eb12e675cefb521b6f70e9ac"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "cd2b3af7-0a07-46ac-a91b-3b4e4ad1b17f",
+      "label": "Victoria Peak night skyline",
+      "values": {
+        "planned_start_time": "20:20:00",
+        "planned_end_time": "21:05:00",
+        "expected_duration_minutes": 45,
+        "transport_instructions": "Allow about 45 min for night harbour/city views. Use free Peak Galleria / Lion’s Pavilion viewpoints, or the Ruby-included Sky Terrace 428 only if that single admission is still unused and access is practical. Then walk to the upper tram terminus for the saved return ride.",
+        "details": {
+          "fallback": "If using 19:30 snowfall, move this visit about 30 min later. Keep 30–45 min of views, then prioritise the Ruby return before the current 23:00 last tram.",
+          "crowdNote": "Avoid a full Lugard Road walk in the dark. Use the nearest clear viewpoint; shorten viewing if the tram access queue builds.",
+          "quickNote": "Night Peak stays after required Lee Tung snowfall. Save any included single Terrace entry for this visit; no extra admission or tram fare is assumed.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "operatingHours": "Sky Terrace currently closes 22:00; confirm last entry/current hours. Peak Tram currently ends 23:00."
+        }
+      },
+      "before": {
+        "planned_start_time": "522acfb99bfc5e5ea7078f3e77aee3f71c7a057e5990181ddbe88f57c29e1014",
+        "planned_end_time": "a01461605c95f6924293e95945f79cb2f9ba703ad1b93b1c43487e9b7e511310",
+        "expected_duration_minutes": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+        "transport_instructions": "f9be66fd2727476fa9c1107f57983cfceed47d9809d86b94791822d504968af0",
+        "details": "266e39c3be129df70bff7ad3745d0319e5a7dffb6f65f00a43d08a736c4e3441"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e06d6033-026b-4356-ba81-cd634d7990d9",
+      "label": "Victoria Peak → Central Pier 7",
+      "values": {
+        "planned_start_time": "21:05:00",
+        "planned_end_time": "22:10:00",
+        "expected_duration_minutes": 65,
+        "estimated_cost": 0,
+        "transport_instructions": "Walk to the Peak Tram Upper Terminus and use the saved Ruby return ticket downhill. Prefer the LEFT side when facing downhill for harbour/city views, if seats are available. At Garden Road Lower Terminus walk about 20–25 min via Central’s signed pedestrian routes to Central Pier 7; allow about 65 min overall with tram access/queue and ride.",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&destination=Central%20Pier%207&travelmode=walking",
+        "details": {
+          "fallback": "If the tram is suspended/unavailable, Citybus 15 to the Central ferry-pier area (about 55–75 min with wait/walk; HK$13/adult), or GMB1 to Hong Kong Station then 10–15 min walk (45–60 min; HK$11.80/adult). If ferry service has ended or pier access is too late, use Central MTR towards Tsuen Wan → Yau Ma Tei Exit C → hotel.",
+          "timingType": "TARGET",
+          "recommended": "Peak Tram — Ruby return + walk",
+          "transportOptions": [
+            {
+              "name": "Peak Tram — Ruby return + walk",
+              "route": "Peak Tram Upper Terminus → Garden Road Lower Terminus → 20–25 min walk to Central Pier 7.",
+              "approxDurationMinutes": 65,
+              "approxCost": "HK$0 extra; return included in Ruby package",
+              "notes": "55–75 min estimated overall. Prefer left side facing downhill if seats are available; no guaranteed boarding time."
+            },
+            {
+              "name": "Citybus 15 — tram fallback",
+              "route": "The Peak bus terminus → Central Ferry Piers / Star Ferry stop → Pier 7.",
+              "approxDurationMinutes": 65,
+              "approxCost": "HK$13/adult · HK$26/two",
+              "notes": "55–75 min estimated including waits/traffic and final walk; use if tram unavailable."
+            },
+            {
+              "name": "Green Minibus 1 — tram fallback",
+              "route": "The Peak terminus → Hong Kong Station/IFC PTI → 10–15 min walk to Pier 7.",
+              "approxDurationMinutes": 55,
+              "approxCost": "HK$11.80/adult · HK$23.60/two",
+              "notes": "45–60 min estimated; limited seats may mean another vehicle. Does not end at the pier."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "quickNote": "Left side facing downhill for harbour/city views; seating is a preference. The return fare is already included in the morning Ruby package.",
+          "farePerPerson": "HK$0 additional with the valid unused Ruby return; pier walk free.",
+          "fareForTwo": "HK$0 additional; do not count the return package twice.",
+          "planningAssumption": "65-min target includes about 5–10 min viewpoint/terminus access, 20–30 min queue allowance, 7–10 min tram and 20–25 min pier walk. Allow more on Boxing Day; Ruby is not immediate boarding.",
+          "crowdNote": "Join the Ruby return access around 21:05; use the operator’s current boarding instructions. If timing slips, take the next ferry rather than rush."
+        }
+      },
+      "before": {
+        "planned_start_time": "a01461605c95f6924293e95945f79cb2f9ba703ad1b93b1c43487e9b7e511310",
+        "planned_end_time": "d3d77bb4c2dc6eff99e269c5e16205736dc31e057f6512f2b48dccaf4f6e96c6",
+        "expected_duration_minutes": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+        "estimated_cost": "60ec5676a742460b583659aa5b80a1ede14e60675582a79a34a52301ca12ba60",
+        "transport_instructions": "30bb6791b7a85c15e1bad32bbad70f2b785249548c7e7b2a5aedb911b225f0a6",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "65bd7f8842a3dc30a5025d11f508fda0538130be5f6ce3a3367406f4145a1c60"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c546b175-ed05-4988-8895-aad39bebf95c",
+      "label": "Star Ferry Central → Tsim Sha Tsui",
+      "values": {
+        "planned_start_time": "22:10:00",
+        "planned_end_time": "22:40:00",
+        "recommended_departure_time": null,
+        "description": "Take the next available sailing from Central Pier 7; displayed times are a flexible allowance.",
+        "transport_instructions": "At Central Pier 7 take the NEXT AVAILABLE Star Ferry to Tsim Sha Tsui. The displayed 22:10–22:40 block is only a planning allowance, not a sailing deadline. Crossing about 9 min; allow queue/boarding time. Current Saturday/public-holiday departures are roughly every 6–8 min until 22:40, then every 10–12 min until the listed 23:30 last sailing; recheck closer to travel.",
+        "details": {
+          "fallback": "If ferry service has ended, pier access is too late or staff advise no suitable departure, walk to Central MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → hotel. This replaces the ferry and following TST transfer.",
+          "fareForTwo": "HK$13 upper deck; or HK$11.20 lower.",
+          "recommended": "Star Ferry",
+          "farePerPerson": "Star Ferry upper deck HK$6.50 on 26 Dec public holiday.",
+          "transportOptions": [
+            {
+              "name": "Star Ferry",
+              "route": "Central Pier 7 → next available Tsim Sha Tsui sailing.",
+              "approxDurationMinutes": 30,
+              "approxCost": "Upper HK$6.50/adult · HK$13/two; lower HK$5.60/adult · HK$11.20/two",
+              "notes": "20–30 min queue/boarding/crossing allowance; about 9 min on the water. No fixed sailing target."
+            },
+            {
+              "name": "MTR directly to hotel",
+              "route": "Central Pier area → Central MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → hotel.",
+              "approxDurationMinutes": 40,
+              "approxCost": "HK$13.20/adult · HK$26.40/two",
+              "notes": "35–45 min estimated; use if the ferry has ended or pier arrival is too late. Replaces both ferry and TST hotel leg."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "timingType": "FLEXIBLE",
+          "quickNote": "No fixed 22:05 sailing to catch. Reach Pier 7 after the tram/pier walk and use the next available ferry.",
+          "operatingHours": "Central→TST Sat/Sun/public holidays: 07:25–22:40 every 6–8 min; 22:40–23:30 every 10–12 min. Listed last Central departure 23:30; recheck Boxing Day timetable/controls."
+        }
+      },
+      "before": {
+        "planned_start_time": "d3d77bb4c2dc6eff99e269c5e16205736dc31e057f6512f2b48dccaf4f6e96c6",
+        "planned_end_time": "2aea9dbabcaf3676a8136e2674ed32eaeac5b644f8b6b6e92ae154407eca98a1",
+        "recommended_departure_time": "d3d77bb4c2dc6eff99e269c5e16205736dc31e057f6512f2b48dccaf4f6e96c6",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "914d007bae062add6df60ab2308c9dcb51424c8a6f1178d8244d27611cc6d3c5",
+        "details": "ec7872821e4427ce4bff50fccb0842b6c75cd06f469a3352f5f8a3dba4394275"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "491b6094-d214-44bc-a03a-623f8dfc3455",
+      "label": "Tsim Sha Tsui → hotel / supper if needed",
+      "values": {
+        "planned_start_time": "22:40:00",
+        "planned_end_time": "23:20:00",
+        "details": {
+          "fallback": "This block follows the actual ferry arrival and shifts with it. Skip it if returning directly from Central by MTR; take supper only if hungry.",
+          "recommended": "MTR + walk",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "notes": "30–40 min including pier/station/hotel walks and train wait.",
+              "route": "TST pier → Tsim Sha Tsui MTR → Yau Ma Tei Exit C → 6 Arthur Street.",
+              "approxCost": "HK$4.90/adult · HK$9.80/two",
+              "approxDurationMinutes": 40
+            },
+            {
+              "name": "Walk",
+              "notes": "40–50 min, more tiring after the long day.",
+              "route": "TST pier → Nathan Road / Jordan → Man Ming Lane / Arthur Street → hotel.",
+              "approxCost": "HK$0",
+              "approxDurationMinutes": 45
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "timingType": "FLEXIBLE"
+        }
+      },
+      "before": {
+        "planned_start_time": "2aea9dbabcaf3676a8136e2674ed32eaeac5b644f8b6b6e92ae154407eca98a1",
+        "planned_end_time": "0e97494c51b4027bed232847227c0e50c70b864586799a492f4a797cab9c69cd",
+        "details": "b30e74d9749befdc4b8119792bf2e55f77bd3e1123619737595001442d01031b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "7bfd49dc-dd93-4f1a-8b3a-89a85c48b510",
+      "label": "Try old-school dim sum",
+      "values": {
+        "description": "26 Dec 12:25–13:40 Dim Sum Square Kitchen, LG/F, Tern Centre Tower 2, 78 Jervois Street, Sheung Wan. Listed 10:00–22:00 daily; call +852 3521 0868 to confirm public-holiday service. Share har gow, siu mai, spring-roll rice roll, crispy BBQ pork buns and tea; sticky rice with chicken only if hungry. No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+        "linked_place_id": "4d5d6bf1-4766-4ee6-85f2-a2e43f276859",
+        "recommended_place": "Dim Sum Square Kitchen"
+      },
+      "before": {
+        "description": "11e468a4d748f1b066b56781861e42786f1c82f06e6933489be2702f9f22ddd2",
+        "linked_place_id": "50a55ff67740c0126e742a6d7e29314c074da7ad1b3cf4c1c50ea26b6c486e5b",
+        "recommended_place": "ee7eb99c8fd03cc9873c9e42621ad7dbdeb4fb67722060f2053a457e25176fb0"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "a38accff-9d96-581d-b413-52dfd3d9984e",
+      "label": "Recheck Luk On Kui Boxing Day dim sum lunch service",
+      "values": {
+        "title": "Recheck Dim Sum Square Kitchen Boxing Day lunch service",
+        "description": "26 Dec 12:25–13:40 Dim Sum Square Kitchen, LG/F, Tern Centre Tower 2, 78 Jervois Street, Sheung Wan. Listed 10:00–22:00 daily; call +852 3521 0868 to confirm public-holiday service. Share har gow, siu mai, spring-roll rice roll, crispy BBQ pork buns and tea; sticky rice with chicken only if hungry. No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+        "linked_place_id": "4d5d6bf1-4766-4ee6-85f2-a2e43f276859"
+      },
+      "before": {
+        "title": "781f09f2917e58fb34ccea9425de1609de69252ca107896e59d5148aed7b4c8f",
+        "description": "aac8214d6db3fa95191918fe75edc16e441c536e1b65b277eeae65a365ce0b11",
+        "linked_place_id": "50a55ff67740c0126e742a6d7e29314c074da7ad1b3cf4c1c50ea26b6c486e5b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "3b01357e-ca07-44e1-af0c-98a72879008e",
+      "label": "Prebook early Peak Tram if advance booking is available",
+      "values": {
+        "description": "Check the actual 26 Dec Ruby Special return product/voucher: morning uphill before 12:00, saved downhill ride tonight, both rides and any single Terrace entry on the same date. Priority access is not immediate boarding or a reserved seat. No Ruby booking is linked in the trip yet."
+      },
+      "before": {
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "652cd79d-0eae-4807-b752-29ca7601505f",
+      "label": "Recheck Boxing Day evening alternatives and WinterFest access",
+      "values": {
+        "title": "Recheck Boxing Day WinterFest, required snowfall and return transport",
+        "description": "Keep Central WinterFest 17:20–18:20 with the 18:00 projection; market Saturday/public-holiday listing 12:00–22:00. Required Lee Tung 19:00 snowfall (~10 min), listed backups 19:30/20:00/20:30/21:00. Recheck organiser updates/weather and crowd access, Bus 15 Amoy Street stop, Ruby night return and next-available Star Ferry timetable.",
+        "notes": "Central → required Lee Tung snowfall → road ascent to night Peak → Ruby tram downhill → next available Star Ferry. Confirm Dim Sum Square holiday service; Joy Hing optional only if open."
+      },
+      "before": {
+        "title": "e9f44d2393cd867e83bfb15adc0166c34fe065f8782c5e3d46c07723a2e62ac3",
+        "description": "38cf86828026c56b34c95487661c9398dbd566c80c2f8ed90ead8ca3a045fa76",
+        "notes": "440f227d993d271d491b2c71c3524d4aad21cd86c9e30f9054faa1ad53eb5915"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "ec4c6adc-a8e0-4ef8-a7a8-63241cdebc22",
+      "label": "Recheck Boxing Day Peak queues and traffic",
+      "values": {
+        "description": "26 Dec is a public holiday. Check Peak Tram/road traffic and access controls. Ruby sequence: tram uphill before noon, Bus 15 down to Wan Chai for Happy Valley, Bus 15 uphill after Lee Tung snowfall, saved Ruby tram downhill at night. Prefer right side facing uphill and left side facing downhill, subject to seats; allow queues even with priority."
+      },
+      "before": {
+        "description": "1184d99e1714695f65c5d9a6af26a2b223cabc45dacd51eb159addbfa49bbd01"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "7438f85f-c9f8-4bc5-a995-8c22c5c534bd",
+      "label": "WinterFest — three evenings and rechecks",
+      "values": {
+        "body": "25 Dec: walk from Hankow Road via Christmas waterfront to the Cultural Centre Viewing Deck by 19:00. The Stars of Christmas Concert at Clock Tower/Cultural Centre, then Northern Lights at Museum of Art/Space Museum; free outdoor viewing and walking. Our 19:00–20:20 block is a visit target, not confirmed individual show times. Published 25 Dec window 19:00–01:00 on 26 Dec. Dinner about 20:30; if SIM pickup is late, dinner first and projections afterward. Both TST displays suspended 31 Dec; partial suspension 28–30 Dec.\n26 Dec: Statue Square Christmas Town/tree/market 17:20–18:20, 18:00 light show (every 30 min; HKTB now lists 18:00 start). Market Sat/Sun/public holidays 12:00–22:00. Walk/MTR Central→Wan Chai Exit D 18:20–18:50; required Lee Tung 19:00 snowfall, about 10 min (other listed sessions 19:30/20:00/20:30/21:00; recheck organiser/weather). From 19:15 walk to Peak-bound Bus 15 at Amoy Street, Queen’s Road East; allow 65 min including wait, road climb and viewpoint walk. Night Peak 20:20–21:05, then saved Ruby return tram downhill and 20–25 min walk to Central Pier 7. Next available Star Ferry to TST, with flexible 22:10–22:40 allowance; no fixed sailing deadline. MTR directly to Yau Ma Tei if ferry ended/pier too late.\n1 Jan: Monster Building in daylight, westbound MTR to Causeway Bay, shared cheap snacks about 18:00, Elf Village on Lan Fong/Pak Sha Road 19:00–19:45 within the published 19:00–22:00 window, optional Mammy Pancake about 19:50 (regular closes 20:45, holiday hours unconfirmed). Market/parade/workshops need confirmed dates/times. Return via Admiralty directly to Yau Ma Tei for packing.\nNYE: HKTB has announced Victoria Harbour fireworks; detailed viewing/access, crowd-control and transport announcements pending. Symphony of Lights ends 18 Nov 2026 and is not a Christmas/NYE attraction.\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-tsim-sha-tsui.html\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-central.html\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-causeway-bay.html\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest.html",
+        "summary": "25 Dec TST · 26 Dec Central + required Lee Tung snowfall + night Peak · 1 Jan Causeway Bay · TST projections suspended on NYE"
+      },
+      "before": {
+        "body": "cc5807c3f4f4a2af51d0a6fe1116cc77e74711f9804bf209782f856068c4435c",
+        "summary": "7cc7513cd5209fb77c8943ac533a98c3f58d557ec67ddd11f6d09853e388dc50"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "e5c44b6d-d20f-4cc3-b6a4-ce0c7350173c",
+      "label": "Man Mo Temple",
+      "values": {
+        "body": "26 December after Dim Sum Square Kitchen dim sum: walk uphill 13:40–14:00; temple visit 14:00–14:35 at 124–126 Hollywood Road. Ordinary official hours 08:00–18:00; recheck holiday access. Respect worshippers and keep prayer paths clear. Walk east through Hollywood Road / Old Town to Central afterwards; no Tai Kwun or PMQ detour."
+      },
+      "before": {
+        "body": "dbff9e20d729417a780dd0ce91a21c615fc76ea3cbf87e3023586d4c4080ff8b"
+      }
+    },
+    {
+      "table": "places",
+      "id": "1df8424f-9c48-4dc9-9152-dd41705c6ea2",
+      "label": "Statue Square Gardens WinterFest",
+      "values": {
+        "opening_hours_notes": "26 Dec Christmas Town 11:00–01:30 on 27 Dec; tree lights from 18:00. Market Sat/Sun/public holidays 12:00–22:00. Light show from 18:00 every 30 min, extended to 01:00 on 27 Dec.",
+        "notes": "26 Dec plan: browse from 17:20, see 18:00 projection at South Statue Square, leave about 18:20 for required 19:00 Lee Tung snowfall before the night Peak. HKTB current page checked 29 Nov 2026. https://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-central.html"
+      },
+      "before": {
+        "opening_hours_notes": "b824e78579602c6f1c59d399b4b0745b083908ab9768bd9b65fc0849ea295f29",
+        "notes": "435991ebaec1b8057c89bb0b6d895215ce3c9465468e0b0dc284e2c452b1e307"
+      }
+    }
+  ]
+}
