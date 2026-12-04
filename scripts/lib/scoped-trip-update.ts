@@ -62,7 +62,12 @@ export function planUpdate(snapshot: Snapshot, update: Update): Operation[] {
     }
     const patch = Object.fromEntries(Object.entries(values).filter(([key, value]) => !equal(current[key], value)));
     if (!Object.keys(patch).length) continue;
-    if (change.table === "bookings" && current.status !== "PLACEHOLDER") throw new Error(`Preserving ${current.status} booking: ${change.label}`);
+    if (change.table === "bookings" && current.status !== "PLACEHOLDER") {
+      const notes = change.transforms?.notes;
+      const appendOnly = current.status === "CONFIRMED" && typeof notes?.append === "string" && notes.append.length > 0
+        && !notes.replace?.length && Object.keys(values).length === 1 && !Object.keys(change.values ?? {}).length;
+      if (!appendOnly) throw new Error(`Preserving ${current.status} booking: ${change.label}`);
+    }
     if (["itinerary_items", "checklist_items"].includes(change.table) && (current.status === "COMPLETED" || current.status === "SKIPPED" || current.completed_at || Number(current.completed_count ?? 0) > 0)) throw new Error(`Preserving historical progress: ${change.label}`);
     for (const key of Object.keys(patch)) if (digest(current[key]) !== change.before?.[key]) throw new Error(`Newer live value conflicts: ${change.label} / ${key}`);
     operations.push({ change, kind: "update", current, values: patch });

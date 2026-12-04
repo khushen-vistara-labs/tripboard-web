@@ -37,6 +37,20 @@ describe("scoped trip update preservation", () => {
     expect(() => planUpdate(snapshot, update([{ table: "bookings", id: "booking", label: "Ferry", values: { title: "New ferry" }, before: { title: digest("Booked ferry") } }]))).toThrow("Preserving CONFIRMED booking");
     expect(snapshot.bookings[0].booking_reference).toBe("KEEP");
   });
+  it("allows only a reviewed, idempotent notes append on a confirmed booking", () => {
+    const snapshot = initial();
+    const row = { id: "booking", trip_id: tripId, status: "CONFIRMED", notes: "Saved voucher", amount: 6600 };
+    snapshot.bookings.push(row);
+    const change: Change = { table: "bookings", id: row.id, label: "Ticket terms", before: { notes: digest(row.notes) }, transforms: { notes: { append: "\nTwo tickets" } } };
+    const [operation] = planUpdate(snapshot, update([change]));
+    expect(operation.values).toEqual({ notes: "Saved voucher\nTwo tickets" });
+    expect(() => planUpdate(snapshot, update([{ ...change, values: { amount: 0 } }]))).toThrow("Preserving CONFIRMED");
+    expect(() => planUpdate(snapshot, update([{ ...change, transforms: { notes: { replace: [{ from: "Saved", to: "New" }], append: "\nTwo tickets" } } }]))).toThrow("Preserving CONFIRMED");
+    row.notes = "Newer user note";
+    expect(() => planUpdate(snapshot, update([change]))).toThrow("Newer live value");
+    Object.assign(row, operation.values);
+    expect(planUpdate(snapshot, update([change]))).toEqual([]);
+  });
   it.each(["COMPLETED", "SKIPPED"])("retains %s itinerary and checklist history", (status) => {
     const snapshot = initial(); snapshot.itinerary_items[0].status = status;
     expect(() => planUpdate(snapshot, update([change()]))).toThrow("Preserving historical");

@@ -1,0 +1,1928 @@
+{
+  "tripId": "73c7883d-cff1-4abd-a0b0-ec8a5a543e1f",
+  "timezone": "Asia/Hong_Kong",
+  "changes": [
+    {
+      "table": "places",
+      "id": "1df8424f-9c48-4dc9-9152-dd41705c6ea2",
+      "label": "Statue Square Gardens WinterFest",
+      "values": {
+        "notes": "26 Dec plan: browse from 17:20, see 18:00 projection at South Statue Square, leave about 18:15 for required 19:00 Lee Tung snowfall before the night Peak. HKTB current page checked 29 Nov 2026. https://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-central.html"
+      },
+      "before": {
+        "notes": "50d0c278f81b18d184ff0f24e1309569e05da1fae48a30dc8acdce3a9f08715d"
+      }
+    },
+    {
+      "table": "places",
+      "id": "701e5e80-480c-4cf6-8553-63462f7953a4",
+      "label": "Tsim Sha Tsui WinterFest — Cultural Centre and museums",
+      "values": {
+        "opening_hours_notes": "25 Dec 18:00–01:00 on 26 Dec. Both TST shows are suspended on 31 Dec. Individual show times and repeat intervals are unpublished. Partial suspension 28–30 Dec.",
+        "notes": "View The Stars of Christmas Concert from the Cultural Centre Viewing Deck before the RP cruise. After dinner see Northern Lights at the art and space museums. Use land viewpoints. https://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-tsim-sha-tsui.html"
+      },
+      "before": {
+        "opening_hours_notes": "bd8cdf444ec48b78775788d1d1c526d7a7235330656a6f53d052700f835161ea",
+        "notes": "573df626a63978460d9751cbad829b0d0e0c5443390e6ffbf8ee8d2bbcdeaca2"
+      }
+    },
+    {
+      "table": "places",
+      "id": "c606c383-1c3e-44b7-8cdb-3cac169d30d2",
+      "label": "Wing Fat Seafood",
+      "values": {
+        "address": "Shop 6–8, Temporary Cooked Food Hawker Bazaar, 29–39 Woosung Street, Jordan",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wing+Fat+Seafood%2C+29%E2%80%9339+Woosung+Street%2C+Jordan%2C+Hong+Kong",
+        "opening_hours_notes": "OpenRice lists lunch 11:00–14:00. Confirm holiday operation before going.",
+        "notes": "Share roast pigeon if available, garlic-steamed razor clams or salt-and-pepper squid, Chinese broccoli and rice. Ask the market price before ordering seafood. No beef or beef broth."
+      },
+      "before": {
+        "address": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "google_maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "opening_hours_notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "places",
+      "id": "b6e9650d-cdea-5b5e-b01c-14dcda9ad9cd",
+      "label": "Tsim Sha Tsui Public Pier No. 2",
+      "match": {
+        "name": "Tsim Sha Tsui Public Pier No. 2"
+      },
+      "values": {
+        "name": "Tsim Sha Tsui Public Pier No. 2",
+        "address": "Public Landing No. 2, Tsim Sha Tsui waterfront, Kowloon",
+        "neighbourhood": "Tsim Sha Tsui",
+        "category": "Pier",
+        "notes": "RP Christmas cruise check-in. Look for the RP staff at public landing No. 2 near the Clock Tower. The Star Ferry uses a separate terminal.",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tsim+Sha+Tsui+Public+Pier+No.+2%2C+Hong+Kong",
+        "priority": "MUST"
+      }
+    },
+    {
+      "table": "places",
+      "id": "900dbe07-60ba-5dab-ae80-dc4020443066",
+      "label": "Yau Ma Tei Typhoon Shelter Landing No. 4",
+      "match": {
+        "name": "Yau Ma Tei Typhoon Shelter Landing No. 4"
+      },
+      "values": {
+        "name": "Yau Ma Tei Typhoon Shelter Landing No. 4",
+        "address": "Hoi Fai Road, Tai Kok Tsui, Kowloon",
+        "neighbourhood": "Tai Kok Tsui",
+        "category": "Pier",
+        "notes": "油麻地避風塘4號碼頭 · Government structure KP039. Olympic / Olympian City side. Ask CRUX to confirm the precise pedestrian entrance and meeting pin. Look for the number 4 on site.",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui",
+        "priority": "MUST"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "3dcb4190-98a7-48c7-904a-54b87cdaf6aa",
+      "label": "Collect the two Adult Tourist Octopus cards - check for T-Union",
+      "values": {
+        "planned_end_time": "15:10:00",
+        "expected_duration_minutes": 15
+      },
+      "before": {
+        "planned_end_time": "debb7b55966fb54286b81b9dc4e21b47d0f1413443f5e4dd8beedf176d044006",
+        "expected_duration_minutes": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7b24bd58-7f44-49ad-9300-7c4e2e532dfe",
+      "label": "A21 Airport Bus to Yau Ma Tei",
+      "values": {
+        "recommended_departure_time": "15:15:00",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Hong+Kong+International+Airport+Ground+Transportation+Centre&destination=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&travelmode=transit",
+        "transport_instructions": "Airport Ground Transportation Centre → A21 towards Hung Hom → Man Ming Lane, Nathan Road (001564) → walk to 6 Arthur Street. Tap Tourist Octopus and check the remaining balance. Allow 75 min with luggage, waiting and traffic.",
+        "details": {
+          "quickNote": "Allow the short airport 1O1O enquiry only after A16 and A01. Check the Hung Hom direction and any holiday stop changes.",
+          "fareForTwo": "HK$69.20 on A21",
+          "recommended": "A21 airport bus",
+          "farePerPerson": "HK$34.60 on A21",
+          "transportOptions": [
+            {
+              "name": "A21 airport bus",
+              "route": "Airport Ground Transportation Centre → A21 towards Hung Hom → Man Ming Lane, Nathan Road (001564) → walk to 6 Arthur Street.",
+              "approxDurationMinutes": 75,
+              "approxCost": "HK$34.60/adult · HK$69.20/two",
+              "notes": "Tap Tourist Octopus and check the remaining balance. Allow 75 min with luggage, waiting and traffic."
+            },
+            {
+              "name": "Airport Express + taxi",
+              "route": "Airport → Airport Express to Kowloon Station → urban taxi to Bridal Tea House.",
+              "approxDurationMinutes": 50,
+              "approxCost": "HK$105/adult · HK$210/two for rail, plus metered taxi",
+              "notes": "Current Group of 2 fare HK$150 for rail if offered on the day. Allow approximately HK$30–45/car for the local taxi, plus any waiting or luggage charges."
+            },
+            {
+              "name": "Airport Express + MTR",
+              "route": "Airport Express to Hong Kong Station → signed connection to Central → Tsuen Wan line to Yau Ma Tei → walk to hotel.",
+              "approxDurationMinutes": 65,
+              "approxCost": "Airport Express to Hong Kong HK$120/adult · HK$240/two on Octopus, before applicable discounts",
+              "notes": "More walking with luggage. Check same-day Octopus interchange terms."
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "fallback": "If clearance is late or traffic is poor, check Airport Express to Kowloon and a taxi. Group fares and taxi costs may change.",
+          "timingType": "TARGET"
+        }
+      },
+      "before": {
+        "recommended_departure_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "fcaa482b8fd1621165283f4994640ed336a4325bd93446dcaf039d5c7a133bf2",
+        "details": "7fd9aa268a8b89ea54bdfa97346351e9e70a8a41696cea19995d2820e59f4915"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "62e15a49-f2a7-58a8-8a1c-ee283e84e43e",
+      "label": "Hotel → Tsim Sha Tsui / Hankow Road",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 6,
+        "item_type": "transport",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Hotel → Tsim Sha Tsui / Hankow Road",
+        "details": {
+          "timingType": "TARGET",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "route": "Hotel → Yau Ma Tei MTR → Tsuen Wan line towards Central → Tsim Sha Tsui (two stops) → Exit A1 → 28 Hankow Road.",
+              "approxDurationMinutes": 25,
+              "approxCost": "HK$4.90/adult · HK$9.80/two",
+              "notes": "Allow 20–30 min door to door."
+            },
+            {
+              "name": "KMB 1 / 1A",
+              "route": "Wing Sing Lane southbound → 1 or 1A towards Star Ferry → Middle Road → walk via Peking Road.",
+              "approxDurationMinutes": 30,
+              "approxCost": "Estimated HK$6–8/adult · HK$12–16/two",
+              "notes": "Allow 25–35 min if traffic is moving. Check APP1933 for diversions."
+            }
+          ],
+          "recommended": "MTR + walk",
+          "farePerPerson": "HK$4.90 adult Octopus",
+          "fareForTwo": "HK$9.80",
+          "fallback": "If CSL is already redeemed, continue to the Christmas waterfront from Tsim Sha Tsui.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "f63bdfd5-dcc5-42cd-a239-2edb035a12a2",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&destination=1O1O%2C+28+Hankow+Road%2C+Tsim+Sha+Tsui&travelmode=transit",
+        "planned_start_time": "17:10:00",
+        "planned_end_time": "17:35:00",
+        "expected_duration_minutes": 25,
+        "recommended_departure_time": "17:10:00",
+        "transport_instructions": "Hotel → Yau Ma Tei MTR → Tsuen Wan line towards Central → Tsim Sha Tsui (two stops) → Exit A1 → 28 Hankow Road. Allow 20–30 min door to door.",
+        "estimated_cost": 9.8,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "fd46b5eb-cff4-461c-902a-844ba32a2115",
+      "label": "Collect CSL SIM in Tsim Sha Tsui (if needed)",
+      "values": {
+        "description": "Redeem the saved CSL voucher here if still needed. Bring the original PDF and passport.",
+        "planned_start_time": "17:35:00",
+        "expected_duration_minutes": 30,
+        "recommended_departure_time": null,
+        "sequence": 7,
+        "transport_instructions": "Go to 1O1O, 28 Hankow Road. Allow 20–30 minutes for redemption, passport registration and testing.",
+        "details": {
+          "carry": [
+            "Original Agoda/KKday CSL PDF voucher",
+            "Passport",
+            "Charged phone and SIM eject tool"
+          ],
+          "booking": "prebooked",
+          "fallback": "If delayed, skip browsing or postpone CSL and use SmarTone data. Aim for Pier No. 2 by 19:15–19:20. If the shop cannot fulfil, confirm stock at Sun Kong House in Mong Kok before a later visit.",
+          "quickNote": "Redeem ONE physical CSL 15-day SIM: 80GB total, of which 30GB is HK/Macau shared and 50GB HK-only. Complete real-name registration, check expiry and test data. Then walk via Harbour City / Clock Tower to the Cultural Centre Viewing Deck for WinterFest.",
+          "timingType": "TARGET",
+          "operatingHours": "Hankow Road: public holidays 11:00–20:00. Sun Kong House, Mong Kok: 10:30–21:30. Published hours, not confirmed Christmas stock."
+        }
+      },
+      "before": {
+        "description": "128254617807fc45f452078ef99b1a08add5a3af5029a826e1157f2fff2095de",
+        "planned_start_time": "fb2a02e618cbe4a505dcac3de4bfb2d12af60a69ebe6dd089a604167337f9bbf",
+        "expected_duration_minutes": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc",
+        "recommended_departure_time": "fb2a02e618cbe4a505dcac3de4bfb2d12af60a69ebe6dd089a604167337f9bbf",
+        "sequence": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+        "transport_instructions": "77b7fbce82d965b5ce53b1ff46c85b04c8691f857bf1b783cd33b594690c18a9",
+        "details": "02762bd4302a130cb7bbae1a3b0c141a175d735604e511ce833102c8a33fa851"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "08b0a80c-6282-4bde-9387-8f98ec1430f3",
+      "label": "Harbour City Christmas decorations and snack",
+      "values": {
+        "title": "Harbour City Christmas decorations and snack",
+        "description": "From Hankow Road, browse the Harbour City decorations and pick up a quick snack if time permits.",
+        "place_id": null,
+        "planned_end_time": "18:30:00",
+        "expected_duration_minutes": 25,
+        "priority": "OPTIONAL",
+        "sequence": 8,
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=1O1O%2C+28+Hankow+Road%2C+Tsim+Sha+Tsui&destination=Harbour+City+Ocean+Terminal%2C+Tsim+Sha+Tsui&travelmode=walking",
+        "transport_instructions": "Walk towards Ocean Terminal and the Clock Tower.",
+        "details": {
+          "timingType": "OPTIONAL",
+          "fallback": "If delayed, skip browsing or postpone CSL and use SmarTone data. Aim for Pier No. 2 by 19:15–19:20."
+        }
+      },
+      "before": {
+        "title": "4dad881fdf1eb1c947fbbfdfcd66babe139f793e145852c384434b4bc3987457",
+        "description": "bd4d2e6d904ff88f017432977dc4cb25760e165e49f3c22357cdd52346f5fa91",
+        "place_id": "0e650dea6b13087b31adce79a2c458bc9f3560e3b806d30e554336d7467a065d",
+        "planned_end_time": "404fcde229d10a01e195d1a6dc89d573b1e029ae0398c85f57dd2d6cd0d5daee",
+        "expected_duration_minutes": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc",
+        "priority": "d5af10d35cfe6401cd2b64d8cbf0c8aedb7953c3606d7d28d85c5ea53d0217c8",
+        "sequence": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "61e5309ab73db8f47b079f96d047268a80df0eee679287c5c7be831bff970198",
+        "details": "a9772a084d99985669b0a81f940c9d03bf81f30f9951d208b905c27403351bf2"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1d26f089-4bdd-4394-b321-9726dfb01ef8",
+      "label": "Clock Tower and The Stars of Christmas Concert",
+      "values": {
+        "title": "Clock Tower and The Stars of Christmas Concert",
+        "description": "Watch from the Cultural Centre Viewing Deck, facing the Clock Tower and Cultural Centre.",
+        "planned_start_time": "18:30:00",
+        "planned_end_time": "19:05:00",
+        "expected_duration_minutes": 35,
+        "recommended_departure_time": null,
+        "sequence": 9,
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+Cultural+Centre+Viewing+Deck%2C+Tsim+Sha+Tsui",
+        "transport_instructions": "From Harbour City, walk towards the Clock Tower and find a spot on the Cultural Centre Viewing Deck.",
+        "details": {
+          "timingType": "TARGET",
+          "operatingHours": "25 Dec 18:00–01:00 on 26 Dec. Both TST shows are suspended on 31 Dec. Individual show times and repeat intervals are unpublished.",
+          "crowdNote": "Christmas 2024 and 2025 had TST pedestrian controls, road closures and bus diversions. Recheck the 2026 notices and follow signed access routes.",
+          "fallback": "Leave the deck by 19:05 even if a show cycle has yet to begin.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "title": "d2f5fb7e9f50246d3c57878d0faa43c1310c2b19a3a317de04d28a090da151ab",
+        "description": "201e19cb5be0ae85d66cd8678ade5dd09e430addfe755e55ae01679a6c376f79",
+        "planned_start_time": "404fcde229d10a01e195d1a6dc89d573b1e029ae0398c85f57dd2d6cd0d5daee",
+        "planned_end_time": "f4bf6771ca1d0ef856599a1b6ae5677a95b83444e67ab388a4bf4a0f2d973e36",
+        "expected_duration_minutes": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc",
+        "recommended_departure_time": "967a1310edeb20b0c19f324d47e28b042b7b309480cdc64b0b6fe840d77d8f2b",
+        "sequence": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "c220ce12c343084a93f853313843393618e574410c7b08b59b35d4e5c32175b1",
+        "details": "ef6aab82013674e94b2cd88bf0fa50f6727427b013d40f4cc26cc171d0866a4f"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "40bf5a59-3b5b-5e82-8647-f48437b0b0f9",
+      "label": "Walk to Tsim Sha Tsui Public Pier No. 2",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 10,
+        "item_type": "transport",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Walk to Tsim Sha Tsui Public Pier No. 2",
+        "details": {
+          "timingType": "TARGET",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "Cultural Centre Viewing Deck → Clock Tower waterfront → Public Pier No. 2. Follow signs for the public landing, separate from the Star Ferry.",
+              "approxDurationMinutes": 15,
+              "approxCost": "HK$0/person · HK$0/two"
+            }
+          ],
+          "recommended": "Walk",
+          "farePerPerson": "HK$0",
+          "fareForTwo": "HK$0",
+          "fallback": "Follow the stewarded pedestrian route. Call RP at +852 5501 1161 if the entrance is unclear.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "crowdNote": "Aim to reach the pier by 19:15–19:20. Allow extra time for crossings and pedestrian controls."
+        },
+        "place_id": "b6e9650d-cdea-5b5e-b01c-14dcda9ad9cd",
+        "planned_start_time": "19:05:00",
+        "planned_end_time": "19:20:00",
+        "expected_duration_minutes": 15,
+        "recommended_departure_time": "19:05:00",
+        "transport_instructions": "Cultural Centre Viewing Deck → Clock Tower waterfront → Public Pier No. 2. Follow signs for the public landing, separate from the Star Ferry. ",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Hong+Kong+Cultural+Centre+Viewing+Deck%2C+Tsim+Sha+Tsui&destination=Tsim+Sha+Tsui+Public+Pier+No.+2%2C+Hong+Kong&travelmode=walking"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "33ec2cdd-6955-520d-acd2-13a1259bd584",
+      "label": "Check in with RP at Public Pier No. 2",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 11,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Check in with RP at Public Pier No. 2",
+        "details": {
+          "timingType": "BUFFER",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "quickNote": "Arrival target 19:15–19:20. KKday requires at least 20 minutes before departure, by 19:30. RP contact +852 5501 1161."
+        },
+        "place_id": "b6e9650d-cdea-5b5e-b01c-14dcda9ad9cd",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Tsim+Sha+Tsui+Public+Pier+No.+2%2C+Hong+Kong",
+        "description": "Find RP-branded staff and show the saved KKday e-voucher for both adults.",
+        "planned_start_time": "19:20:00",
+        "planned_end_time": "19:50:00",
+        "expected_duration_minutes": 30,
+        "booking_id": "7b25c42a-24d5-4350-8b7d-9b21d9d32276",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7fc33a4f-5df7-55a1-bd95-084fe818cf76",
+      "label": "RP Victoria Harbour Cruise",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 12,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "RP Victoria Harbour Cruise",
+        "details": {
+          "timingType": "FIXED",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "quickNote": "45-minute sailing. For the WinterFest projections use the land viewing stops. Any view from the boat depends on its position. A Symphony of Lights concluded on 18 November."
+        },
+        "place_id": "b6e9650d-cdea-5b5e-b01c-14dcda9ad9cd",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Tsim+Sha+Tsui+Public+Pier+No.+2%2C+Hong+Kong",
+        "description": "Confirmed 19:50 departure from Public Pier No. 2. Harbour cruise for two with snacks and unlimited soft drinks.",
+        "planned_start_time": "19:50:00",
+        "planned_end_time": "20:35:00",
+        "expected_duration_minutes": 45,
+        "booking_id": "7b25c42a-24d5-4350-8b7d-9b21d9d32276",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "dd747af0-cccc-580c-b20d-5fd465bb2536",
+      "label": "Disembark at Tsim Sha Tsui",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 13,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Disembark at Tsim Sha Tsui",
+        "details": {
+          "timingType": "BUFFER",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED"
+        },
+        "place_id": "b6e9650d-cdea-5b5e-b01c-14dcda9ad9cd",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Tsim+Sha+Tsui+Public+Pier+No.+2%2C+Hong+Kong",
+        "description": "Allow time to leave the boat and reach the waterfront dinner area.",
+        "planned_start_time": "20:35:00",
+        "planned_end_time": "20:50:00",
+        "expected_duration_minutes": 15,
+        "booking_id": "7b25c42a-24d5-4350-8b7d-9b21d9d32276",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "d164aba1-4d6c-4c0a-b763-a3f43efc97e7",
+      "label": "Dinner around Tsim Sha Tsui",
+      "values": {
+        "title": "Dinner around Tsim Sha Tsui",
+        "planned_start_time": "20:50:00",
+        "planned_end_time": "21:40:00",
+        "expected_duration_minutes": 50,
+        "sequence": 14,
+        "transport_instructions": "Choose a nearby dinner after the cruise. Share roast goose, char siu or crispy roast pork belly if open and stocked. Late-evening goose can sell out.",
+        "details": {
+          "timingType": "TARGET",
+          "dietaryNote": "No beef or beef broth. Ask about stocks and sauces.",
+          "fallback": "If disembarkation runs late, shorten the optional lights walk after dinner."
+        }
+      },
+      "before": {
+        "title": "1730f17caa0f0a8a5e796334628476ca497167cb2c8b37aea105bd4d42a14b82",
+        "planned_start_time": "0206b845202eae96dae2bd99a0ee7764003ed6cc257b33db82db1149e185f5d7",
+        "planned_end_time": "7a48609cc2abc7dd2a8a11fc1a028daba98d888d75b22ae3d6708fe7d7875689",
+        "expected_duration_minutes": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9",
+        "sequence": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+        "transport_instructions": "d8d7b733121bed05bca10a713dc9b8ac5ba61926eead318b5e45973e1d5efe80",
+        "details": "7aa6ee535515eaaa8b9f19e1ce646623054742b07b396da1f57fd1fba094b747"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6fb374b9-b21e-51cb-877d-7e54bca7408c",
+      "label": "Northern Lights at the art and space museums",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 15,
+        "item_type": "attraction",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Northern Lights at the art and space museums",
+        "details": {
+          "timingType": "TARGET",
+          "operatingHours": "25 Dec 18:00–01:00 on 26 Dec. Both TST shows are suspended on 31 Dec. Individual show times and repeat intervals are unpublished.",
+          "fallback": "Add Avenue of Stars and East TST illuminations only if energy and pedestrian access allow.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "701e5e80-480c-4cf6-8553-63462f7953a4",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+Museum+of+Art%2C+Tsim+Sha+Tsui",
+        "description": "View the Northern Lights projections from land at the Museum of Art and Space Museum exteriors.",
+        "planned_start_time": "21:40:00",
+        "planned_end_time": "22:25:00",
+        "expected_duration_minutes": 45,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "4e4736db-be5c-5ed1-822d-c0fa86c4823e",
+      "label": "Tsim Sha Tsui → Bridal Tea House",
+      "values": {
+        "date": "2026-12-25",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "sequence": 16,
+        "item_type": "transport",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Tsim Sha Tsui → Bridal Tea House",
+        "details": {
+          "timingType": "TARGET",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "route": "Museum waterfront → Tsim Sha Tsui MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → 6 Arthur Street.",
+              "approxDurationMinutes": 35,
+              "approxCost": "HK$4.90/adult · HK$9.80/two",
+              "notes": "25–40 min with walks and train wait."
+            },
+            {
+              "name": "Walk",
+              "route": "Nathan Road → Jordan → Yau Ma Tei → Arthur Street.",
+              "approxDurationMinutes": 45,
+              "approxCost": "HK$0/person · HK$0/two",
+              "notes": "40–50 min via designated crossings."
+            }
+          ],
+          "recommended": "MTR + walk",
+          "farePerPerson": "HK$4.90 adult Octopus",
+          "fareForTwo": "HK$9.80",
+          "fallback": "Walk via Jordan if station access is impractical and energy allows.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "d01f6794-24f0-407c-a633-90f232bca521",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Hong+Kong+Museum+of+Art%2C+Tsim+Sha+Tsui&destination=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&travelmode=transit",
+        "planned_start_time": "22:25:00",
+        "planned_end_time": "23:00:00",
+        "expected_duration_minutes": 35,
+        "recommended_departure_time": "22:25:00",
+        "transport_instructions": "Museum waterfront → Tsim Sha Tsui MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → 6 Arthur Street. 25–40 min with walks and train wait.",
+        "estimated_cost": 9.8,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "23b1f8ac-51ad-49d1-a721-514b933374e3",
+      "label": "Optional short Temple Street walk and snack",
+      "values": {
+        "planned_start_time": "23:00:00",
+        "planned_end_time": "23:15:00",
+        "expected_duration_minutes": 15,
+        "sequence": 17,
+        "details": {
+          "timingType": "OPTIONAL",
+          "quickNote": "Only if still awake near the hotel. Skip freely after the waterfront evening."
+        }
+      },
+      "before": {
+        "planned_start_time": "32871ab752fbe7cc42b573d69411d3c437a8cb91744ecdca8094488a22e059d4",
+        "planned_end_time": "f9cc9054ecc57d22bcd0c62d770d873c064a6aeb1bcf8c9509fa399e4e95783d",
+        "expected_duration_minutes": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "sequence": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6494ba1e-ddee-4cdc-9551-11c8e601606c",
+      "label": "Travel to Peak Tram Central Terminus",
+      "values": {
+        "planned_end_time": "07:20:00",
+        "expected_duration_minutes": 40,
+        "recommended_departure_time": "06:40:00",
+        "estimated_cost": 26.4,
+        "estimated_cost_currency": "HKD",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&destination=Peak+Tram+Lower+Terminus%2C+Garden+Road%2C+Hong+Kong&travelmode=transit",
+        "transport_instructions": "Hotel → Yau Ma Tei MTR → Tsuen Wan line towards Central → Central Exit J2 → follow Peak Tram signs to Garden Road Lower Terminus. Allow 35–40 min door to door, including the uphill walk.",
+        "details": {
+          "weather": "Check HKO before leaving the hotel and again around 18:00. [Central, harbour and Kowloon](https://www.hko.gov.hk/en/wxinfo/ts/webcam/VPB_photo.htm) · [East-facing view](https://www.hko.gov.hk/en/wxinfo/ts/webcam/VPA_photo.htm). Images update every five minutes and show current visibility.",
+          "crowdNote": "26 Dec is an official general holiday. Allow extra station/walking time and avoid shifting the morning Peak visit later unless weather forces it.",
+          "quickNote": "Boxing Day is a Hong Kong general holiday. Wake about 06:15 and leave around 06:40. Early arrival is intentional to beat the much heavier holiday crowds expected later in the day.",
+          "recommended": "MTR + walk",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "route": "Hotel → Yau Ma Tei MTR → Tsuen Wan line towards Central → Central Exit J2 → follow Peak Tram signs to Garden Road Lower Terminus.",
+              "approxDurationMinutes": 40,
+              "approxCost": "HK$13.20/adult · HK$26.40/two",
+              "notes": "Allow 35–40 min door to door, including the uphill walk."
+            },
+            {
+              "name": "Taxi",
+              "notes": "Best fallback if running late.",
+              "route": "Hotel → Peak Tram Lower Terminus",
+              "approxCost": "Estimated HK$90–130/car, plus any applicable tolls",
+              "approxDurationMinutes": 20
+            },
+            {
+              "name": "MTR + short taxi",
+              "route": "Yau Ma Tei → Central, then short taxi",
+              "approxCost": "HK$26.40/two rail plus estimated HK$50–80/car",
+              "approxDurationMinutes": 30
+            }
+          ],
+          "farePerPerson": "HK$13.20 adult Octopus",
+          "fareForTwo": "HK$26.40",
+          "fallback": "If needed, take a taxi from the hotel or use a short taxi after Central MTR. Compare traffic and pickup time.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "timingType": "TARGET"
+        }
+      },
+      "before": {
+        "planned_end_time": "d7f51941f923273b47c9fd45f3ad4e7d8e210162b817d274c600cab50608e653",
+        "expected_duration_minutes": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+        "recommended_departure_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost_currency": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "cbd0e874c3a553632cf2a0991df03354cd9f977c6ad4c1447afb94e2ce864fcc",
+        "details": "b03e4a9f6d549c1dfde2aa446339871fc693d0e6b59491e2e887595a739dc1e8"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "913fff9f-75a0-478e-b74b-3663e8abe27f",
+      "label": "Ruby priority boarding and Peak Tram uphill",
+      "values": {
+        "title": "Ruby priority boarding and Peak Tram uphill",
+        "description": "Show both adult Ruby tickets at the priority entrance. Sit on the right when facing uphill for harbour views, if available.",
+        "planned_start_time": "07:20:00",
+        "planned_end_time": "08:00:00",
+        "expected_duration_minutes": 40,
+        "recommended_departure_time": "07:20:00",
+        "estimated_cost": 0,
+        "booking_id": "30410e65-7670-4959-b6b5-a322d3d7f88c",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Peak+Tram+Lower+Terminus%2C+Garden+Road%2C+Hong+Kong",
+        "transport_instructions": "Garden Road Lower Terminus → Ruby priority entrance → The Peak. Use the right side facing uphill for city views. This block includes arrival, the queue and ride. First tram runs at 07:30.",
+        "details": {
+          "transportOptions": [
+            {
+              "name": "Peak Tram — Ruby priority",
+              "route": "Garden Road Lower Terminus → Ruby priority entrance → The Peak. Use the right side facing uphill for city views.",
+              "approxDurationMinutes": 40,
+              "approxCost": "Prepaid · HK$0 additional for either adult",
+              "notes": "This block includes arrival, the queue and ride. First tram runs at 07:30."
+            }
+          ],
+          "recommended": "Peak Tram — Ruby priority",
+          "farePerPerson": "HK$0 additional",
+          "fareForTwo": "HK$0 additional",
+          "fallback": "Allow for a later car. The first ride must take place before noon on 26 Dec.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "timingType": "TARGET",
+          "quickNote": "Two separate adult tickets show the same purchaser name. Keep both for the same-day return and one terrace admission each.",
+          "operatingHours": "Peak Tram 07:30–23:00.",
+          "crowdNote": "Ruby gives priority at both termini. Boarding time and seats depend on the queue."
+        }
+      },
+      "before": {
+        "title": "e017ab2b0e9521888d43bba29109f7f3fb345f0afac7d53c5e78ba47d28bb351",
+        "description": "48f0b76c943c3ef8dc61369ca2db33cff0cd7f2efbac676a9463bb4af8893735",
+        "planned_start_time": "cfaa1db04fab9f71c57dc3ce2698b74c0c29ba766c1eef056dfe015a19695c5b",
+        "planned_end_time": "23fbcb3102d09c8653dde3b106920dc65a571bcbf2fe160be72bbd672a5d00de",
+        "expected_duration_minutes": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+        "recommended_departure_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost": "10ba045e9ee40807e57f6093280b9fa9eaf640ba4955e340ae4c749382ad96fc",
+        "booking_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "373216393351e12fab6ed71096752b5c0f9fbd0c7eba68375af82d8390a038f6",
+        "details": "ffb6a1fb0b21804ac7d27f08d0bf1e29de799c7ed739c7730c4cf5ba5835991c"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c6b01b51-78a7-4070-9315-e66cee089e64",
+      "label": "Victoria Peak and Lugard Road",
+      "values": {
+        "place_id": "96308392-5a1f-4295-949b-a2c1c7df6e48",
+        "planned_start_time": "08:00:00",
+        "planned_end_time": "09:30:00",
+        "expected_duration_minutes": 90,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Lugard+Road+Lookout%2C+Victoria+Peak",
+        "transport_instructions": "Walk out along Lugard Road for free harbour viewpoints and return to the Peak bus terminus.",
+        "details": {
+          "crowdNote": "Keep this efficient; the second Peak visit tonight is for skyline lights.",
+          "quickNote": "Save the single Sky Terrace admission for tonight. If it is clear now and the evening forecast is poor, use it this morning and use the free viewpoints tonight.",
+          "timingType": "TARGET",
+          "weather": "Check HKO before leaving the hotel and again around 18:00. [Central, harbour and Kowloon](https://www.hko.gov.hk/en/wxinfo/ts/webcam/VPB_photo.htm) · [East-facing view](https://www.hko.gov.hk/en/wxinfo/ts/webcam/VPA_photo.htm). Images update every five minutes and show current visibility.",
+          "operatingHours": "For a morning terrace visit plan on 08:30. Operator and voucher opening times differ. Recheck before going. No re-entry assumed.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "place_id": "43100cec0df2b6cd180ff9315bc6b6dc1c495bb6fd4949cafd012296afc7c12f",
+        "planned_start_time": "23fbcb3102d09c8653dde3b106920dc65a571bcbf2fe160be72bbd672a5d00de",
+        "planned_end_time": "ab816eff6ab9b139cc47fc09d05bf3f950520c9afc6670bea9761149f4b9b051",
+        "expected_duration_minutes": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3",
+        "estimated_cost": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost_currency": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "22f6ed900345bd2d65a6805a84a3056204923c0804fc3003a57b9f75425e1bb0",
+        "details": "1db89b2afdde686de221676bbbd9a0afd59064aedd8e5d34f5a8c315fb54569d"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e5defb6a-e0a6-4e5f-a3e3-b1e1e3e30d74",
+      "label": "Bus 15 down from The Peak",
+      "values": {
+        "planned_start_time": "09:30:00",
+        "expected_duration_minutes": 55,
+        "recommended_departure_time": "09:30:00",
+        "details": {
+          "crowdNote": "Allow 40–55 min including waiting and Boxing Day traffic on Peak Road and Stubbs Road.",
+          "quickNote": "Leave the bus in Wan Chai for Happy Valley; keep the unused Ruby downhill ride for tonight.",
+          "fareForTwo": "HK$26/two; onward walk is free.",
+          "timingType": "TARGET",
+          "recommended": "Bus 15",
+          "farePerPerson": "Citybus 15 HK$13 adult full fare.",
+          "transportOptions": [
+            {
+              "name": "Bus 15",
+              "notes": "Allow 40–55 min. The Happy Valley walk follows in the next row.",
+              "route": "The Peak terminus → Stubbs Road → Wah Yan College Hong Kong, Queen’s Road East; alight before Central.",
+              "approxCost": "HK$13/adult · HK$26/two",
+              "approxDurationMinutes": 55
+            },
+            {
+              "name": "Taxi",
+              "notes": "About 25–40 min including pickup; use only if the bus queue/traffic makes sense.",
+              "route": "Peak Galleria taxi rank → Cheung Hing, 9–11 Yik Yam Street, Happy Valley; omit the next walking transfer.",
+              "approxCost": "HK$100–160/car, estimate",
+              "approxDurationMinutes": 35
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "fallback": "If taking a taxi direct to Cheung Hing, skip the following walking transfer."
+        }
+      },
+      "before": {
+        "planned_start_time": "ab816eff6ab9b139cc47fc09d05bf3f950520c9afc6670bea9761149f4b9b051",
+        "expected_duration_minutes": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+        "recommended_departure_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "3d73d224f748100a8a84d50dc733c1b7dfadad78ee92089f5d34a28e9ae0cca5"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c290eaa5-8227-44c9-a584-770e548089ea",
+      "label": "Happy Valley → Sheung Wan by Ding Ding",
+      "values": {
+        "details": {
+          "crowdNote": "Allow the full 11:25–12:25 travel/walk window; lunch stays 12:25–13:40.",
+          "timingType": "TARGET",
+          "recommended": "Ding Ding to Sheung Wan",
+          "transportOptions": [
+            {
+              "name": "Ding Ding to Sheung Wan",
+              "notes": "45-min ride target plus next 15-min walk. If a change at Canal Road West is needed, budget a second tram fare; traffic can use lunch queue slack.",
+              "route": "Happy Valley terminus → westbound tram towards Kennedy Town → Sheung Wan / Western Market area.",
+              "approxCost": "HK$3.30/adult · HK$6.60/two per ride",
+              "approxDurationMinutes": 45
+            },
+            {
+              "name": "MTR + walk",
+              "notes": "45–60 min door to door, estimate; go straight to the restaurant and omit the separate walking row if needed.",
+              "route": "Happy Valley → walk to Causeway Bay MTR → Island line towards Kennedy Town → Sheung Wan Exit A2 → Jervois Street.",
+              "approxCost": "HK$5.90/adult Octopus · HK$11.80/two",
+              "approxDurationMinutes": 55
+            },
+            {
+              "name": "Taxi",
+              "notes": "About 30–45 min with pickup/traffic; replaces tram and the separate walk.",
+              "route": "Happy Valley → Dim Sum Square Kitchen, 78 Jervois Street, Sheung Wan.",
+              "approxCost": "Metered fare; confirm locally",
+              "approxDurationMinutes": 40
+            }
+          ],
+          "farePerPerson": "HK$3.30 per tram ride",
+          "fareForTwo": "HK$6.60 per tram ride"
+        }
+      },
+      "before": {
+        "details": "b6909d649b6f70293c9f10bb7bcb632f441d8e36075713115599315902103069"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2ceda501-9931-4897-b8e9-2fb43fa9d352",
+      "label": "Central festive atmosphere / harbourfront and rest buffer",
+      "values": {
+        "details": {
+          "fallback": "Rest/eat lightly in Central if Joy Hing is closed or would consume the WinterFest margin.",
+          "quickNote": "Rest or have an early dinner in Central. Joy Hing is optional if hungry and open. Confirm holiday service at +852 2519 6639.",
+          "foodNearby": [
+            "Optional Joy Hing: one shared char siu or roast-pork portion; fatty/half-fat char siu if available."
+          ],
+          "timingType": "BUFFER",
+          "dietaryNote": "No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+          "planningAssumption": "Optional loop: Central → Island line towards Chai Wan → Wan Chai, food-side exit/walk to Hennessy Road; reverse towards Kennedy Town to Central. Allow 20–30 min each way plus 20–30 min ordering/eating; HK$4.90/adult per MTR ride reference (HK$19.60/two return), food extra. Keep queues under 10 min."
+        }
+      },
+      "before": {
+        "details": "3eedfdec9d3556e4047f47e27b98fd975d109cf16b42098a6db2abb9d4571928"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "f6bb5a2f-03dc-4a2b-98f9-b004c55f48e0",
+      "label": "Christmas Town, giant tree and market",
+      "values": {
+        "title": "Christmas Town, giant tree and market",
+        "description": "Browse the tree and market in Statue Square Gardens, then find a viewing spot in South Statue Square.",
+        "planned_end_time": "17:50:00",
+        "expected_duration_minutes": 30,
+        "transport_instructions": "Use the last few minutes to reach the South Statue Square viewing area.",
+        "details": {
+          "timingType": "TARGET",
+          "operatingHours": "26 Dec Christmas Town 11:00–01:30 next day. Market 12:00–22:00. Tree lights from 18:00.",
+          "fallback": "Shorten market browsing if entry queues are long.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "title": "1970d394ed5be024374bce350051d2e04918940748f4c06cc767cb71188793da",
+        "description": "77bf66ba1112f4a23118c819259b6a626eea337e9492f97f404d16b55dbd7012",
+        "planned_end_time": "a3fa7a4d4f49b8340656caef3c0e5884ffc83ceb6d7f04f703c08a86204264bc",
+        "expected_duration_minutes": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9",
+        "transport_instructions": "f1c93656a710d681a2a1feabfde41d33ac0b2365c6b230bac2291f2cb6ad5dbf",
+        "details": "0560f381c4a77fb71934e0f34d7ddc6a388b5b4980d21eeee1a62e0cbab8a71e"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "558d34fc-859f-54f4-913b-584961fdcc34",
+      "label": "Central WinterFest light show",
+      "values": {
+        "date": "2026-12-26",
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "sequence": 121,
+        "item_type": "attraction",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Central WinterFest light show",
+        "details": {
+          "timingType": "FIXED",
+          "operatingHours": "Every 30 minutes from 18:00. Holiday programme extends to 01:00.",
+          "weather": "Check HKO before leaving the hotel and again around 18:00. [Central, harbour and Kowloon](https://www.hko.gov.hk/en/wxinfo/ts/webcam/VPB_photo.htm) · [East-facing view](https://www.hko.gov.hk/en/wxinfo/ts/webcam/VPA_photo.htm). Images update every five minutes and show current visibility.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "1df8424f-9c48-4dc9-9152-dd41705c6ea2",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=South+Statue+Square+Gardens%2C+Central%2C+Hong+Kong",
+        "description": "Watch the 18:00 light show from South Statue Square. Leave promptly for Wan Chai.",
+        "planned_start_time": "18:00:00",
+        "planned_end_time": "18:15:00",
+        "expected_duration_minutes": 15,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7632f1f4-f14f-4b47-a39a-cfdc7ec9a957",
+      "label": "Central → Lee Tung Avenue",
+      "values": {
+        "planned_start_time": "18:15:00",
+        "expected_duration_minutes": 35,
+        "recommended_departure_time": "18:15:00",
+        "sequence": 122,
+        "estimated_cost": 9.8,
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=South+Statue+Square+Gardens%2C+Central%2C+Hong+Kong&destination=Lee+Tung+Avenue%2C+Wan+Chai%2C+Hong+Kong&travelmode=transit",
+        "details": {
+          "crowdNote": "Allow 25–35 min with festive crowds and station walks.",
+          "fareForTwo": "HK$9.80",
+          "timingType": "TARGET",
+          "recommended": "MTR + walk",
+          "farePerPerson": "HK$4.90 adult Octopus",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "notes": "25–35 min estimated including walks, waiting and crowd buffer.",
+              "route": "Statue Square → Central MTR → Island line towards Chai Wan → Wan Chai Exit D → Lee Tung Avenue.",
+              "approxCost": "HK$4.90/adult · HK$9.80/two",
+              "approxDurationMinutes": 30
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "a3fa7a4d4f49b8340656caef3c0e5884ffc83ceb6d7f04f703c08a86204264bc",
+        "expected_duration_minutes": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "recommended_departure_time": "a3fa7a4d4f49b8340656caef3c0e5884ffc83ceb6d7f04f703c08a86204264bc",
+        "sequence": "89aa1e580023722db67646e8149eb246c748e180e34a1cf679ab0b41a416d904",
+        "estimated_cost": "b4c51a27c4edf26814f1b443bfa3f2df49cce6efb139300bc71a28fb38020ede",
+        "maps_url": "a1b3daa1b4369fd0e85a1369be075033094f15e536a9902fd86130e235adcdf8",
+        "details": "2c9825d314db0c5bd3357e28ea77163224413944d92ed69c204583f8d943be48"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "50ca40ee-e86d-5799-9cc1-e8547d5eb99e",
+      "label": "Lee Tung Avenue decorations and viewing spot",
+      "values": {
+        "date": "2026-12-26",
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "sequence": 123,
+        "item_type": "attraction",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Lee Tung Avenue decorations and viewing spot",
+        "details": {
+          "timingType": "TARGET",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "55f33bf1-001e-4d37-9b5a-574538b9ee62",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Lee+Tung+Avenue%2C+Wan+Chai%2C+Hong+Kong",
+        "description": "Follow the pedestrian avenue from Wan Chai Exit D. Find space for the 19:00 snowfall.",
+        "planned_start_time": "18:50:00",
+        "planned_end_time": "19:00:00",
+        "expected_duration_minutes": 10,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "3b114702-cb01-4187-9e2a-3d58bdf3165f",
+      "label": "Let It Snow! at Lee Tung Avenue",
+      "values": {
+        "title": "Let It Snow! at Lee Tung Avenue",
+        "planned_start_time": "19:00:00",
+        "planned_end_time": "19:10:00",
+        "expected_duration_minutes": 10,
+        "sequence": 124,
+        "transport_instructions": "Watch the 19:00 snowfall for about ten minutes. Follow staff directions on the pedestrian avenue.",
+        "details": {
+          "booking": "not-required",
+          "fallback": "If delayed, take the 19:30 session and shift the Peak visit. Prioritise the terrace before last admission and keep the return tram.",
+          "crowdNote": "Use the preceding ten minutes to find a viewing position.",
+          "quickNote": "19:00 snowfall target; this is part of the route, followed by the night Peak.",
+          "timingType": "FIXED",
+          "eventStatus": "Current Starry Presents event listing includes 26 Dec. Recheck Lee Tung Avenue organiser notices for changes/weather cancellations.",
+          "operatingHours": "26 Dec listing: 19:00, 19:30, 20:00, 20:30 and 21:00; about 10 min/session. Festive lights from 17:00, extended to midnight on 24–26 Dec.",
+          "scheduleSensitive": true,
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "title": "2e0f841d895c75d0b339035582732feff47d646837986f6f87ef6dcb6c331714",
+        "planned_start_time": "f995ce8b76484e9d0247bc8e09f92be2bfc5f08fef38f9a4a94ad80f8e820897",
+        "planned_end_time": "a9f9d235126fefdf1d163a5cecee6dbe11b467e73d054e8571a8b0ca30b5095f",
+        "expected_duration_minutes": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569",
+        "sequence": "1be00341082e25c4e251ca6713e767f7131a2823b0052caf9c9b006ec512f6cb",
+        "transport_instructions": "07dcc88fdb48faa9323ca85cfcf788ffc3ac30b1a01b50f7323b5b8dc9f34951",
+        "details": "26c8e3333cf0fbe3e8beeac28a6e37987086e5488341829703e2866ed7162606"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a2181976-fd09-5e19-b56d-1e2749bd14b6",
+      "label": "Walk to the Peak-bound Amoy Street stop",
+      "values": {
+        "date": "2026-12-26",
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "sequence": 125,
+        "item_type": "transport",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Walk to the Peak-bound Amoy Street stop",
+        "details": {
+          "timingType": "TARGET",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "Lee Tung Avenue → Queen’s Road East → Amoy Street stop 002481. Check the pole for Citybus 15 towards The Peak.",
+              "approxDurationMinutes": 10,
+              "approxCost": "HK$0/person · HK$0/two"
+            }
+          ],
+          "recommended": "Walk",
+          "farePerPerson": "HK$0",
+          "fareForTwo": "HK$0",
+          "fallback": "Check Citybus live arrivals and signed diversions. Use a legal taxi pickup if access is disrupted.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "planned_start_time": "19:10:00",
+        "planned_end_time": "19:20:00",
+        "expected_duration_minutes": 10,
+        "recommended_departure_time": "19:10:00",
+        "transport_instructions": "Lee Tung Avenue → Queen’s Road East → Amoy Street stop 002481. Check the pole for Citybus 15 towards The Peak. ",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Lee+Tung+Avenue%2C+Wan+Chai%2C+Hong+Kong&destination=Amoy+Street%2C+Queen%27s+Road+East%2C+Wan+Chai%2C+Hong+Kong&travelmode=walking"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "36ed3473-77fd-4241-937c-9ab561ff20cf",
+      "label": "Citybus 15 from Wan Chai to The Peak",
+      "values": {
+        "title": "Citybus 15 from Wan Chai to The Peak",
+        "planned_start_time": "19:20:00",
+        "planned_end_time": "20:25:00",
+        "recommended_departure_time": "19:20:00",
+        "sequence": 126,
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Amoy+Street%2C+Queen%27s+Road+East%2C+Wan+Chai%2C+Hong+Kong&destination=Peak+Road+Garden%2C+outside+The+Peak+Tower%2C+Hong+Kong&travelmode=transit",
+        "transport_instructions": "At Amoy Street stop 002481, board Citybus 15 signed The Peak. Check live arrivals. From the Peak terminus walk to Peak Road Garden.",
+        "details": {
+          "fallback": "If Bus 15 has a long wait, use a legal taxi pickup if roads are moving. Central/Hong Kong Station for GMB1 remains an alternative, not the default Wan Chai route.",
+          "crowdNote": "Check live Citybus arrivals. Full buses, Peak Road and Stubbs Road traffic can push the 20:25 target later.",
+          "quickNote": "Bus 15 boards close to Lee Tung and saves the Central backtrack. Both road journey times and holiday waits are estimates.",
+          "fareForTwo": "HK$26 for Bus 15. MTR + minibus alternative HK$33.40/two.",
+          "timingType": "TARGET",
+          "recommended": "Citybus 15",
+          "farePerPerson": "Citybus 15 HK$13/adult; Green Minibus 1 HK$11.80/adult plus MTR to Central.",
+          "operatingHours": "Bus 15 published Central departures about 06:15–00:15; Peak departures on public holidays about 07:00–01:00. GMB1 from Hong Kong Station 06:20–00:00 daily; Peak→Central on public holidays 07:00–00:00. Recheck Citybus/TD holiday notices.",
+          "transportOptions": [
+            {
+              "name": "Citybus 15",
+              "notes": "Allow 55–70 min from Lee Tung including the preceding walk. Holiday queues and traffic can add time.",
+              "route": "Amoy Street stop 002481, Queen’s Road East → Citybus 15 towards The Peak → Peak terminus → Peak Road Garden.",
+              "approxCost": "HK$13/adult · HK$26/two",
+              "approxDurationMinutes": 65
+            },
+            {
+              "name": "MTR + Green Minibus 1",
+              "notes": "65–85 min door to door estimated. Minibus ride 25–30 min; fewer seats can mean waiting for the next. Returns to Hong Kong Station/IFC, not the pier.",
+              "route": "Wan Chai → Island line towards Kennedy Town → Central → walk through Hong Kong Station to IFC PTI → GMB1 to The Peak.",
+              "approxCost": "HK$4.90 MTR + HK$11.80 GMB = HK$16.70/adult · HK$33.40/two",
+              "approxDurationMinutes": 75
+            },
+            {
+              "name": "Taxi",
+              "notes": "About 30–50 min with pickup/traffic and viewpoint walk; alternative only.",
+              "route": "Legal Wan Chai pickup near Lee Tung Avenue → Peak Galleria.",
+              "approxCost": "HK$100–160/car, estimate",
+              "approxDurationMinutes": 40
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "planningAssumption": "Bus 15: scenic double-decker via Central/Wan Chai, about 45–50 min for the full Central–Peak run in ordinary conditions, HK$13; reaches the Central ferry-pier area. Green Minibus 1: more direct, about 25–30 min ride, HK$11.80; fewer seats, may need the next vehicle. Its Central terminus is Hong Kong Station/IFC, then a 10–15 min pier walk.",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "title": "b198be13c91b939c1c60cac8aa733a190aecc5b3f1b5c38b54d212bd7cb314cd",
+        "planned_start_time": "a9f9d235126fefdf1d163a5cecee6dbe11b467e73d054e8571a8b0ca30b5095f",
+        "planned_end_time": "f4bf6771ca1d0ef856599a1b6ae5677a95b83444e67ab388a4bf4a0f2d973e36",
+        "recommended_departure_time": "a9f9d235126fefdf1d163a5cecee6dbe11b467e73d054e8571a8b0ca30b5095f",
+        "sequence": "0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67",
+        "maps_url": "7354eaac26926692c6b42b27e5cb4b3a9dfdd8ad621a50704f187e4e7af5e203",
+        "transport_instructions": "7b27e7d4106a90599a1568e422f4c1459f8627401ffce4675f3afe8319c77726",
+        "details": "51b4926bd1708a40e33c9d956b510338af0df47f814eb9b5fcaca4f4ca463133"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2f89a4a1-ba32-52a5-b02f-377566cfe0dd",
+      "label": "HSBC Life Illuminations at The Peak",
+      "values": {
+        "date": "2026-12-26",
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "sequence": 128,
+        "item_type": "attraction",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "HSBC Life Illuminations at The Peak",
+        "details": {
+          "timingType": "FIXED",
+          "operatingHours": "Daily 19:30, 20:30 and 21:30. About ten minutes each.",
+          "weather": "Outdoor performance subject to weather.",
+          "quickNote": "Enter the garden without using the Sky Terrace ticket.",
+          "fallback": "If arriving between 20:30 and 21:00, use the terrace first and try the 21:30 show if the return queue allows.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "4c07f5bf-77f4-4b1f-af7b-c4a08062f71e",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Peak+Road+Garden%2C+outside+The+Peak+Tower%2C+Hong+Kong",
+        "description": "Free outdoor 3D projection at Peak Road Garden, outside The Peak Tower.",
+        "planned_start_time": "20:30:00",
+        "planned_end_time": "20:40:00",
+        "expected_duration_minutes": 10,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "cd2b3af7-0a07-46ac-a91b-3b4e4ad1b17f",
+      "label": "Sky Terrace 428 at night",
+      "values": {
+        "title": "Sky Terrace 428 at night",
+        "description": "Use the single included terrace entry for 30–35 minutes of skyline views.",
+        "planned_start_time": "20:45:00",
+        "planned_end_time": "21:20:00",
+        "expected_duration_minutes": 35,
+        "booking_id": "30410e65-7670-4959-b6b5-a322d3d7f88c",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Sky+Terrace+428%2C+The+Peak+Tower",
+        "transport_instructions": "After the projection, enter The Peak Tower for Sky Terrace 428. If already redeemed in the morning, choose a nearby free viewpoint.",
+        "details": {
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "timingType": "TARGET",
+          "operatingHours": "Terrace closes at 22:00. Verify last admission separately.",
+          "fallback": "If very late, prioritise terrace entry and the unused return tram. If the ticket was used this morning, use nearby free viewpoints. Avoid the full Lugard Road walk after dark."
+        }
+      },
+      "before": {
+        "title": "10aef46d00c99626aba5d6c8f610a16fd6a9debc74399fa9effe6a7771b21651",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "f4bf6771ca1d0ef856599a1b6ae5677a95b83444e67ab388a4bf4a0f2d973e36",
+        "planned_end_time": "acb44a9d1f807ae000fc732433aa71d4032fbd30f9fc132eb8de478a58ab982f",
+        "expected_duration_minutes": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c",
+        "booking_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "252b6fd100ad67bfdbca996c75cec922df3b491b6729f02ab8f8f2f471e49f87",
+        "details": "6b73ecbd1d70ec9fa778f1a6f6433dcd334d37edc551954842e17036fce332e0"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e06d6033-026b-4356-ba81-cd634d7990d9",
+      "label": "Ruby priority return tram to Garden Road",
+      "values": {
+        "title": "Ruby priority return tram to Garden Road",
+        "description": "Use both saved Ruby return tickets. Sit on the left when facing downhill for harbour views, if available.",
+        "planned_start_time": "21:20:00",
+        "planned_end_time": "22:05:00",
+        "expected_duration_minutes": 45,
+        "recommended_departure_time": "21:20:00",
+        "booking_id": "30410e65-7670-4959-b6b5-a322d3d7f88c",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Peak+Tram+Upper+Terminus%2C+Hong+Kong",
+        "transport_instructions": "Upper Terminus → Ruby priority access → Garden Road Lower Terminus. Prefer the left side facing downhill. Includes access, queue and ride. Ask staff whether Ruby holders need Easy Queue registration.",
+        "details": {
+          "transportOptions": [
+            {
+              "name": "Peak Tram — Ruby return",
+              "route": "Upper Terminus → Ruby priority access → Garden Road Lower Terminus. Prefer the left side facing downhill.",
+              "approxDurationMinutes": 45,
+              "approxCost": "Prepaid · HK$0 additional for both adults",
+              "notes": "Includes access, queue and ride. Ask staff whether Ruby holders need Easy Queue registration."
+            },
+            {
+              "name": "Citybus 15 — tram fallback",
+              "notes": "55–75 min estimated including waits/traffic and final walk; use if tram unavailable.",
+              "route": "The Peak bus terminus → Central Ferry Piers / Star Ferry stop → Pier 7.",
+              "approxCost": "HK$13/adult · HK$26/two",
+              "approxDurationMinutes": 65
+            },
+            {
+              "name": "Green Minibus 1 — tram fallback",
+              "notes": "45–60 min estimated; limited seats may mean another vehicle. Does not end at the pier.",
+              "route": "The Peak terminus → Hong Kong Station/IFC PTI → 10–15 min walk to Pier 7.",
+              "approxCost": "HK$11.80/adult · HK$23.60/two",
+              "approxDurationMinutes": 55
+            }
+          ],
+          "recommended": "Peak Tram — Ruby return",
+          "farePerPerson": "HK$0 additional",
+          "fareForTwo": "HK$0 additional",
+          "fallback": "If tram service stops, use Bus 15 to the ferry piers or GMB 1 to IFC. Adjust or skip the Garden Road walk to match your arrival point.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "timingType": "TARGET",
+          "crowdNote": "Boarding depends on the holiday queue. Recheck the last tram, currently 23:00."
+        }
+      },
+      "before": {
+        "title": "873de0b9fb15631643241385cf6fefa448ba3b125738d5aa995675bf9ce9182e",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "acb44a9d1f807ae000fc732433aa71d4032fbd30f9fc132eb8de478a58ab982f",
+        "planned_end_time": "e21d1b8ae3c66bff2325ab25433875520f447c1c1bcde6a60d2c6616cf095949",
+        "expected_duration_minutes": "108c995b953c8a35561103e2014cf828eb654a99e310f87fab94c2f4b7d2a04f",
+        "recommended_departure_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "booking_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "6cd5fc72d03c241045f2ec6bfed9d51ccb26aaca953b555fdc8bdb15c831dda1",
+        "transport_instructions": "8c480ac912dacd106672759d44e0225d1ebd51f2e0ed9b9141f6d46866f6f2b2",
+        "details": "eb108f44891778d7ade1650e04dac99ec0fd9c3d66b02e04cec0fe9ce0f7d2aa"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7e6d4210-67c9-569d-a81d-4de9ea0ea992",
+      "label": "Walk from Garden Road to Central Pier 7",
+      "values": {
+        "date": "2026-12-26",
+        "itinerary_day_id": "19dce530-942d-44aa-8bcf-611bcb64f5c5",
+        "sequence": 137,
+        "item_type": "transport",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Walk from Garden Road to Central Pier 7",
+        "details": {
+          "timingType": "TARGET",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "Garden Road Lower Terminus → signed pedestrian crossings through Central → waterfront footbridges → Central Pier 7.",
+              "approxDurationMinutes": 30,
+              "approxCost": "HK$0/person · HK$0/two"
+            }
+          ],
+          "recommended": "Walk",
+          "farePerPerson": "HK$0",
+          "fareForTwo": "HK$0",
+          "fallback": "Allow 20–30 min. If the ferry has finished or piers are inaccessible, use Central MTR directly to Yau Ma Tei.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "30b6af9e-bfe6-4ea3-8626-a760c3e8a9e8",
+        "planned_start_time": "22:05:00",
+        "planned_end_time": "22:35:00",
+        "expected_duration_minutes": 30,
+        "recommended_departure_time": "22:05:00",
+        "transport_instructions": "Garden Road Lower Terminus → signed pedestrian crossings through Central → waterfront footbridges → Central Pier 7. ",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Peak+Tram+Lower+Terminus%2C+Garden+Road%2C+Hong+Kong&destination=Central+Pier+7%2C+Hong+Kong&travelmode=walking"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c546b175-ed05-4988-8895-aad39bebf95c",
+      "label": "Star Ferry Central → Tsim Sha Tsui",
+      "values": {
+        "planned_start_time": "22:35:00",
+        "planned_end_time": "23:00:00",
+        "expected_duration_minutes": 25,
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Central+Pier+7%2C+Hong+Kong",
+        "transport_instructions": "Board the next available Star Ferry from Central Pier 7 to Tsim Sha Tsui. Allow for queueing and the roughly nine-minute crossing.",
+        "details": {
+          "fallback": "If ferry service has ended, pier access is too late or staff advise no suitable departure, walk to Central MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → hotel. This replaces the ferry and following TST transfer.",
+          "quickNote": "22:35 is an approximate pier arrival. Take whichever sailing is available.",
+          "fareForTwo": "HK$13 upper deck; or HK$11.20 lower.",
+          "timingType": "FLEXIBLE",
+          "recommended": "Star Ferry",
+          "farePerPerson": "Star Ferry upper deck HK$6.50 on 26 Dec public holiday.",
+          "operatingHours": "Central→TST Sat/Sun/public holidays: 07:25–22:40 every 6–8 min; 22:40–23:30 every 10–12 min. Listed last Central departure 23:30; recheck Boxing Day timetable/controls.",
+          "transportOptions": [
+            {
+              "name": "Star Ferry",
+              "notes": "20–30 min queue/boarding/crossing allowance; about 9 min on the water. No fixed sailing target.",
+              "route": "Central Pier 7 → next available Tsim Sha Tsui sailing.",
+              "approxCost": "Upper HK$6.50/adult · HK$13/two; lower HK$5.60/adult · HK$11.20/two",
+              "approxDurationMinutes": 30
+            },
+            {
+              "name": "MTR directly to hotel",
+              "notes": "35–45 min estimated; use if the ferry has ended or pier arrival is too late. Replaces both ferry and TST hotel leg.",
+              "route": "Central Pier area → Central MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → hotel.",
+              "approxCost": "HK$13.20/adult · HK$26.40/two",
+              "approxDurationMinutes": 40
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "e21d1b8ae3c66bff2325ab25433875520f447c1c1bcde6a60d2c6616cf095949",
+        "planned_end_time": "66e2bd6e7067373207ada1efc5573a53166a936d6d30d1f869719161c9cd74bb",
+        "expected_duration_minutes": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "85f25252e3e6263c743895e5859092a267d8b25f9d2f938dc3ad1d94fe4bd9bd",
+        "details": "3dd6cf5c67b2642d940c9b43ce43cc2fc3f08b631f593d8355609632db8a6a02"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "491b6094-d214-44bc-a03a-623f8dfc3455",
+      "label": "Tsim Sha Tsui → hotel / supper if needed",
+      "values": {
+        "planned_start_time": "23:00:00",
+        "planned_end_time": "23:30:00",
+        "expected_duration_minutes": 30,
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Star+Ferry+Pier&destination=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&travelmode=transit",
+        "details": {
+          "fallback": "This block follows the actual ferry arrival and shifts with it. Skip it if returning directly from Central by MTR; take supper only if hungry.",
+          "timingType": "FLEXIBLE",
+          "recommended": "MTR + walk",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "notes": "30–40 min including pier/station/hotel walks and train wait.",
+              "route": "TST pier → Tsim Sha Tsui MTR → Yau Ma Tei Exit C → 6 Arthur Street.",
+              "approxCost": "HK$4.90/adult · HK$9.80/two",
+              "approxDurationMinutes": 40
+            },
+            {
+              "name": "Walk",
+              "notes": "40–50 min, more tiring after the long day.",
+              "route": "TST pier → Nathan Road / Jordan → Man Ming Lane / Arthur Street → hotel.",
+              "approxCost": "HK$0",
+              "approxDurationMinutes": 45
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "farePerPerson": "HK$4.90 adult Octopus",
+          "fareForTwo": "HK$9.80"
+        }
+      },
+      "before": {
+        "planned_start_time": "66e2bd6e7067373207ada1efc5573a53166a936d6d30d1f869719161c9cd74bb",
+        "planned_end_time": "23d94bbf0ee125d9f461504e3e26112fdae923d04a1dc84515d76bd8b43b38c0",
+        "expected_duration_minutes": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "f8f5461ccea4ef041879276d0b177d19e6466b57ba716a8bd63b659fe879771e"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "f2fd1832-6b42-4372-a178-1bdd8bf114f2",
+      "label": "Easy local morning",
+      "values": {
+        "planned_end_time": "11:45:00",
+        "expected_duration_minutes": 75,
+        "transport_instructions": "Explore Jordan streets, daytime Temple Street, Nathan Road or Kowloon Park. Keep the route local and leave time to walk to Woosung Street."
+      },
+      "before": {
+        "planned_end_time": "f8f5d1ed60c4f9400a26c253a7f1d81da3e0bceddcce9e694254672a1672662d",
+        "expected_duration_minutes": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763",
+        "transport_instructions": "a1e3633e9366303e684c01cd989312c949c6b2b1abf1bea6ed1aebf90006f53b"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "eb40783b-6884-491f-a970-0c164f629f25",
+      "label": "Wing Fat Seafood lunch",
+      "values": {
+        "description": "Shop 6–8, Temporary Cooked Food Hawker Bazaar, 29–39 Woosung Street, Jordan",
+        "planned_start_time": "12:00:00",
+        "planned_end_time": "13:30:00",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Wing+Fat+Seafood%2C+29%E2%80%9339+Woosung+Street%2C+Jordan%2C+Hong+Kong",
+        "transport_instructions": "Share roast pigeon if available, garlic-steamed razor clams or salt-and-pepper squid, Chinese broccoli and rice. Ask the market price before ordering seafood.",
+        "details": {
+          "timingType": "TARGET",
+          "quickNote": "Share roast pigeon if available, garlic-steamed razor clams or salt-and-pepper squid, Chinese broccoli and rice. Ask the market price before ordering seafood.",
+          "operatingHours": "OpenRice lists lunch 11:00–14:00. Confirm holiday operation before going.",
+          "dietaryNote": "No beef or beef broth. Confirm stocks and sauces."
+        }
+      },
+      "before": {
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "6f76e8da871e0c506a93aea5f74a677c199b101fd62b57b873551415c87dc4c9",
+        "planned_end_time": "4421dc2145c1e57f219524b25616dfb3a583b3077c2b51f4dc520358e17edb46",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "edaf96fe2e5ac5b240b01aa6e5a5f97b8e355778be959b65470b7cca702b5b0f",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a359452a-d7de-4320-90a9-fadd3b93e754",
+      "label": "Hotel rest after lunch",
+      "values": {
+        "title": "Hotel rest after lunch",
+        "description": "Head back to Bridal Tea House for a quiet afternoon break.",
+        "planned_start_time": "13:30:00",
+        "planned_end_time": "15:30:00",
+        "expected_duration_minutes": 120
+      },
+      "before": {
+        "title": "79e49e5de6877392a841342510260ad9a166905a49a212275f73b951dacf2809",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "ab8ea6e783863fd43b5bf9e299bd6e6162722185da4ee42a3fe16de2281d617b",
+        "planned_end_time": "281317c200830be8161c2359f7b83ac37f3340c0c95a31f63dc850e9353608e4",
+        "expected_duration_minutes": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a6b1785e-7a92-4379-be03-9a536d98bd69",
+      "label": "Optional local shopping or Olympian City",
+      "values": {
+        "title": "Optional local shopping or Olympian City",
+        "description": "Stay nearby, browse Mong Kok, or visit Olympian City. If already at Olympian City, scout the walking approach to Landing No. 4.",
+        "item_type": "activity",
+        "place_id": null,
+        "planned_end_time": "18:00:00",
+        "expected_duration_minutes": 150,
+        "priority": "OPTIONAL",
+        "transport_instructions": null,
+        "details": {
+          "timingType": "OPTIONAL",
+          "fallback": "Stay near the hotel if tired. Return in time for dinner."
+        }
+      },
+      "before": {
+        "title": "32b0f1959c81230cea9b27d5110b99b99433541c6d1c67bfdc75eadef27354a0",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "item_type": "b44b75350f7378905381fb7760c56076471463c57df3db3618811e1fe4149a91",
+        "place_id": "0e650dea6b13087b31adce79a2c458bc9f3560e3b806d30e554336d7467a065d",
+        "planned_end_time": "8e6e1745e403c0e0f402f0cddd9289f44139ab14911583974049b4671c10ab51",
+        "expected_duration_minutes": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c",
+        "priority": "d5af10d35cfe6401cd2b64d8cbf0c8aedb7953c3606d7d28d85c5ea53d0217c8",
+        "transport_instructions": "b090408d7e33b5564f746a1a4ed2ced56f5e5af40366ebc0ef291fa026c970cb",
+        "details": "a0c17eec3b69e89d7cb4f9552951bbfb54673cbae181d809aa9d7e92ce4ed68a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2eebb3c3-d5ac-43d7-9d74-5ab1a16823ed",
+      "label": "Dinner near the hotel",
+      "values": {
+        "title": "Dinner near the hotel",
+        "description": "Have a proper dinner in Jordan or Yau Ma Tei before boarding. The yacht serves snacks and soft drinks.",
+        "item_type": "food",
+        "place_id": null,
+        "planned_start_time": "18:00:00",
+        "expected_duration_minutes": 60,
+        "transport_instructions": null,
+        "details": {
+          "timingType": "TARGET",
+          "dietaryNote": "Choose seafood, pork or chicken. Ask about beef broth."
+        }
+      },
+      "before": {
+        "title": "7509cabef8513f6a720a9a40830d5c517c92d9805377077f9b917fcd96cad4ce",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "item_type": "2b432b17a803dbcbba65499bb3f011514596bc1aff541e84bd8d60b94f78efa4",
+        "place_id": "0e650dea6b13087b31adce79a2c458bc9f3560e3b806d30e554336d7467a065d",
+        "planned_start_time": "8e6e1745e403c0e0f402f0cddd9289f44139ab14911583974049b4671c10ab51",
+        "expected_duration_minutes": "bc52dd634277c4a34a2d6210994a9a5e2ab6d33bb4a3a8963410e00ca6c15a02",
+        "transport_instructions": "ce457a98bbed969d1a64c805a72250a01232646e7ec2fa65d11e7007a5291c94",
+        "details": "78d950c61e703e7bf43b5e1ec171e6b2631a67fc070c6be595f623ccc7244056"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "b0897289-1760-4c55-b6e3-9707f339303b",
+      "label": "Hotel rest and prepare for the cruise",
+      "values": {
+        "title": "Hotel rest and prepare for the cruise",
+        "description": "Freshen up and save the Group A voucher, pier map and CRUX contact offline.",
+        "item_type": "rest",
+        "place_id": "d01f6794-24f0-407c-a633-90f232bca521",
+        "planned_end_time": "20:45:00",
+        "expected_duration_minutes": 105,
+        "transport_instructions": null,
+        "details": {
+          "timingType": "BUFFER",
+          "carry": [
+            "KKday e-voucher and ID",
+            "Warm layer",
+            "Charged phone, power bank and offline Maps"
+          ]
+        }
+      },
+      "before": {
+        "title": "648888fc938e6a4749a60ed47a50d7afe524b24bf140ec45434f30463554031f",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "item_type": "00091aa568cb13873d1e8b761941b4ab506f6fc56867b6d5a6f4fc8c8539d810",
+        "place_id": "0e650dea6b13087b31adce79a2c458bc9f3560e3b806d30e554336d7467a065d",
+        "planned_end_time": "c255fae943e8f5652b56869bafef6d081eb69773413d2f2dc5ae14f8944241de",
+        "expected_duration_minutes": "9cfd3c755be26b4e1645918e2a64a26e3d851ede421e0b257f783b443bc443d1",
+        "transport_instructions": "40e2cf952e1ccf7073deaacb5213bd6c13e9c422b614b8b6514d0988e2098f8d",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e515f874-095a-5376-93a7-0abdad586c64",
+      "label": "Leave Bridal Tea House for Hoi Fai Road",
+      "values": {
+        "date": "2026-12-31",
+        "itinerary_day_id": "f49f1546-768c-41b3-8f0f-a9ac43f644a8",
+        "sequence": 71,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Leave Bridal Tea House for Hoi Fai Road",
+        "details": {
+          "timingType": "TARGET"
+        },
+        "place_id": "d01f6794-24f0-407c-a633-90f232bca521",
+        "description": "Check operator messages and the meeting pin. Leave from 6 Arthur Street by 21:00.",
+        "planned_start_time": "20:45:00",
+        "planned_end_time": "21:00:00",
+        "expected_duration_minutes": 15
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "4f6237a6-8dd3-5923-b211-d49aee5ea9d5",
+      "label": "Walk to Typhoon Shelter Landing No. 4",
+      "values": {
+        "date": "2026-12-31",
+        "itinerary_day_id": "f49f1546-768c-41b3-8f0f-a9ac43f644a8",
+        "sequence": 72,
+        "item_type": "transport",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Walk to Typhoon Shelter Landing No. 4",
+        "details": {
+          "timingType": "TARGET",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "6 Arthur Street → pedestrian routes west via Mong Kok / Olympian City → Hoi Fai Road → Landing No. 4 (油麻地避風塘4號碼頭).",
+              "approxDurationMinutes": 50,
+              "approxCost": "HK$0/person · HK$0/two",
+              "notes": "Usually 30–50 min. Reserve up to 70 min for crowds, signed crossings, footbridges and finding KP039. Stay on pedestrian routes across major roads."
+            },
+            {
+              "name": "Taxi",
+              "route": "Hotel → nearest legal drop-off on Hoi Fai Road → walk to public landing No. 4.",
+              "approxDurationMinutes": 20,
+              "approxCost": "Estimated HK$65–80/car for the nearby Yau Ma Tei–Olympic route (about HK$33–40 each if shared). The actual pier meter, waiting and detours can cost more.",
+              "notes": "10–20 min in ordinary traffic. Allow considerably longer on NYE."
+            }
+          ],
+          "recommended": "Walk",
+          "farePerPerson": "HK$0 walking",
+          "fareForTwo": "HK$0 walking",
+          "fallback": "Use a taxi only if streets and drop-off access are open. The MTR route via Olympic requires interchanges. Confirm the exact entrance with CRUX.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        },
+        "place_id": "900dbe07-60ba-5dab-ae80-dc4020443066",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&destination=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui&travelmode=walking",
+        "planned_start_time": "21:00:00",
+        "planned_end_time": "22:10:00",
+        "expected_duration_minutes": 70,
+        "recommended_departure_time": "21:00:00",
+        "transport_instructions": "6 Arthur Street → pedestrian routes west via Mong Kok / Olympian City → Hoi Fai Road → Landing No. 4 (油麻地避風塘4號碼頭). Usually 30–50 min. Reserve up to 70 min for crowds, signed crossings, footbridges and finding KP039. Stay on pedestrian routes across major roads.",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1ff82da7-9a76-5c45-8d5c-3d3b0cffc4fa",
+      "label": "Early arrival at Landing No. 4",
+      "values": {
+        "date": "2026-12-31",
+        "itinerary_day_id": "f49f1546-768c-41b3-8f0f-a9ac43f644a8",
+        "sequence": 73,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Early arrival at Landing No. 4",
+        "details": {
+          "timingType": "BUFFER",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "quickNote": "CRUX Global Hotel Reservation Limited +852 2521 0015. KKday support service@kkday.com. Have the saved voucher and ID ready."
+        },
+        "place_id": "900dbe07-60ba-5dab-ae80-dc4020443066",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui",
+        "description": "Aim to arrive by 22:10–22:20. Check the landing number and find CRUX staff on the Hoi Fai Road side.",
+        "planned_start_time": "22:10:00",
+        "planned_end_time": "22:30:00",
+        "expected_duration_minutes": 20,
+        "booking_id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "33bc01bd-037a-55b6-aa57-d29e0baa0d61",
+      "label": "Meet the Group A yacht operator",
+      "values": {
+        "date": "2026-12-31",
+        "itinerary_day_id": "f49f1546-768c-41b3-8f0f-a9ac43f644a8",
+        "sequence": 74,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Meet the Group A yacht operator",
+        "details": {
+          "timingType": "FIXED",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED"
+        },
+        "place_id": "900dbe07-60ba-5dab-ae80-dc4020443066",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui",
+        "description": "Official 22:30 meeting at Landing No. 4. Present the KKday voucher and identification as required.",
+        "planned_start_time": "22:30:00",
+        "planned_end_time": "22:45:00",
+        "expected_duration_minutes": 15,
+        "booking_id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "5bb14d41-0e0c-5d23-965d-2f65218c8e69",
+      "label": "Board the New Year’s Eve fireworks yacht",
+      "values": {
+        "date": "2026-12-31",
+        "itinerary_day_id": "f49f1546-768c-41b3-8f0f-a9ac43f644a8",
+        "sequence": 75,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Board the New Year’s Eve fireworks yacht",
+        "details": {
+          "timingType": "FIXED",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "eventStatus": "Boat position, views and return pier depend on marine controls and the operator."
+        },
+        "place_id": "900dbe07-60ba-5dab-ae80-dc4020443066",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui",
+        "description": "22:45 boarding and departure. Group A is the yacht-only package for two, with onboard snacks and unlimited soft drinks.",
+        "planned_start_time": "22:45:00",
+        "planned_end_time": "23:55:00",
+        "expected_duration_minutes": 70,
+        "booking_id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "64c4f7ec-989e-437b-8d5c-24255314ec33",
+      "label": "New Year’s countdown onboard",
+      "values": {
+        "title": "New Year’s countdown onboard",
+        "place_id": null,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "booking_id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+        "transport_instructions": "Stay onboard for the Victoria Harbour countdown. Midnight and the return are on the 1 January plan.",
+        "details": {
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "timingType": "TARGET",
+          "eventStatus": "HKTB has announced midnight harbour fireworks. Display length and marine arrangements await final notices."
+        }
+      },
+      "before": {
+        "title": "72875128ffad7de13d5a11c21cf449a6c3730412b3a02cd8844ad06de1d51cbc",
+        "place_id": "0e650dea6b13087b31adce79a2c458bc9f3560e3b806d30e554336d7467a065d",
+        "estimated_cost": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost_currency": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "booking_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "b6f9cd7d56a92f20fe674df45e5998261ea7958cf9e98d44fb81d1b23f9ca0cd",
+        "details": "78d950c61e703e7bf43b5e1ec171e6b2631a67fc070c6be595f623ccc7244056"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a5409276-805e-4f63-818f-e1b67c34edb9",
+      "label": "Midnight fireworks aboard the yacht",
+      "values": {
+        "title": "Midnight fireworks aboard the yacht",
+        "place_id": null,
+        "planned_end_time": "00:20:00",
+        "expected_duration_minutes": 20,
+        "sequence": 0,
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "booking_id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+        "transport_instructions": "Watch the expected Victoria Harbour fireworks onboard. 00:20 is the operator’s estimated end of this cruise segment.",
+        "details": {
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "timingType": "TARGET",
+          "quickNote": "Fireworks duration and sightlines depend on the final programme, weather and boat position."
+        }
+      },
+      "before": {
+        "title": "9e6af721fef99474672cb32b08653754e80debdb749b4d2996b76b0bcdbf09c3",
+        "place_id": "0e650dea6b13087b31adce79a2c458bc9f3560e3b806d30e554336d7467a065d",
+        "planned_end_time": "81f4edaaad9f211158a88b1cadb5c4ae984d2c62806efbace192f9d992caa3e9",
+        "expected_duration_minutes": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+        "sequence": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "estimated_cost": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost_currency": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "booking_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "00e1eec21f40c36da089e0d203d270c8bafaf1be4e82cd06f845433dce27f50b",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "629763e5-bda0-53b0-aac6-15b29541d044",
+      "label": "Disembark at the designated city pier",
+      "values": {
+        "date": "2027-01-01",
+        "itinerary_day_id": "80554de2-23e8-463f-8799-1497b2bdc9c3",
+        "sequence": 1,
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "title": "Disembark at the designated city pier",
+        "details": {
+          "timingType": "FLEXIBLE",
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "fallback": "Government restrictions or operations can change the return time and pier."
+        },
+        "place_id": "900dbe07-60ba-5dab-ae80-dc4020443066",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui",
+        "description": "Operator estimates 00:25–00:45, expecting Landing No. 4. Confirm the actual landing with crew before setting off.",
+        "planned_start_time": "00:25:00",
+        "planned_end_time": "00:45:00",
+        "expected_duration_minutes": 20,
+        "booking_id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "756c599c-474b-4d96-bf62-7e20cf86d416",
+      "label": "Return from the yacht to Bridal Tea House",
+      "values": {
+        "title": "Return from the yacht to Bridal Tea House",
+        "planned_start_time": "00:45:00",
+        "expected_duration_minutes": 60,
+        "recommended_departure_time": "00:45:00",
+        "estimated_cost": 0,
+        "estimated_cost_currency": "HKD",
+        "maps_url": "https://www.google.com/maps/dir/?api=1&origin=Yau+Ma+Tei+Typhoon+Shelter+Landing+No.+4%2C+Hoi+Fai+Road%2C+Tai+Kok+Tsui&destination=Bridal+Tea+House+Hotel%2C+6+Arthur+Street%2C+Yau+Ma+Tei&travelmode=walking",
+        "transport_instructions": "From Landing No. 4 → Hoi Fai Road → signed public footbridges and street crossings towards Yau Ma Tei → 6 Arthur Street. Allow 45–60 min after midnight. Use public pedestrian routes as mall passages may close.",
+        "details": {
+          "timingType": "FLEXIBLE",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "route": "From Landing No. 4 → Hoi Fai Road → signed public footbridges and street crossings towards Yau Ma Tei → 6 Arthur Street.",
+              "approxDurationMinutes": 60,
+              "approxCost": "HK$0/person · HK$0/two",
+              "notes": "Allow 45–60 min after midnight. Use public pedestrian routes as mall passages may close."
+            },
+            {
+              "name": "Taxi",
+              "route": "Legal pickup near the actual return pier → Bridal Tea House, 6 Arthur Street.",
+              "approxDurationMinutes": 20,
+              "approxCost": "Estimated HK$65–80/car for the nearby Yau Ma Tei–Olympic route (about HK$33–40 each if shared). The actual pier meter, waiting and detours can cost more.",
+              "notes": "Use only if readily available. Timing and fare change if returned to another pier."
+            }
+          ],
+          "recommended": "Walk",
+          "farePerPerson": "HK$0 walking",
+          "fareForTwo": "HK$0 walking",
+          "fallback": "If the boat lands elsewhere, get the pier name from crew, reroute to the hotel and check taxis or officially operating transport. Overnight MTR service is unconfirmed.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "title": "18fee2098aedfa4e57032f508da9434ab72c9f667164ab82c8386e990295d5b2",
+        "planned_start_time": "81f4edaaad9f211158a88b1cadb5c4ae984d2c62806efbace192f9d992caa3e9",
+        "expected_duration_minutes": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763",
+        "recommended_departure_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "estimated_cost_currency": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "c912e5b81423e4e8fb782582ad263a7917098db1cad2fdaa08e2eeda50db428f",
+        "details": "977d01097e479d8d19be9a4e87b3fe9c02ec41eb2b38cc69f6bb31f1e774a771"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a3673fdb-22b1-4f6e-9609-8e3770238189",
+      "label": "Hotel / sleep after NYE",
+      "values": {
+        "details": {
+          "timingType": "FLEXIBLE",
+          "quickNote": "10:00 brunch is flexible after a late return. Shorten Kennedy Town or skip optional Pottinger Street to keep Monster Building in daylight."
+        }
+      },
+      "before": {
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "6c111a5b-f657-4ef1-9731-87f4a3839750",
+      "label": "Transport planning assumptions",
+      "values": {
+        "body": "Arrival/SIM pickup locations and official shop hours were checked on 10 Nov 2026 against the booked vouchers and CSL/1O1O/SmarTone sources. Current shop hours are not confirmation of Christmas-day stock or acceptance of every reseller voucher. The historical airport 1O1O location is not verified as currently operating; Hankow Road is the planned redemption. All local journey times, bus/MTR/taxi budgets and queue allowances are estimates, not December departures or fare quotations. Recheck APP1933/MTR, holiday road controls and WinterFest crowd/access notices. The rest of the trip retains its latest scoped updates and their operator rechecks.\n25 Dec: watch the free TST displays on land before and after the booked RP sailing. 26 Dec: Central and Wan Chai precede the road ascent and Ruby downhill return. Confirmed Disneyland tickets are linked. 1 Jan evening returns directly from Causeway Bay via Admiralty. MTR fare matrix currently linked by MTR is effective 20 Sep 2026. Operator fares are published references; journey times, snack/taxi amounts and holiday queues are estimates. Recheck daily Disney hours/showtimes and final NYE transport.",
+        "summary": "A21 to Man Ming Lane · MTR to TST · two confirmed cruises · recheck holiday controls and pier access."
+      },
+      "before": {
+        "body": "a5fd52fe5a6b326943910c900ca01ece745fdfce3aa4f46081d518ba471f78b3",
+        "summary": "b579d4c8ab268b35f8df4dfe167564b72b020b298b54735cf937530156c1eb22"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "7438f85f-c9f8-4bc5-a995-8c22c5c534bd",
+      "label": "WinterFest — three evenings and rechecks",
+      "values": {
+        "body": "25 Dec: TST projections run 18:00–01:00. Individual starts and intervals are unpublished. See Stars of Christmas from the Cultural Centre Viewing Deck before the 19:50 RP sailing and Northern Lights at the museums after dinner. Go to Public Pier No. 2 by 19:15–19:20. Both TST projections are suspended 31 Dec, with partial suspension 28–30 Dec.\n26 Dec: Christmas Town and market 17:20–17:50, 18:00 Central light show, then MTR to Lee Tung for the 19:00 snowfall. Walk to Amoy Street for Peak-bound Citybus 15. Target the free 20:30 illumination, Sky Terrace at 20:45, Ruby return tram and next available Star Ferry. If late, use the terrace first and consider the 21:30 show. If ferry service ends, return by MTR from Central.\n1 Jan: Monster Building in daylight, westbound MTR to Causeway Bay, shared cheap snacks about 18:00, Elf Village on Lan Fong/Pak Sha Road 19:00–19:45 within the published 19:00–22:00 window, optional Mammy Pancake about 19:50 (regular closes 20:45, holiday hours unconfirmed). Market/parade/workshops need confirmed dates/times. Return via Admiralty directly to Yau Ma Tei for packing.\n31 Dec: Group A yacht from Typhoon Shelter Landing No. 4, Hoi Fai Road. Meet at 22:30, board at 22:45. HKTB has announced fireworks. Final 2026 access, marine restrictions, display duration and overnight transport are pending. A Symphony of Lights concluded on 18 Nov.\nHistorical 31 Dec 2024 only: phased Hong Kong Island road closures from 14:00, TST / West Kowloon from about 18:00, TST Star Ferry bus terminus suspended around 18:30, Central Harbour restricted from 23:00. Selected MTR lines ran overnight. The fireworks lasted 12 min. The 2025 countdown used a land-based show. Recheck the 2026 notices before leaving.\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-tsim-sha-tsui.html\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-central.html\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-causeway-bay.html\nhttps://www.discoverhongkong.com/eng/events/hong-kong-winterfest.html\nhttps://partnernet.hktb.com/sea/en/industry_news/hktb_updates/index.html?id=10028\nhttps://www.discoverhongkong.com/eng/events/new-year-countdown.html"
+      },
+      "before": {
+        "body": "6f0d71c02f16420f60ca36a64be79edef0ce47ccf1aa1cf2c55ab3db07af5022"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "808ec08c-2a6c-5796-af9b-0e3bdaf07315",
+      "label": "Roast goose, char siu & crispy pork",
+      "transforms": {
+        "body": {
+          "replace": [
+            {
+              "from": "after Aqua Luna",
+              "to": "after the RP cruise"
+            }
+          ]
+        }
+      },
+      "before": {
+        "body": "34b39674716ff7f7e3574045afffeba89ba51146a9911662092f7827aa28e841"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "c7c9a8b5-79f7-4693-be47-bb8c722c2007",
+      "label": "Mobile data & roaming",
+      "values": {
+        "body": "First phone: SmarTone physical SIM via Trip.com, U Roaming A16 at T1 Arrivals (saved hours 07:00–23:30). Open the order-detail QR, not just the email receipt. Receipt: 5GB HK/Macau shared plus 7GB passport-registration tourist bonus in the first month. SmarTone says the 7GB starts the day after activation; do not count on 12GB immediately on arrival. The receipt/operator list 15 call minutes; the saved booking title says 300, so confirm at pickup. Number retention for 365 days does not mean 365 days of included data.\nSecond phone: Agoda/KKday CSL 5G Discover Hong Kong Tourist SIM, 15 days: 80GB = 30GB HK/Macau shared + 50GB Hong Kong-only; unlimited Hong Kong local calls and CSL Wi-Fi. Bring the attached PDF and passport. Register at https://rnr.hkcsl.com/csl/ . The voucher says collect within 60 days without identifying the start date: verify validity for 25 Dec with Agoda/KKday before departure.\nAirport 1O1O: historical listings only; current official directories omit it and airport redemption is unconfirmed. Ask briefly after A01; proceed if absent/refused. Preferred pickup: 1O1O, 28 Hankow Road, TST; public holidays 11:00–20:00, target 17:35–18:05. Take the MTR from the hotel. If delayed, use SmarTone and protect RP cruise check-in. Sun Kong House csl, 2J-Q Sai Yeung Choi Street South, Mong Kok, 10:30–21:30, is fallback only. Recheck holiday hours/stock.\nBoth plans include Macau data: verify registration, expiry and remaining shared allowance before 27–28 Dec; enable roaming on the travel SIM as required. Test both phones in Macau. Do not buy a separate one-day add-on by default. Keep Jio available for OTPs as its terms allow, with Jio data roaming off. Use SmarTone hotspot temporarily if supported while CSL is uncollected.\nhttps://www.hkcsl.com/en/prepaid-sim-redemption-address-new\nhttps://www.1010.com.hk/shops\nhttps://www.smartone.com/en/mobile_and_price_plans/prepaid/data_sim_78/charges.jsp"
+      },
+      "before": {
+        "body": "2663d7e1383144848b0f21bd1ab1d202582e9cc5a75e3c9f0f8f1b294ae988a9"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "da297e8e-751c-460f-b87e-54f77c76127e",
+      "label": "Arrival at Hong Kong Airport",
+      "values": {
+        "body": "After the 13:30 landing, clear immigration and collect bags; allow 60–90 min and treat all later times as targets. Use airport Wi-Fi and save the order QR/vouchers offline.\nSmarTone: U Roaming, Terminal 1 Arrivals counter A16; saved booking hours 07:00–23:30 daily. Show the Trip.com order-detail QR and passport, complete real-name registration and test data.\nTourist Octopus: collect the TWO prepaid cards at Arrivals Hall A, A01 Eternal East; voucher hours 08:00–21:00. Each includes HK$50. Check T-Union logo and balance.\nThen spend at most 5 min asking whether a 1O1O still operates on T1 L5 and redeems this exact Agoda/KKday CSL voucher. Older references name it; the current official shop lists and designated redemption list omit the airport. Do not rely on airport redemption or search other floors.\nTarget 15:15 A21 towards Hung Hom. Alight at Man Ming Lane for Bridal Tea House. Rest until 17:10, then take the MTR to TST. Target Hankow Road 17:35–18:05 only if CSL is still needed. Withdraw a small amount of HKD if needed.\nAllow time for the public pier. Aim for 19:15–19:20 at Tsim Sha Tsui Public Pier No. 2 for the confirmed 19:50 RP cruise. If delayed, postpone CSL and use SmarTone. See Stars of Christmas from the Cultural Centre before boarding if time permits, then Northern Lights after dinner."
+      },
+      "before": {
+        "body": "7f387dc643e2bb96cf296493f2b33a04d42992c78ad7fd0311a45c5a957c302b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "3b01357e-ca07-44e1-af0c-98a72879008e",
+      "label": "Save both adult Ruby tickets for Boxing Day",
+      "values": {
+        "title": "Save both adult Ruby tickets for Boxing Day",
+        "description": "MakeMyTrip booking confirmed. Two adult vouchers share the purchaser name. Save both offline. First ride before noon on 26 Dec, single terrace entry each, saved return that night. Ask about Easy Queue at the upper terminus.",
+        "linked_itinerary_item_id": "913fff9f-75a0-478e-b74b-3663e8abe27f"
+      },
+      "before": {
+        "title": "fbc219435ea9835a93b18e493e241731fe360149946e76c0b9cefd93e5c81119",
+        "description": "a639e0addbd3b89b8efbd57038a1984584e88d345fdd485aea61192205437b06",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "6376b4de-21f6-4191-b92e-e311d58ca327",
+      "label": "Prepare for NYE crowd controls",
+      "values": {
+        "description": "Confirm the Hoi Fai Road entrance with CRUX, save the KKday voucher and map offline, charge phones/power banks and bring ID and warm layers. Check holiday traffic and marine notices. Watch for minimum-participant notification on 30 Dec."
+      },
+      "before": {
+        "description": "14a3e9eb9234b7f780eda5344d374f83b1c8ce3283dcd6b8a66050368e06d3e9"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "652cd79d-0eae-4807-b752-29ca7601505f",
+      "label": "Recheck Boxing Day WinterFest, required snowfall and return transport",
+      "values": {
+        "description": "Christmas Town 17:20–17:50, 18:00 Central show, 19:00 Let It Snow! (backups 19:30/20:00/20:30/21:00). Recheck weather, crowd access, Amoy Street Bus 15, 20:30 Peak illumination, terrace last entry, Ruby downhill and next available Star Ferry."
+      },
+      "before": {
+        "description": "cc1697a13aa7d3d5632980608089883f7a3e5a09e24505f7398692ea43caf0a7"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "d8171e49-1c0a-4325-9a2f-b7a88d174ef8",
+      "label": "Recheck official NYE fireworks, crowd-control zones and MTR hours",
+      "values": {
+        "description": "Confirm the 2026 display, traffic, marine controls, return landing and overnight services. Both TST projections are suspended on 31 Dec. Group A meets at 22:30 at Landing No. 4. Fireworks duration is still pending."
+      },
+      "before": {
+        "description": "1cea31216313548bef1089ee4603679a692cca8d274ec8e876abc2d8e46a48fc"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "30410e65-7670-4959-b6b5-a322d3d7f88c",
+      "label": "Peak Tram with Sky Terrace - Ruby Pass",
+      "transforms": {
+        "notes": {
+          "append": "\n\nTwo separate adult tickets show the same purchaser name. Both include Ruby priority at both termini, a same-day return and one Sky Terrace 428 admission each. First ride before noon on 26 Dec."
+        }
+      },
+      "before": {
+        "notes": "7a708117b70e1b7a57bc5b8a75d019f792824c62adcb22be962758f30305af9f"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "3f3738b1-55cd-4410-baa5-1e220abf144d",
+      "label": "New Year's Fireworks Cruise",
+      "transforms": {
+        "notes": {
+          "append": "\n\nGroup A yacht only. Aim for Landing No. 4 on Hoi Fai Road by 22:10–22:20. Official meeting 22:30, boarding 22:45. Minimum 30 participants. KKday notifies travellers one day before departure if the minimum is not met. Estimated return 00:25–00:45, usually Landing No. 4, subject to operational and government arrangements."
+        }
+      },
+      "before": {
+        "notes": "6987152755db39ca0475534c344bf0909a93efbf90852a6250462ca1af7a3064"
+      }
+    }
+  ]
+}

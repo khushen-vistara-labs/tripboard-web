@@ -26,6 +26,7 @@
     "update:arrival-sims": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=arrival-sims-2026-11-10.json",
     "update:winterfest": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=winterfest-2026-11-11.json",
     "update:peak-day": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=peak-day-2026-11-29.json",
+    "update:confirmed-holidays": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=confirmed-holidays-2026-12-05.json",
     "sync:trip-guide": "node --env-file=.env.local --import tsx scripts/sync-trip-guide.ts",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next --ignore-pattern .vercel --ignore-pattern .output",
     "db:generate": "drizzle-kit generate"

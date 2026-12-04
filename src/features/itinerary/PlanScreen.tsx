@@ -127,7 +127,14 @@ function TripDetails({ details, open, onToggle, hideTransportOptions = false }: 
   </div></details>;
 }
 
-function Detail({ label, value }: { label: string; value: string }) { return <div><span>{label}</span><p>{value}</p></div>; }
+function Detail({ label, value }: { label: string; value: string }) {
+  // Keep ordinary detail text intact and allow compact, labelled HTTPS links.
+  const parts = value.split(/(\[[^\]\n]+\]\(https:\/\/[^\s)]+\))/g);
+  return <div><span>{label}</span><p>{parts.map((part, index) => {
+    const link = /^\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)$/.exec(part);
+    return link ? <a key={index} href={link[2]} target="_blank" rel="noreferrer">{link[1]}</a> : part;
+  })}</p></div>;
+}
 
 function ReorderReasonModal({ onClose, onSave }: { onClose: () => void; onSave: (reason: string) => Promise<void> }) {
   const [reason, setReason] = useState(""); const [saving, setSaving] = useState(false);
