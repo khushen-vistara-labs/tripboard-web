@@ -1,0 +1,33 @@
+import { expect, test } from "@playwright/test";
+
+test("More and Today reach the same searchable, date-prioritized Trip Links", async ({ page }) => {
+  await page.goto("/more");
+  await page.locator(".loading-screen").waitFor({ state: "hidden" });
+  test.skip(await page.getByRole("heading", { name: "Your shared trip is private" }).isVisible(), "Requires the preview trip");
+  await page.getByRole("link", { name: /Trip Links/ }).click();
+  await expect(page.getByRole("heading", { name: "Trip Links", exact: true })).toBeVisible();
+  const checks = page.locator("section.guide-panel").filter({ has: page.getByRole("heading", { name: "Check Now" }) });
+  const pins = checks.locator(":scope > .guide-actions a");
+  await expect(pins.nth(0)).toHaveAttribute("href", /VPB_photo.htm$/);
+  await expect(pins.nth(1)).toHaveAttribute("href", /VPA_photo.htm$/);
+  const dates = checks.locator(":scope > details");
+  await expect(dates).toHaveCount(10);
+  await expect(dates.first().locator("summary")).toHaveText("Today · Mon, 28 Dec");
+  await expect(dates.first()).toHaveAttribute("open", "");
+  await expect(dates.nth(1)).not.toHaveAttribute("open", "");
+  const search = page.getByRole("searchbox", { name: "Search trip links", exact: true });
+  await search.fill("live photo");
+  await expect(pins).toHaveCount(2);
+  await search.fill("Ding Ding");
+  await expect(checks.getByRole("link", { name: /tram routes/ })).toBeVisible();
+  await search.fill("QR");
+  const booking = page.getByRole("link", { name: "Booking details" }).first();
+  await booking.click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.goto("/today");
+  await page.getByRole("link", { name: "Today’s Links", exact: false }).click();
+  await expect(checks.getByText("Today · Mon, 28 Dec")).toBeVisible();
+  expect(await page.locator("html").evaluate((el) => el.scrollWidth <= el.clientWidth)).toBeTruthy();
+  await page.getByRole("link", { name: "Back to More" }).click();
+  await expect(page.getByRole("link", { name: /Trip at a Glance/ }).first()).toBeVisible();
+});

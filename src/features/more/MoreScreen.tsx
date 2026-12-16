@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
-import { Bell, BellRing, BookOpenCheck, CalendarClock, Check, ChevronRight, Cloud, Copy, Download, ExternalLink, Eye, FileImage, FileText, History, LockKeyhole, LogOut, MapPinned, MapPin, Pencil, Plane, Plus, RefreshCw, Settings, Share2, ShieldCheck, Smartphone, StickyNote, Ticket, Trash2, Upload, UserMinus, Users, Volume2, Wifi, XCircle } from "lucide-react";
+import { Bell, BellRing, BookOpenCheck, CalendarClock, Check, ChevronRight, Cloud, Copy, Download, ExternalLink, Eye, FileImage, FileText, History, Link2, LockKeyhole, LogOut, MapPinned, MapPin, Pencil, Plane, Plus, RefreshCw, Settings, Share2, ShieldCheck, Smartphone, StickyNote, Ticket, Trash2, Upload, UserMinus, Users, Volume2, Wifi, XCircle } from "lucide-react";
 import type { TripBoardData } from "../trip/use-tripboard-data";
 import { getSupabaseBrowserClient } from "../../lib/supabase/client";
 import { Modal } from "../../components/ui/Modal";
@@ -11,10 +11,13 @@ import { formatDuration } from "../../lib/dates/duration";
 import { tripDateTimeInputValue, tripDateTimeToUtc } from "../../lib/dates/trip-time";
 import { isGuideNote } from "../trip/note-sections";
 
-type MoreSection = "overview" | "notes" | "bookings" | "places" | "alerts" | "members" | "activity" | "settings" | "install";
+import { TripLinks } from "../links/TripLinks";
+
+type MoreSection = "overview" | "links" | "notes" | "bookings" | "places" | "alerts" | "members" | "activity" | "settings" | "install";
 export interface InstallPromptEvent extends Event { prompt: () => Promise<void>; userChoice: Promise<{ outcome: "accepted" | "dismissed" }>; }
 
 const sections: { id: MoreSection; label: string; help: string; icon: typeof Ticket }[] = [
+  { id: "links", label: "Trip Links", help: "Live checks, vouchers and travel shortcuts", icon: Link2 },
   { id: "notes", label: "Trip Guide", help: "Quick reference for the moments you need it", icon: StickyNote },
   { id: "bookings", label: "Documents & files", help: "Bookings, travel records, and private files", icon: FileText },
   { id: "places", label: "Places", help: "Addresses and transport notes", icon: MapPin },
@@ -72,9 +75,19 @@ export function MoreScreen({ data, initialSection, installPrompt }: { data: Trip
   const openTicket = async (path?: string) => {
     if (!path) { setMessage("This preview does not include the actual private file."); return; }
     const supabase = getSupabaseBrowserClient(); if (!supabase) { setMessage("Sign in to open this private file."); return; }
-    const { data: signed, error } = await supabase.storage.from("booking-documents").createSignedUrl(path, 120);
-    if (error) { setMessage("The private file could not be opened. Try again."); return; }
-    window.open(signed.signedUrl, "_blank", "noopener,noreferrer");
+    if (!navigator.onLine) { setMessage("Reconnect to open this private file."); return; }
+    // Open on the tap so mobile browsers retain the user gesture while signing.
+    const tab = window.open("about:blank", "_blank");
+    if (tab) tab.opener = null;
+    try {
+      const { data: signed, error } = await supabase.storage.from("booking-documents").createSignedUrl(path, 120);
+      if (error || !signed) throw new Error();
+      if (tab) tab.location.replace(signed.signedUrl);
+      else window.location.assign(signed.signedUrl);
+    } catch {
+      tab?.close();
+      setMessage("The private file could not be opened. Try again.");
+    }
   };
   const downloadFiles = async (files: { name: string; path?: string }[]) => {
     if (files.length === 0) { setMessage("Add a file before downloading."); return; }
@@ -117,10 +130,11 @@ export function MoreScreen({ data, initialSection, installPrompt }: { data: Trip
   };
 
   return <>
-    <header className="screen-header"><div><p className="eyebrow">TRIP TOOLS</p><h1>{section === "overview" ? "More" : sections.find((item) => item.id === section)?.label}</h1><p>{section === "overview" ? "Documents, places, alerts, members, and settings." : sections.find((item) => item.id === section)?.help}</p></div>{section !== "overview" && <button className="button secondary" onClick={() => setSection("overview")}>Back to More</button>}</header>
+    <header className="screen-header"><div><p className="eyebrow">TRIP TOOLS</p><h1>{section === "overview" ? "More" : sections.find((item) => item.id === section)?.label}</h1><p>{section === "overview" ? "Documents, places, alerts, members, and settings." : sections.find((item) => item.id === section)?.help}</p></div>{section === "links" ? <a className="button secondary" href="/more">Back to More</a> : section !== "overview" && <button className="button secondary" onClick={() => setSection("overview")}>Back to More</button>}</header>
     {message && <div className="notice-banner" role="status">{message}<button onClick={() => setMessage("")}>Dismiss</button></div>}
     {section === "overview" && <Overview onOpen={setSection}/>}
     {section === "notes" && <ImportantNotes data={data}/>} {section === "bookings" && <Bookings data={data} onOpenTicket={openTicket} onDownload={downloadFiles} onUpload={uploadBookingFile} onReplaceFile={replaceBookingFile} onDeleteFile={deleteBookingFile} onDeleteBooking={deleteBookingSafely}/>}
+    {section === "links" && <TripLinks data={data} onOpenTicket={openTicket}/>}
     {section === "places" && <Places data={data}/>}
     {section === "alerts" && <Alerts data={data} onMessage={setMessage}/>}
     {section === "members" && <Members data={data}/>}
@@ -221,12 +235,12 @@ function NoteModal({ note, categories, onClose, onSave }: { note?: TripNote; cat
 }
 
 function Overview({ onOpen }: { onOpen: (section: MoreSection) => void }) {
-  return <div className="more-grid"><a className="more-overview-link" href="/overview"><span className="more-icon more-overview"><MapPinned size={20}/></span><div><strong>Trip at a Glance</strong><p>Your full route, day by day, in seconds</p></div><ChevronRight size={18}/></a>{sections.map((item) => { const Icon = item.icon; return <button key={item.id} onClick={() => onOpen(item.id)}><span className={`more-icon more-${item.id}`}><Icon size={20}/></span><div><strong>{item.label}</strong><p>{item.help}</p></div><ChevronRight size={18}/></button>; })}<article className="security-card"><ShieldCheck size={21}/><div><strong>Private by design</strong><p>Trip records and private files are only available to active members.</p></div></article><article className="sync-card"><Cloud size={21}/><div><strong>Everything is synced</strong><p>Offline changes automatically retry when you reconnect.</p></div></article></div>;
+  return <div className="more-grid"><a className="more-overview-link" href="/overview"><span className="more-icon more-overview"><MapPinned size={20}/></span><div><strong>Trip at a Glance</strong><p>Your full route, day by day, in seconds</p></div><ChevronRight size={18}/></a>{sections.map((item) => { const Icon = item.icon; const content = <><span className={`more-icon more-${item.id}`}><Icon size={20}/></span><div><strong>{item.label}</strong><p>{item.help}</p></div><ChevronRight size={18}/></>; return item.id === "links" ? <a className="more-overview-link" key={item.id} href="/more?section=links">{content}</a> : <button key={item.id} onClick={() => onOpen(item.id)}>{content}</button>; })}<article className="security-card"><ShieldCheck size={21}/><div><strong>Private by design</strong><p>Trip records and private files are only available to active members.</p></div></article><article className="sync-card"><Cloud size={21}/><div><strong>Everything is synced</strong><p>Offline changes automatically retry when you reconnect.</p></div></article></div>;
 }
 
 function Bookings({ data, onOpenTicket, onDownload, onUpload, onReplaceFile, onDeleteFile, onDeleteBooking }: { data: TripBoardData; onOpenTicket: (path?: string) => Promise<void>; onDownload: (files: { name: string; path?: string }[]) => Promise<void>; onUpload: (bookingId: string, file: File) => Promise<void>; onReplaceFile: (bookingId: string, oldFile: { id?: string; path?: string }, file: File) => Promise<void>; onDeleteFile: (file: { id?: string; path?: string }) => Promise<void>; onDeleteBooking: (booking: Booking) => Promise<void> }) {
   const [adding, setAdding] = useState(false); const [editing, setEditing] = useState<Booking | null>(null); const [selected, setSelected] = useState<Booking | null>(null); const [filter, setFilter] = useState<"all" | "travel" | "documents">("all"); const handledOpen = useRef(false);
-  useEffect(() => { if (handledOpen.current) return; handledOpen.current = true; queueMicrotask(() => { const booking = data.bookings.find((item) => item.id === new URLSearchParams(window.location.search).get("open")); if (booking) setSelected(booking); }); }, [data.bookings]);
+  useEffect(() => { if (handledOpen.current) return; const booking = data.bookings.find((item) => item.id === new URLSearchParams(window.location.search).get("open")); if (booking) { handledOpen.current = true; queueMicrotask(() => setSelected(booking)); } }, [data.bookings]);
   const cancel = async (booking: Booking) => { await data.editBooking(booking.id, { type: booking.type, title: booking.title, provider: booking.provider, reference: booking.reference, startsAt: booking.startsAt, location: booking.location, travellers: booking.travellers, amount: booking.amount, currency: booking.currency, notes: booking.notes, status: "CANCELLED" }); };
   const records = data.bookings.filter((record) => {
     if (filter === "all") return true;

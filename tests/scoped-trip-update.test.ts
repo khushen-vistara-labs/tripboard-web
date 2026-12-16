@@ -17,6 +17,16 @@ describe("scoped trip update preservation", () => {
     expect(planUpdate(snapshot, update([change()]))).toEqual([]);
     expect(snapshot.itinerary_items[0].notes).toBe("Traveller note");
   });
+  it("recognizes an existing confirmed insert only with its matching private reference", () => {
+    const snapshot = initial();
+    const item: Change = { table: "bookings", id: "new", label: "Skywalk", values: { status: "CONFIRMED" }, insertBookingReferenceHash: digest("test-only") };
+    expect(planUpdate(snapshot, update([item]))[0].kind).toBe("insert");
+    snapshot.bookings.push({ id: "new", trip_id: tripId, status: "CONFIRMED", booking_reference: "test-only" });
+    expect(planUpdate(snapshot, update([item]))).toEqual([]);
+    snapshot.bookings[0].booking_reference = "changed";
+    expect(() => planUpdate(snapshot, update([item]))).toThrow("Different booking reference");
+    expect(() => planUpdate(snapshot, update([{ ...item, table: "places" }]))).toThrow("new confirmed booking");
+  });
   it("edits only the Macau sentence in a private guide and does not duplicate appended facts", () => {
     const snapshot = initial();
     snapshot.trip_notes.push({ id: "qa", trip_id: tripId, body: "User work details\nMacau day trip", version: 1 });

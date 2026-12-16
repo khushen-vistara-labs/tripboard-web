@@ -4,7 +4,7 @@ export type Row = Record<string, unknown> & { id: string };
 export const writableTables = ["places", "bookings", "itinerary_days", "itinerary_items", "trip_notes", "checklist_items"] as const;
 export type Table = typeof writableTables[number];
 export type Snapshot = Record<string, Row[]>;
-export interface Change { table: Table; id: string; label: string; values?: Record<string, unknown>; before?: Record<string, string>; remove?: boolean; match?: Record<string, unknown>; transforms?: Record<string, { replace?: { from: string; to: string }[]; append?: string }> }
+export interface Change { insertBookingReferenceHash?: string; table: Table; id: string; label: string; values?: Record<string, unknown>; before?: Record<string, string>; remove?: boolean; match?: Record<string, unknown>; transforms?: Record<string, { replace?: { from: string; to: string }[]; append?: string }> }
 export interface Update { tripId: string; timezone: string; changes: Change[] }
 export interface Operation { change: Change; kind: "insert" | "update" | "delete"; current?: Row; values?: Record<string, unknown> }
 const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(canonical) : value && typeof value === "object" ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([key, item]) => [key, canonical(item)])) : value ?? null;
@@ -32,6 +32,10 @@ export function planUpdate(snapshot: Snapshot, update: Update): Operation[] {
   for (const original of update.changes) {
     const change = { ...original, id: aliases.get(original.id) ?? original.id };
     const current = snapshot[change.table].find((row) => row.id === change.id);
+    if (change.insertBookingReferenceHash) {
+      if (change.table !== "bookings" || change.before || change.remove || change.values?.status !== "CONFIRMED") throw new Error("Private reference requires a new confirmed booking");
+      if (current && digest(current.booking_reference) !== change.insertBookingReferenceHash) throw new Error(`Different booking reference: ${change.label}`);
+    }
     if (current && current.trip_id !== update.tripId) throw new Error(`Wrong trip: ${change.label}`);
     if (change.remove) {
       if (!current) continue;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { Bell, CalendarDays, Check, ChevronRight, CircleDollarSign, Clock3, Compass, FileText, LocateFixed, Map, MoveRight, Navigation, Sparkles, Utensils, WalletCards } from "lucide-react";
+import { Bell, CalendarDays, Check, ChevronRight, CircleDollarSign, Clock3, Compass, FileText, Link2, LocateFixed, Map, MoveRight, Navigation, Sparkles, Utensils, WalletCards } from "lucide-react";
 import { DateTime } from "luxon";
 import type { TripBoardData } from "../trip/use-tripboard-data";
 import type { ItineraryItem } from "../../types/domain";
@@ -76,6 +76,7 @@ export function TodayScreen({ data }: { data: TripBoardData }) {
 
     <div className="quick-strip">
       <button onClick={() => setShowWhatNow(true)}><span><Sparkles size={18}/></span><div><strong>What can we do now?</strong><small>Rank nearby unfinished plans</small></div><ChevronRight size={18}/></button>
+      <a href="/more?section=links"><span><Link2 size={18}/></span><div><strong>Today’s Links</strong><small>Live checks and booking shortcuts</small></div><ChevronRight size={18}/></a>
       <a href="/money"><span><CircleDollarSign size={18}/></span><div><strong>Add a purchase</strong><small>Fast money entry</small></div><ChevronRight size={18}/></a>
     </div>
 

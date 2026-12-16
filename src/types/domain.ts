@@ -118,6 +118,7 @@ export interface TransportOption {
 
 /** Structured, phone-friendly context for a planned itinerary item. */
 export interface ItineraryDetails {
+  linkIds?: string[];
   transportOptions?: TransportOption[];
   /** Name of the preferred option from transportOptions. */
   recommended?: string;

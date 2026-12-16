@@ -3,7 +3,7 @@ import type { ItineraryDetails, TransportOption } from "../../types/domain";
 /** Normalizes older stored transport records without inventing any itinerary data. */
 export function normalizeItineraryDetails(value: unknown): ItineraryDetails | undefined {
   if (!value || typeof value !== "object" || Array.isArray(value)) return undefined;
-  const { transportOptions: rawOptions, recommended: rawRecommended, ...rest } = value as Record<string, unknown>;
+  const { transportOptions: rawOptions, recommended: rawRecommended, linkIds: rawLinks, ...rest } = value as Record<string, unknown>;
   const transportOptions = Array.isArray(rawOptions) ? rawOptions.flatMap((raw): TransportOption[] => {
     if (!raw || typeof raw !== "object" || Array.isArray(raw)) return [];
     const option = raw as Record<string, unknown>;
@@ -16,5 +16,6 @@ export function normalizeItineraryDetails(value: unknown): ItineraryDetails | un
   }) : [];
   const legacyRecommended = Array.isArray(rawOptions) ? rawOptions.find((raw) => raw && typeof raw === "object" && !Array.isArray(raw) && (raw as Record<string, unknown>).mode === "recommended") as Record<string, unknown> | undefined : undefined;
   const recommended = typeof rawRecommended === "string" ? rawRecommended : typeof legacyRecommended?.name === "string" ? legacyRecommended.name : typeof legacyRecommended?.label === "string" ? legacyRecommended.label : undefined;
-  return { ...rest, ...(transportOptions.length ? { transportOptions } : {}), ...(recommended ? { recommended } : {}) } as ItineraryDetails;
+  const linkIds = Array.isArray(rawLinks) ? rawLinks.filter((id): id is string => typeof id === "string") : [];
+  return { ...rest, ...(linkIds.length ? { linkIds } : {}), ...(transportOptions.length ? { transportOptions } : {}), ...(recommended ? { recommended } : {}) } as ItineraryDetails;
 }

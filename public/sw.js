@@ -1,4 +1,4 @@
-const CACHE = "tripboard-shell-v6";
+const CACHE = "tripboard-shell-v7";
 const APP_SHELL = ["/", "/today", "/plan", "/overview", "/money", "/checklist", "/immigration", "/guide", "/more", "/bookings", "/login", "/manifest.webmanifest", "/icon-192.png?v=3", "/icon-512.png?v=3", "/apple-touch-icon.png?v=3"];
 
 self.addEventListener("install", (event) => {
@@ -17,7 +17,7 @@ self.addEventListener("fetch", (event) => {
   // until the user manually clears all browser storage.
   if (url.pathname.startsWith("/src/") || url.pathname.startsWith("/@vite/") || url.pathname.startsWith("/@id/")) return;
   if (request.mode === "navigate") {
-    event.respondWith(fetch(request).then((response) => { const copy = response.clone(); caches.open(CACHE).then((cache) => cache.put(request, copy)); return response; }).catch(async () => (await caches.match(request)) || (await caches.match("/today"))));
+    event.respondWith(fetch(request).then((response) => { const copy = response.clone(); caches.open(CACHE).then((cache) => cache.put(request, copy)); return response; }).catch(async () => (await caches.match(request)) || (await caches.match(url.pathname)) || (await caches.match("/today"))));
     return;
   }
   event.respondWith(caches.match(request).then((cached) => cached || fetch(request).then((response) => { if (response.ok) { const copy = response.clone(); caches.open(CACHE).then((cache) => cache.put(request, copy)); } return response; })));

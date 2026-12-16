@@ -1,0 +1,1612 @@
+{
+  "tripId": "73c7883d-cff1-4abd-a0b0-ec8a5a543e1f",
+  "timezone": "Asia/Hong_Kong",
+  "changes": [
+    {
+      "table": "places",
+      "id": "262a4e72-9c41-42fd-902f-49f67eef001d",
+      "label": "Macau Tower",
+      "values": {
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Skypark+Macau+Tower%2C+Largo+da+Torre+de+Macau"
+      },
+      "before": {
+        "google_maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "places",
+      "id": "60d936b7-571c-5ef4-b24b-56460a705c02",
+      "label": "Asia Boutique Inn",
+      "values": {
+        "notes": "Confirmed Agoda booking for 27–28 Dec, one room for two; recorded amount INR5,910. Check-in from 14:00; planned arrival 16:30 after Macau Tower. Retain the confirmed Hong Kong room and main luggage. Verify taxes, room type, cancellation, late-return access and early checkout. Listing says no breakfast: aim for Prince Café from 06:30, then check out by 07:15. Buy a backup snack if needed. Pai Kok is the relevant LRT station, not Airport."
+      },
+      "before": {
+        "notes": "47c411a84cc1428d6fe1feb7c1d78e9dae91160d49a83efaef5b2c24c23b3050"
+      }
+    },
+    {
+      "table": "places",
+      "id": "5c0a6fec-2167-59fa-8577-c7d8f26360fd",
+      "label": "Wong Chi Kei",
+      "values": {
+        "name": "Wong Chi Kei",
+        "address": "17 Largo do Senado",
+        "neighbourhood": "Senado Square",
+        "category": "Food",
+        "priority": "WANT",
+        "opening_hours_notes": "Senado branch listed 09:30–21:30. Confirm holiday service.",
+        "notes": "Dry shrimp roe noodles, fish congee or shrimp wonton noodles. Estimate MOP60–120 per person. No beef or beef broth. Check sauces, stocks and fillings.",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wong+Chi+Kei+17+Largo+do+Senado+Macau"
+      },
+      "match": {
+        "name": "Wong Chi Kei",
+        "address": "17 Largo do Senado"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "44ae113b-6301-4837-a0fc-7fa60b9b7e26",
+      "label": "Macau Tower Bungy Jump · one person",
+      "values": {
+        "title": "Macau Tower Bungy Jump · one person",
+        "provider": "Skypark Macau Tower by AJ Hackett",
+        "starts_at": "2026-12-27T04:30:00+00:00",
+        "location": "Skypark ticketing counter, Macau Tower",
+        "notes": "Booked for one person at 12:30 local time. Voucher awaited. Target counter arrival 12:00. The slot is a queue time. Coordinate both activities with staff. Actual jump time, package inclusions and media depend on the voucher.",
+        "status": "CONFIRMED"
+      },
+      "before": {
+        "title": "fead85c81f1a500e2ad80fc49a950b6733a04c3980178d7358016b8e086c5326",
+        "provider": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "starts_at": "f0a555e3275ab67448422374768b19c7cce92064c6a2e3fba18a488e07d93628",
+        "location": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "be2d2304cc0b52209e26b8c43470d0b254baf5d37ee22260ab40f3d6df09de86",
+        "status": "26d1c369d7d2dd379af17f92239cd5b7f199baa889a800e12afb6a368040aa33"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "7eb023a4-f3f6-5bc8-8fe6-8364697a4e21",
+      "label": "Macau Tower Skywalk · two adults",
+      "values": {
+        "type": "ATTRACTION",
+        "title": "Macau Tower Skywalk · two adults",
+        "provider": "Skypark Macau Tower by AJ Hackett",
+        "status": "CONFIRMED",
+        "starts_at": "2026-12-27T06:00:00+00:00",
+        "ends_at": "2026-12-27T06:30:00+00:00",
+        "location": "Skypark Macau Tower",
+        "notes": "Two adults, 14:00–14:30 queue slot. Skywalk includes observation deck entry, photos, HD video, electronic certificate and international membership. Collect both café redemption vouchers on arrival for complimentary drinks and egg tarts at the Level 58 Café Bar (11:00–19:00)."
+      },
+      "insertBookingReferenceHash": "f898e6541801a6ae5465c1e3aa7b1531f250bce0bc0ffd623cfce2490d8ec262",
+      "match": {
+        "title": "Macau Tower Skywalk · two adults",
+        "starts_at": "2026-12-27T06:00:00+00:00"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "02ac4ac7-ca6b-47e7-a035-d7c6135b8ccc",
+      "label": "Causeway Bay Elf Village projections",
+      "values": {
+        "details": {
+          "booking": "not-required",
+          "fallback": "If Boxing Day later has a market/parade not offered on 1 Jan, consider that as an alternative to the 26 Dec night Peak; keep this 1 Jan projection/snack plan unless deliberately revised.",
+          "quickNote": "The Causeway Bay food/lights visit replaces the hotel rest and Mong Kok round trip. No compulsory roast-meat dinner is added.",
+          "timingType": "TARGET",
+          "eventStatus": "Light-show window published. Market, parade and workshops remain conditional on separate confirmed 1 Jan dates/times.",
+          "recommended": "Walk",
+          "operatingHours": "Elf Village projections: 19:00–22:00, 25 Nov 2026–3 Jan 2027. Individual show starts/repeat intervals unconfirmed.",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "notes": "Allow crossings and holiday crowds; follow on-site access controls.",
+              "route": "Snack stop → Lan Fong Road → Pak Sha Road; explore Lee Gardens public streets.",
+              "approxCost": "HK$0",
+              "approxDurationMinutes": 15
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "causeway"
+          ]
+        }
+      },
+      "before": {
+        "details": "54488be5c75853956a5e45aabbc6bded874f2c814a51bb205b9362aa8ba256d3"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "02be8b9f-01b4-55fa-be68-76e1f0ae8a92",
+      "label": "Walk to Lisboa area",
+      "values": {
+        "planned_start_time": "11:15:00",
+        "planned_end_time": "11:30:00"
+      },
+      "before": {
+        "planned_start_time": "fb641f7904f05eca020515d977f0354c8a2ae33a6a1e9d77ebbfa0b5a3f9ebef",
+        "planned_end_time": "aa9a49b86068124c71ff6b7679c6de1e1fed3b790bb17b822a02eed8f12d398e"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "0728455f-d0c7-5bfa-99af-0161be13a153",
+      "label": "St Dominic’s → Senado",
+      "values": {
+        "planned_start_time": "10:20:00",
+        "planned_end_time": "10:25:00"
+      },
+      "before": {
+        "planned_start_time": "f2003ca9680e067c75ddfef165fc95f0a5286ebe86f8f05ea4355c66827b2c78",
+        "planned_end_time": "b008e9e89e66da2f72bbfa07c5b08be4b07b8ffee61f114222622b272cce10b2"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "0bc818c7-8998-41e9-8ecb-1d4eaf026669",
+      "label": "Senado Square",
+      "values": {
+        "planned_start_time": "10:25:00",
+        "planned_end_time": "10:35:00",
+        "transport_instructions": "Allow ten minutes for the square and exterior photos. Wong Chi Kei is on the square.",
+        "details": {
+          "quickNote": "Allow ten minutes for the square and exterior photos. Wong Chi Kei is on the square.",
+          "timingType": "TARGET",
+          "attractionCost": "MOP0 (Free)",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "b008e9e89e66da2f72bbfa07c5b08be4b07b8ffee61f114222622b272cce10b2",
+        "planned_end_time": "746e925226974ebc5b62a26a26f889157fc9731ac4961b452311c56850866b44",
+        "transport_instructions": "f7a777c9f344f161f3b4de385fd70b382c9291c1bd65427f10a90c8740dfe160",
+        "details": "2cfa01bee98cb9090d94fc29a57c24c48856d45fa305d8c7adb84b0e0da7c149"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "0bd1f373-093c-506a-8266-f1780a68dae5",
+      "label": "Asia Boutique Inn check-in",
+      "values": {
+        "planned_end_time": "16:40:00",
+        "expected_duration_minutes": 10,
+        "transport_instructions": "Check in at Asia Boutique Inn and leave the overnight bag. Confirm an early checkout and the walking route to Prince Café.",
+        "details": {
+          "timingType": "TARGET",
+          "booking": "prebooked",
+          "quickNote": "Keep the Hong Kong room and main luggage. The village food stop follows check-in.",
+          "costStatus": "Original room allowance. See the existing hotel booking for the amount paid.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_end_time": "28a29c63a597c2e450624b8fac421fe5a631a0fd072757ac43ff146eaae6250a",
+        "expected_duration_minutes": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "transport_instructions": "ec3a0ec6de558542f86c65767993e16e0658ffdd99bb108999a677eb298b280c",
+        "details": "ff413b6369a5dee145a02121fd3864084bb4390f3ef4389c772e494745b460a3"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "0fb29cd3-3faa-40ca-8de0-740ec8de088f",
+      "label": "Early lunch at Wong Chi Kei",
+      "values": {
+        "title": "Early lunch at Wong Chi Kei",
+        "description": "Sit down for dry shrimp roe noodles, fish congee or shrimp wonton noodles. Confirm stock is free of beef.",
+        "place_id": "5c0a6fec-2167-59fa-8577-c7d8f26360fd",
+        "planned_start_time": "10:35:00",
+        "planned_end_time": "11:15:00",
+        "expected_duration_minutes": 40,
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Wong+Chi+Kei+17+Largo+do+Senado+Macau",
+        "transport_instructions": "Use the Senado Square branch at 17 Largo do Senado. Allow 40 minutes for ordering and eating. Switch quickly if the queue threatens the 11:35 taxi.",
+        "details": {
+          "quickNote": "Use the Senado Square branch at 17 Largo do Senado. Allow 40 minutes for ordering and eating. Switch quickly if the queue threatens the 11:35 taxi.",
+          "timingType": "TARGET",
+          "dietaryNote": "No beef or beef broth. Check sauces, stocks and fillings.",
+          "planningAssumption": "Lunch target MOP60–120/person, MOP120–240/two. Choose one restaurant.",
+          "operatingHours": "Wong Chi Kei listed 09:30–21:30. Verify holiday hours.",
+          "fallback": "[Café Kam Ma Lon](https://www.google.com/maps/search/?api=1&query=Cafe+Kam+Ma+Lon+50+Rua+dos+Mercadores+Macau) · pork chop bun and tea, est. MOP30–80/person, listed 07:00–18:30. [Uncle Bo](https://www.google.com/maps/search/?api=1&query=Uncle+Bo+Noodle+Restaurant+Senado+Square+Macau) · ask for shrimp wonton noodles, est. MOP35–65/person, listed 10:00–20:30. Check broth."
+        }
+      },
+      "before": {
+        "title": "f5a71fca1a9bc9d42441039b0ec9257ff7b80380b37e2e1d81cb90f9405c5549",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "place_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "746e925226974ebc5b62a26a26f889157fc9731ac4961b452311c56850866b44",
+        "planned_end_time": "fb641f7904f05eca020515d977f0354c8a2ae33a6a1e9d77ebbfa0b5a3f9ebef",
+        "expected_duration_minutes": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "b8206a134c08bf8d2b7d885dff687bd2dad20cf9322ab38ef01fbdc586fa775e",
+        "details": "665a1b6b45f84a89cad737d466a20c7da8cb7a7bc4f3a6b5dc5f20d27d445d60"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "119d30f1-3963-4981-91be-1580a0e32c98",
+      "label": "TurboJET to Outer Harbour",
+      "values": {
+        "details": {
+          "booking": "required",
+          "quickNote": "Unbooked 07:30 target, currently first published sailing. Verify 27 Dec inventory; Outer Harbour arrival is required for this route.",
+          "costStatus": "Published fare; December inventory/checkout fare unconfirmed",
+          "fareForTwo": "HKD424/two",
+          "timingType": "TARGET",
+          "eventStatus": "PLACEHOLDER — not booked",
+          "recommended": "TurboJET 07:30",
+          "farePerPerson": "HKD212 published standard weekend daytime economy",
+          "transportOptions": [
+            {
+              "name": "TurboJET 07:30",
+              "notes": "Current published weekend daytime economy fare; reconfirm December tickets/fare. Formalities and arrival are separate buffers, not added crossing minutes.",
+              "route": "Sheung Wan → Macau Outer Harbour, 27 Dec 07:30–08:30",
+              "approxCost": "HKD212/person; HKD424/two",
+              "approxDurationMinutes": 60
+            },
+            {
+              "name": "TurboJET 08:30 — later fallback",
+              "notes": "Shorten Wharf/morning plan and recalculate timings if chosen. Alternative only, not an additional scheduled sailing; no October-expiring promotion assumed.",
+              "route": "Same terminals, 27 Dec 08:30 departure if actually available",
+              "approxCost": "HKD212/person; HKD424/two",
+              "approxDurationMinutes": 60
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "turbo"
+          ]
+        }
+      },
+      "before": {
+        "details": "6aa2557de41a0b68aee9bb1261731ba277c33d7ba3b6074805c86d671c358228"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "149f6251-d038-47ae-a2c0-eae5d94b8f84",
+      "label": "Macau Tower Bungy Jump",
+      "values": {
+        "title": "Macau Tower Bungy Jump",
+        "description": "One person booked for the 12:30 queue slot. Voucher awaited.",
+        "planned_start_time": "12:30:00",
+        "planned_end_time": "14:00:00",
+        "expected_duration_minutes": 90,
+        "transport_instructions": "Follow staff directions after check-in. The 90-minute block includes queuing and preparation.",
+        "details": {
+          "booking": "prebooked",
+          "timingType": "TARGET",
+          "quickNote": "Actual jump time depends on site flow. Earlier participation may be possible if staff offer it. Package inclusions await the voucher.",
+          "linkIds": [
+            "bungy"
+          ]
+        }
+      },
+      "before": {
+        "title": "4e549413f105e8d3c9c78d39500742c9bd223d4ca7eae8b8e7419b2486af3b5a",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "87b811e31d5e9fe60c1764b94ccdc0aef694f7f7f0cd382fa86c3f8946fe1392",
+        "planned_end_time": "4dc6a6035da9da7e0ab7272ff2f634048a68a83cd02260e56fcbff0640014916",
+        "expected_duration_minutes": "d86580a57f7bf542e85202283cb845953c9d28f80a8e651db08b2fc0b2d6a731",
+        "transport_instructions": "3d22fc2d350ca945426874ac4e3ba039a40a405eaf78b3041ab83ae1fdb1b2dc",
+        "details": "f38739a5b4d71ce1cd985f6b6dde4d9817d9ff9a270fe8ee5359c5ac2d337ff6"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "18548a74-bad3-40f5-aab4-3eb94ac8a04f",
+      "label": "Ding Ding Kennedy Town → Pottinger Street",
+      "values": {
+        "details": {
+          "recommended": "Ding Ding",
+          "farePerPerson": "HK$3.30 for this ride; HK$6.60/person for both tram rides with the Pottinger hop-off",
+          "transportOptions": [
+            {
+              "name": "Ding Ding",
+              "notes": "The scenic west-to-east experience. Pay when alighting from the front.",
+              "route": "Kennedy Town → Central / Pottinger Street",
+              "approxCost": "HK$3.30/person",
+              "approxDurationMinutes": 40
+            },
+            {
+              "name": "MTR + walk",
+              "notes": "Faster but loses the intended tram ride.",
+              "route": "Kennedy Town → Central, then walk to Pottinger Street",
+              "approxCost": "~HK$8–12/person",
+              "approxDurationMinutes": 25
+            },
+            {
+              "name": "Taxi",
+              "notes": "Only a rain or accessibility fallback.",
+              "route": "Kennedy Town → Pottinger Street",
+              "approxCost": "~HK$100–140 total",
+              "approxDurationMinutes": 20
+            }
+          ],
+          "linkIds": [
+            "tram"
+          ]
+        }
+      },
+      "before": {
+        "details": "427a676b288cfb1691f5bb2b812c8d91803203f6ccbc46a1b4c06072f90ae5e9"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1d26f089-4bdd-4394-b321-9726dfb01ef8",
+      "label": "Clock Tower and The Stars of Christmas Concert",
+      "values": {
+        "details": {
+          "fallback": "Leave the deck by 19:05 even if a show cycle has yet to begin.",
+          "crowdNote": "Christmas 2024 and 2025 had TST pedestrian controls, road closures and bus diversions. Recheck the 2026 notices and follow signed access routes.",
+          "timingType": "TARGET",
+          "operatingHours": "25 Dec 18:00–01:00 on 26 Dec. Both TST shows are suspended on 31 Dec. Individual show times and repeat intervals are unpublished.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "tst"
+          ]
+        }
+      },
+      "before": {
+        "details": "18b62bbf4c7f66167f113066bba8f3a74ec83688eb594dde23f14fca839b24af"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1f938b12-9ead-4957-b4eb-b6d85d2c59da",
+      "label": "Bus 21 Ngong Ping → Tai O",
+      "values": {
+        "details": {
+          "crowdNote": "Queue a little early. Route 21 is not a high-frequency city service.",
+          "fareForTwo": "HK$15.80",
+          "timingType": "FIXED",
+          "recommended": "Bus 21",
+          "farePerPerson": "HK$7.90 weekday",
+          "transportOptions": [
+            {
+              "name": "Bus 21",
+              "route": "Ngong Ping → Tai O",
+              "approxCost": "HK$7.90/person weekday",
+              "approxDurationMinutes": 25
+            },
+            {
+              "name": "Taxi",
+              "route": "Ngong Ping → Tai O",
+              "approxCost": "~HK$100-150 total",
+              "approxDurationMinutes": 20
+            }
+          ],
+          "scheduleSensitive": true,
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "bus21out"
+          ]
+        }
+      },
+      "before": {
+        "details": "f48daa4b6efb01712abca14036ddff572b68948af3ac371e511f0c859f4c017d"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "27bf2136-7a78-57e4-b225-b770f7a8d4dd",
+      "label": "Grand Lisboa & Lisboa",
+      "values": {
+        "planned_start_time": "11:30:00",
+        "planned_end_time": "11:35:00",
+        "expected_duration_minutes": 5,
+        "transport_instructions": "Brief exterior photos near the taxi stand. Skip photos first if lunch or walking runs late. Take the taxi by 11:35.",
+        "details": {
+          "quickNote": "Brief exterior photos near the taxi stand. Skip photos first if lunch or walking runs late. Take the taxi by 11:35.",
+          "timingType": "TARGET",
+          "priorityRule": "Protect noon Tower check-in. If running late, go directly from lunch to the nearest legal taxi pickup.",
+          "attractionCost": "MOP0 for exterior sightseeing",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "aa9a49b86068124c71ff6b7679c6de1e1fed3b790bb17b822a02eed8f12d398e",
+        "planned_end_time": "f8f5d1ed60c4f9400a26c253a7f1d81da3e0bceddcce9e694254672a1672662d",
+        "expected_duration_minutes": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "transport_instructions": "fa05c6af368f9de9548f801f742d6b6a037058092aea47dee971f63e8cd9047a",
+        "details": "078d14eba5b309067a847a8554bb04ac41026eefc87b9b7aa284f4e9895f130f"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2a3027d0-2f1c-51b7-b6ef-7db91ab6fbbe",
+      "label": "Londoner interiors & light show",
+      "values": {
+        "details": {
+          "quickNote": "Explore lobby/public interiors; be outside about 21:25 for the optional 21:30 facade light/sound show. The indoor 20:30 guard show has already passed; it is not included in this default route.",
+          "timingType": "TARGET",
+          "priorityRule": "Skip show waiting after longer dinner/Galaxy waits, then reach MGM/Wynn earlier.",
+          "attractionCost": "MOP0 (Free public interiors / facade show)",
+          "operatingHours": "Outdoor facade daily 19:30–23:30 hourly. Recheck festive operation.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "londoner"
+          ]
+        }
+      },
+      "before": {
+        "details": "1e6a51c787d6d4d952d0424c9ddb99ce0ad416db08a3e74aaa04b8f2e19dbd2b"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2ceda501-9931-4897-b8e9-2fb43fa9d352",
+      "label": "Central festive atmosphere / harbourfront and rest buffer",
+      "values": {
+        "details": {
+          "fallback": "Rest/eat lightly in Central if Joy Hing is closed or would consume the WinterFest margin.",
+          "quickNote": "Rest or have an early dinner in Central. Joy Hing is optional if hungry and open. Confirm holiday service at +852 2519 6639.",
+          "foodNearby": [
+            "Optional Joy Hing: one shared char siu or roast-pork portion; fatty/half-fat char siu if available."
+          ],
+          "timingType": "BUFFER",
+          "dietaryNote": "No beef or beef broth. Confirm fillings, sauces and broth with staff if ingredients are unclear.",
+          "planningAssumption": "Optional loop: Central → Island line towards Chai Wan → Wan Chai, food-side exit/walk to Hennessy Road; reverse towards Kennedy Town to Central. Allow 20–30 min each way plus 20–30 min ordering/eating; HK$4.90/adult per MTR ride reference (HK$19.60/two return), food extra. Keep queues under 10 min.",
+          "weather": "Check Peak visibility again before sunset while resting in Central.",
+          "linkIds": [
+            "harbour",
+            "east"
+          ]
+        }
+      },
+      "before": {
+        "details": "5146b6103c1ce686eeeef087a51e20f8db3f24501ea6deeec17e27c93810ee36"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2f89a4a1-ba32-52a5-b02f-377566cfe0dd",
+      "label": "HSBC Life Illuminations at The Peak",
+      "values": {
+        "details": {
+          "weather": "Outdoor performance subject to weather.",
+          "fallback": "If arriving between 20:30 and 21:00, use the terrace first and try the 21:30 show if the return queue allows.",
+          "quickNote": "Enter the garden without using the Sky Terrace ticket.",
+          "timingType": "FIXED",
+          "operatingHours": "Daily 19:30, 20:30 and 21:30. About ten minutes each.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "projection"
+          ]
+        }
+      },
+      "before": {
+        "details": "f5fc9ff3fc39759a6c7c0c386485f98ab9b5f3132e2b1b952a115736ea7385df"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "3a13846f-1c6f-43f2-87a9-1e6a75623f57",
+      "label": "Hong Kong Disneyland full day",
+      "values": {
+        "details": {
+          "booking": "prebooked",
+          "fallback": "If a show changes, move dinner around the revised times. The separate Early Entry Pass is confirmed.",
+          "quickNote": "The existing private PDF contains ticket 1 of 2 and ticket 2 of 2, both dated 30 Dec 2026. Save the full-page e-tickets; scan at Main Entrance turnstiles rather than the ticket-purchase queue. Keep any Disney reservation lookup as an optional pre-trip verification, following current ticket/supplier instructions.",
+          "costStatus": "Park tickets and Early Entry are already booked. Meals and optional snacks are additional.",
+          "eventStatus": "Christmas programme confirmed for the season; tree lighting, Momentous, daytime show and characters have no assumed daily time. Disney Christmas Live in Concert dates (21–22 Nov, 5–6 Dec) are before this visit; no concert ticket planned.",
+          "hoursStatus": "PROVISIONAL",
+          "priorityRule": "Protect Santa Goofy tree lighting and Momentous once the daily timetable is published. Leave 20–30 min to move/find viewing space and settle meals around those times. Character appearances and weather-sensitive snowfall/drone effects are not guaranteed.",
+          "operatingHours": "Planned gate arrival 09:30; provisional park hours 10:00–21:30 on 30 Dec. Date-specific Disney calendar must confirm opening, closing and shows.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "foodNearby": [
+            "Packed sandwiches at lunch. Snack on the Indian supplies between rides.",
+            "Plan one proper dinner in the park around the evening shows. Optional Christmas or Frozen snack."
+          ],
+          "dietaryNote": "Personal food and drinks must be ready to eat, mild-smelling, and need no heating, preparation, refrigeration or temperature control in the park. Use non-glass containers. No beef or beef broth. Check sauces, stocks and fillings.",
+          "planningAssumption": "India supplies ₹600–1,000 for two. Potential saving ₹3,000–5,000 versus buying every meal in the park. Both are planning estimates. Budget separately for Hong Kong groceries and dinner.",
+          "carry": [
+            "Two refillable bottles. Refill free inside the park."
+          ],
+          "linkIds": [
+            "disney",
+            "disneyFood",
+            "water"
+          ]
+        }
+      },
+      "before": {
+        "details": "f7922d1d6d0968a7397f7ff0a4129d25f8aa03afed9522eb276e20b2d0ef281b"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "3b114702-cb01-4187-9e2a-3d58bdf3165f",
+      "label": "Let It Snow! at Lee Tung Avenue",
+      "values": {
+        "details": {
+          "booking": "not-required",
+          "fallback": "If delayed, take the 19:30 session and shift the Peak visit. Prioritise the terrace before last admission and keep the return tram.",
+          "crowdNote": "Use the preceding ten minutes to find a viewing position.",
+          "quickNote": "19:00 snowfall target; this is part of the route, followed by the night Peak.",
+          "timingType": "FIXED",
+          "eventStatus": "Current Starry Presents event listing includes 26 Dec. Recheck Lee Tung Avenue organiser notices for changes/weather cancellations.",
+          "operatingHours": "26 Dec listing: 19:00, 19:30, 20:00, 20:30 and 21:00; about 10 min/session. Festive lights from 17:00, extended to midnight on 24–26 Dec.",
+          "scheduleSensitive": true,
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "snow"
+          ]
+        }
+      },
+      "before": {
+        "details": "bef3b661144dfbd859eaad817f81173ce46d3bb33f8523c5afaedfa2dec72d0c"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "4a7988af-e07f-4f2d-8e30-3de3854f474a",
+      "label": "MTR to Hong Kong Disneyland",
+      "values": {
+        "details": {
+          "quickNote": "Aim for the gate by 09:30 with both the dated park tickets and the confirmed Early Entry Pass ready. Check the day’s calendar before leaving.",
+          "fareForTwo": "HK$44.40 each way; HK$88.80 for both travellers’ return journeys.",
+          "recommended": "MTR",
+          "farePerPerson": "HK$22.20 adult Octopus one way; published matrix effective 20 Sep 2026.",
+          "transportOptions": [
+            {
+              "name": "MTR",
+              "notes": "Allow 55–70 min door to gate, including 5–8 min hotel access, trains/waits and two interchanges. Recheck MTR fare/calendar before travel.",
+              "route": "Hotel → Yau Ma Tei → Lai King → Sunny Bay → Disneyland Resort → 10–15 min station-to-gate walk/security.",
+              "approxCost": "HK$22.20/adult Octopus · HK$44.40/two, one way",
+              "approxDurationMinutes": 60
+            },
+            {
+              "name": "Taxi",
+              "notes": "40–60 min with traffic; optional comfort fallback replacing the MTR fare.",
+              "route": "Hotel legal taxi pickup → Disneyland public transport interchange → gate/security walk.",
+              "approxCost": "HK$250–350/car, estimated",
+              "approxDurationMinutes": 45
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "details": "46e0b93ee471041c5b777c57e884ecd1d9a0f2d2071b02ebaff0e4c1621e5e4b"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "558d34fc-859f-54f4-913b-584961fdcc34",
+      "label": "Central WinterFest light show",
+      "values": {
+        "details": {
+          "timingType": "FIXED",
+          "operatingHours": "Every 30 minutes from 18:00. Holiday programme extends to 01:00.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "central"
+          ]
+        }
+      },
+      "before": {
+        "details": "76e7a00e6576be12413b4833f8f841d082d59d1b9280963e5b69ccb515b4f115"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "61dab2e7-ccc0-4118-87f4-da4398defaef",
+      "label": "St Dominic’s exterior",
+      "values": {
+        "planned_start_time": "10:15:00",
+        "planned_end_time": "10:20:00",
+        "transport_instructions": "Five minutes for the exterior. Continue towards Senado at 10:20.",
+        "details": {
+          "quickNote": "Five minutes for the exterior. Continue towards Senado at 10:20.",
+          "timingType": "TARGET",
+          "attractionCost": "MOP0 (Free)",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "b61c1256e8fa53514172a3d5f6bdf0050a1fa6d2c9480b300dbae378455e20e6",
+        "planned_end_time": "f2003ca9680e067c75ddfef165fc95f0a5286ebe86f8f05ea4355c66827b2c78",
+        "transport_instructions": "a7aa03e59a6696b1bbc8aaa845618c579dfb46851b9ee2156a8c06d9cbecde70",
+        "details": "5f94f1d3602f4a6f9f493266b682cd154ab29b8a4f61e37766af7726c17d22d6"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6494ba1e-ddee-4cdc-9551-11c8e601606c",
+      "label": "Travel to Peak Tram Central Terminus",
+      "values": {
+        "details": {
+          "weather": "Check the harbour and east-facing cameras before leaving the hotel and again before sunset. Images update every five minutes.",
+          "fallback": "If needed, take a taxi from the hotel or use a short taxi after Central MTR. Compare traffic and pickup time.",
+          "crowdNote": "26 Dec is an official general holiday. Allow extra station/walking time and avoid shifting the morning Peak visit later unless weather forces it.",
+          "quickNote": "Boxing Day is a Hong Kong general holiday. Wake about 06:15 and leave around 06:40. Early arrival is intentional to beat the much heavier holiday crowds expected later in the day.",
+          "fareForTwo": "HK$26.40",
+          "timingType": "TARGET",
+          "recommended": "MTR + walk",
+          "farePerPerson": "HK$13.20 adult Octopus",
+          "transportOptions": [
+            {
+              "name": "MTR + walk",
+              "notes": "Allow 35–40 min door to door, including the uphill walk.",
+              "route": "Hotel → Yau Ma Tei MTR → Tsuen Wan line towards Central → Central Exit J2 → follow Peak Tram signs to Garden Road Lower Terminus.",
+              "approxCost": "HK$13.20/adult · HK$26.40/two",
+              "approxDurationMinutes": 40
+            },
+            {
+              "name": "Taxi",
+              "notes": "Best fallback if running late.",
+              "route": "Hotel → Peak Tram Lower Terminus",
+              "approxCost": "Estimated HK$90–130/car, plus any applicable tolls",
+              "approxDurationMinutes": 20
+            },
+            {
+              "name": "MTR + short taxi",
+              "route": "Yau Ma Tei → Central, then short taxi",
+              "approxCost": "HK$26.40/two rail plus estimated HK$50–80/car",
+              "approxDurationMinutes": 30
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "harbour",
+            "east"
+          ]
+        }
+      },
+      "before": {
+        "details": "6fe53677f7800515be671f6fe53a6cf091649ab7386aded76597c42334f11a75"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "64c4f7ec-989e-437b-8d5c-24255314ec33",
+      "label": "New Year’s countdown onboard",
+      "values": {
+        "details": {
+          "booking": "prebooked",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "timingType": "TARGET",
+          "eventStatus": "HKTB has announced midnight harbour fireworks. Display length and marine arrangements await final notices.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "linkIds": [
+            "countdown",
+            "traffic"
+          ]
+        }
+      },
+      "before": {
+        "details": "e923ab0f992622b98e63a2418359f3271d49c062657d1dbc4fd239e2b88cc2fc"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6b337c37-c089-4950-8765-f26505cd3948",
+      "label": "Fisherman's Wharf",
+      "values": {
+        "planned_end_time": "09:25:00",
+        "expected_duration_minutes": 10
+      },
+      "before": {
+        "planned_end_time": "38f05ff65e2090857c79d99e06709443aca5e083aab0b0e48ed3fdf40a37d5aa",
+        "expected_duration_minutes": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6fb374b9-b21e-51cb-877d-7e54bca7408c",
+      "label": "Northern Lights at the art and space museums",
+      "values": {
+        "details": {
+          "fallback": "Add Avenue of Stars and East TST illuminations only if energy and pedestrian access allow.",
+          "timingType": "TARGET",
+          "operatingHours": "25 Dec 18:00–01:00 on 26 Dec. Both TST shows are suspended on 31 Dec. Individual show times and repeat intervals are unpublished.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "tst"
+          ]
+        }
+      },
+      "before": {
+        "details": "67728bbfa06d1497c88ac32e4bfe82c33553c0b309c1577a805f092374157706"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "70a21ac9-4084-433a-8668-0174b73496df",
+      "label": "Breakfast near hotel",
+      "values": {
+        "details": {
+          "quickNote": "Eat a substantial breakfast at or near the hotel. Assemble sandwiches before the 08:30 departure. Pack only fillings that keep safely at room temperature.",
+          "foodNearby": [
+            "Peanut butter + jam or banana, dry chutney pudi + a little oil, chocolate spread, bhujia + ketchup, or crushed dry kachori + chutney."
+          ],
+          "carry": [
+            "Packed lunch and Indian snacks",
+            "Two refillable bottles",
+            "Ziplock bags, tissues and compact blunt travel cutlery (leave knives at the hotel)"
+          ],
+          "dietaryNote": "No beef or beef broth. Check sauces, stocks and fillings.",
+          "linkIds": [
+            "disneyFood",
+            "water"
+          ]
+        }
+      },
+      "before": {
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "72b60c75-d85d-447f-8695-b67378e1dd21",
+      "label": "Cotai Water Jet to Sheung Wan",
+      "values": {
+        "details": {
+          "booking": "required",
+          "quickNote": "PLACEHOLDER, 28 Dec 09:00–10:00. Current first published departure; December inventory is unconfirmed. Formalities/disembarkation are separate buffers.",
+          "costStatus": "Published standard fare; reconfirm actual checkout price",
+          "fareForTwo": "MOP384/two",
+          "timingType": "TARGET",
+          "eventStatus": "PLACEHOLDER — not booked",
+          "recommended": "Cotai Water Jet 09:00",
+          "farePerPerson": "MOP192 published weekday daytime Cotai Class",
+          "transportOptions": [
+            {
+              "name": "Cotai Water Jet 09:00",
+              "notes": "Current standard weekday daytime Cotai Class; reconfirm inventory/fare. Reach terminal by 08:10 and follow actual ticket cutoff.",
+              "route": "Taipa Ferry Terminal → Sheung Wan, Monday 28 Dec 09:00–10:00",
+              "approxCost": "MOP192/person; MOP384/two",
+              "approxDurationMinutes": 60
+            },
+            {
+              "name": "Cotai Water Jet 10:00 — later fallback",
+              "notes": "Alternative only: retime Monday and cut optional estates/markets as needed. Not another scheduled crossing; inventory/actual fare must be reconfirmed.",
+              "route": "Same terminals, Monday 28 Dec 10:00 departure if actually available",
+              "approxCost": "MOP192/person; MOP384/two",
+              "approxDurationMinutes": 60
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "cotai"
+          ]
+        }
+      },
+      "before": {
+        "details": "4e1c5c7bdfa9e4aad6920e09107585b165c4244ab00d0ce6a67cd1c56c7cac9e"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "741020b2-fc98-409a-a35c-cd50464f50d6",
+      "label": "Wynn Palace fountains",
+      "values": {
+        "details": {
+          "quickNote": "Night fountains are the late priority. Current evening pattern 18:00–00:00 every 20 min; catch a display without guaranteeing song or precise minute. No scheduled SkyCab queue.",
+          "timingType": "TARGET",
+          "priorityRule": "SkyCab is optional only, with no allocated queue/ride time. Stop earlier if tired; this is a long sightseeing day.",
+          "attractionCost": "MOP0 (Free fountains)",
+          "operatingHours": "18:00–00:00 every 20 min; recheck festive operation.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "wynn"
+          ]
+        }
+      },
+      "before": {
+        "details": "f1b8146e0982b68dbadf4cec6d9d2d95299a2ae9a271d82f6f3c69f03430d74f"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "793b8eb1-f110-4f32-bc9a-cee7e40fd569",
+      "label": "Ding Ding Pottinger Street → Wan Chai",
+      "values": {
+        "details": {
+          "recommended": "Ding Ding",
+          "transportOptions": [
+            {
+              "name": "Ding Ding",
+              "notes": "Second tram fare after the Pottinger hop-off; HK$6.60/person for the two rides.",
+              "route": "Pottinger Street / Central → Wan Chai eastbound",
+              "approxCost": "HK$3.30/person",
+              "approxDurationMinutes": 20
+            },
+            {
+              "name": "MTR",
+              "route": "Central → Wan Chai",
+              "approxCost": "~HK$5–7/person",
+              "approxDurationMinutes": 10
+            },
+            {
+              "name": "Bus",
+              "route": "Central → Wan Chai",
+              "approxCost": "~HK$5–10/person",
+              "approxDurationMinutes": 20
+            },
+            {
+              "name": "Taxi",
+              "route": "Pottinger Street → Wan Chai",
+              "approxCost": "~HK$50–75 total",
+              "approxDurationMinutes": 10
+            }
+          ],
+          "linkIds": [
+            "tram"
+          ]
+        }
+      },
+      "before": {
+        "details": "cb549f165860ea26b22fd5feeb9798247414c4eb0474f2c59cf877a24849b14f"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7f595bdf-80fc-45d1-aff7-1fe9a3640157",
+      "label": "Parisian exterior lights",
+      "values": {
+        "details": {
+          "quickNote": "Exterior only. General illumination every 15 min 18:15–00:00: target 20:15, fallback 20:30. Observation decks listed CLOSED 26 Dec–1 Jan; verify festive lighting/maintenance. No deck tickets.",
+          "timingType": "TARGET",
+          "eventStatus": "Observation decks listed closed 26 Dec 2026–1 Jan 2027",
+          "attractionCost": "MOP0 (Free exterior viewing)",
+          "operatingHours": "General lighting 18:15–00:00 every 15 min; festive suspensions possible.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "parisian"
+          ]
+        }
+      },
+      "before": {
+        "details": "9376b1e1a2551c3d66eed2ed778fa486c324912a0cdb9d05fcd881562d24f0e6"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "85489255-dbae-473c-bb0c-10870078d9ac",
+      "label": "Lisboa → Macau Tower",
+      "values": {
+        "planned_start_time": "11:35:00",
+        "planned_end_time": "12:00:00",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Skypark+Macau+Tower%2C+Largo+da+Torre+de+Macau",
+        "transport_instructions": "Use the legal Lisboa taxi stand by 11:35. Allow up to 25 minutes for pickup, road travel and reaching the Skypark counter by noon.",
+        "details": {
+          "quickNote": "Use the legal Lisboa taxi stand by 11:35. Allow up to 25 minutes for pickup, road travel and reaching the Skypark counter by noon.",
+          "timingType": "TARGET",
+          "recommended": "Taxi",
+          "transportOptions": [
+            {
+              "name": "Taxi",
+              "notes": "Allow 15–25 minutes including pickup and counter access. Leave earlier if queues build.",
+              "route": "Grand Lisboa / original Hotel Lisboa taxi stand → Macau Tower → Skypark ticketing counter",
+              "approxCost": "MOP35–60/car (estimate)",
+              "approxDurationMinutes": 25
+            },
+            {
+              "name": "Walk — requires earlier departure",
+              "notes": "Walking takes about 35–45 minutes and requires an earlier departure. Use the taxi after lunch to protect check-in.",
+              "route": "Lisboa area → public pavements and signed crossings towards Macau Tower → ticketing counter",
+              "approxCost": "MOP0 (Free)",
+              "approxDurationMinutes": 45
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "f8f5d1ed60c4f9400a26c253a7f1d81da3e0bceddcce9e694254672a1672662d",
+        "planned_end_time": "87b811e31d5e9fe60c1764b94ccdc0aef694f7f7f0cd382fa86c3f8946fe1392",
+        "maps_url": "4b7847cd48701602f2732e1e0f3bf9ac5fcec726500a80fbe8e6ffbbc7dbb3f6",
+        "transport_instructions": "e48f8690acdf4c724a3499d55a8cf727a313b165c033fb3c5d6f45ff88bd4a91",
+        "details": "a96efaed5d508f717e9b650bc2c4be93d409f2070a160c52ba074c723f199cde"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "85fa40ad-24e9-4d34-b00f-e3a440b4e23f",
+      "label": "Historic streets → St Dominic’s",
+      "values": {
+        "planned_start_time": "10:05:00",
+        "planned_end_time": "10:15:00"
+      },
+      "before": {
+        "planned_start_time": "f25f020bda7482b2141bead01c11f6fef16b5d49f407a913473c422d1ca5357f",
+        "planned_end_time": "b61c1256e8fa53514172a3d5f6bdf0050a1fa6d2c9480b300dbae378455e20e6"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "90baee74-8d27-47b0-b667-ee72a0a58452",
+      "label": "Ngong Ping 360 queue / ticket check at Tung Chung",
+      "values": {
+        "details": {
+          "crowdNote": "Christmas/New Year week is high demand. Prebooking removes ticket-buying friction but does not guarantee zero boarding queue.",
+          "quickNote": "Use a prebooked round-trip ticket. Current regular weekday opening is 10:00; festive-period hours can differ.",
+          "timingType": "TARGET",
+          "linkIds": [
+            "cable"
+          ]
+        }
+      },
+      "before": {
+        "details": "63cf7f9a8ea05ed8fce6b866ba3078b4db78948bc44296fabecad12bf14822f4"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "913fff9f-75a0-478e-b74b-3663e8abe27f",
+      "label": "Ruby priority boarding and Peak Tram uphill",
+      "values": {
+        "details": {
+          "booking": "prebooked",
+          "fallback": "Allow for a later car. The first ride must take place before noon on 26 Dec.",
+          "crowdNote": "Ruby gives priority at both termini. Boarding time and seats depend on the queue.",
+          "quickNote": "Two separate adult tickets show the same purchaser name. Keep both for the same-day return and one terrace admission each.",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "fareForTwo": "HK$0 additional",
+          "timingType": "TARGET",
+          "recommended": "Peak Tram — Ruby priority",
+          "farePerPerson": "HK$0 additional",
+          "operatingHours": "Peak Tram 07:30–23:00.",
+          "transportOptions": [
+            {
+              "name": "Peak Tram — Ruby priority",
+              "notes": "This block includes arrival, the queue and ride. First tram runs at 07:30.",
+              "route": "Garden Road Lower Terminus → Ruby priority entrance → The Peak. Use the right side facing uphill for city views.",
+              "approxCost": "Prepaid · HK$0 additional for either adult",
+              "approxDurationMinutes": 40
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "linkIds": [
+            "peak"
+          ]
+        }
+      },
+      "before": {
+        "details": "bb95a42dd8244be91219a2e6d250c7f229360a32eadfaa60b0f0e3307cd88152"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "9d5cf6bc-1ceb-5a30-b30e-1d6fedda4d6f",
+      "label": "Galaxy shows & interiors",
+      "values": {
+        "planned_start_time": "17:30:00",
+        "expected_duration_minutes": 45,
+        "transport_instructions": "Ask staff for the next Diamond and Crystal shows in their separate lobbies. If arriving around 17:30, try Diamond then Crystal, or Crystal at 17:45 then Diamond at 18:00. Allow the internal walk. A brief gaming-floor look is optional if access permits.",
+        "details": {
+          "carry": [
+            "Original passports for any 21+ gaming-floor access"
+          ],
+          "quickNote": "Ask staff for the next Diamond and Crystal shows in their separate lobbies. If arriving around 17:30, try Diamond then Crystal, or Crystal at 17:45 then Diamond at 18:00. Allow the internal walk. A brief gaming-floor look is optional if access permits.",
+          "timingType": "TARGET",
+          "priorityRule": "Longer show wait uses optional Londoner-show slack. Fortune Diamond is the same Diamond attraction, not a third show.",
+          "attractionCost": "MOP0 (Free shows / public interiors)",
+          "operatingHours": "Sunday Diamond 10:00–00:00 every 30 min; Crystal 10:15–23:45 every 30 min. Reconfirm festive changes.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "galaxy",
+            "crystal"
+          ],
+          "crowdNote": "Use the 45-minute window for the two lobbies. If one show has just finished, prioritise the other and follow the published times."
+        }
+      },
+      "before": {
+        "planned_start_time": "2450f77097fcba5a32971f7109008183adfa0a55e7a825b216f13cdcb5c093e6",
+        "expected_duration_minutes": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9",
+        "transport_instructions": "3b3969ba9922f543ae4d80f63065ce84ebf6a9df2333a00a5200fad438d45cb9",
+        "details": "2eb60faed50bdb62f70edcb281b0250df213da0df55b77cd15e8028ab7c41c57"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a36cbe26-db33-43ef-8a7f-d7db69a49a88",
+      "label": "Wharf → St Paul’s",
+      "values": {
+        "planned_start_time": "09:25:00",
+        "planned_end_time": "09:50:00"
+      },
+      "before": {
+        "planned_start_time": "38f05ff65e2090857c79d99e06709443aca5e083aab0b0e48ed3fdf40a37d5aa",
+        "planned_end_time": "81218f88a1a28d58bff1a68ce7b6334d1efda4b97fb0379e3fad1f995e5242eb"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "ab307caf-eb3c-4288-bea1-1fe447f96a6c",
+      "label": "Ruins of St Paul’s",
+      "values": {
+        "planned_start_time": "09:50:00",
+        "planned_end_time": "10:05:00",
+        "expected_duration_minutes": 15,
+        "transport_instructions": "Allow 15 minutes for the façade and exterior photos. Leave by 10:05 to keep lunch and the noon Tower check-in comfortable.",
+        "details": {
+          "quickNote": "Allow 15 minutes for the façade and exterior photos. Leave by 10:05 to keep lunch and the noon Tower check-in comfortable.",
+          "timingType": "TARGET",
+          "attractionCost": "MOP0 (Free)",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "planned_start_time": "81218f88a1a28d58bff1a68ce7b6334d1efda4b97fb0379e3fad1f995e5242eb",
+        "planned_end_time": "f25f020bda7482b2141bead01c11f6fef16b5d49f407a913473c422d1ca5357f",
+        "expected_duration_minutes": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "transport_instructions": "a0ed26999952827c0a32357ee3da283e06aa8b384c02906da21dd71e67681237",
+        "details": "bea3bcd237b369300539624e4d64738e3ade19b15ff6e541d868712e98fd3530"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "bfaf7c13-c1ab-571b-838f-a2550c3ce500",
+      "label": "Rua do Cunha → Galaxy",
+      "values": {
+        "title": "Rua do Cunha → Galaxy",
+        "planned_start_time": "17:10:00",
+        "planned_end_time": "17:30:00",
+        "expected_duration_minutes": 20,
+        "transport_instructions": "From the village food stop, use signed pedestrian connections to Galaxy and the selected show lobby. Allow 15–25 minutes.",
+        "details": {
+          "quickNote": "From the village food stop, use signed pedestrian connections to Galaxy and the selected show lobby. Allow 15–25 minutes.",
+          "timingType": "TARGET",
+          "recommended": "Walk",
+          "transportOptions": [
+            {
+              "name": "Walk",
+              "notes": "Aim for 17:30. Actual crowds and hotel corridors can add time.",
+              "route": "Rua do Cunha / Taipa Village → signed pedestrian connection → Galaxy lobby.",
+              "approxCost": "MOP0 (Free)",
+              "approxDurationMinutes": 25
+            },
+            {
+              "name": "Taxi",
+              "notes": "10–20 min with pickup and entrance walks. Useful if tired, often not faster; confirm the correct lobby with staff.",
+              "route": "Nearest legal Taipa Village taxi pickup → Galaxy lobby.",
+              "approxCost": "MOP25–45/car",
+              "approxDurationMinutes": 20
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED"
+        }
+      },
+      "before": {
+        "title": "3208ecd5cef9d2fc4a0e3d6bed178aea0c06489eb004339bf7a6b1997cdd725c",
+        "planned_start_time": "28a29c63a597c2e450624b8fac421fe5a631a0fd072757ac43ff146eaae6250a",
+        "planned_end_time": "2450f77097fcba5a32971f7109008183adfa0a55e7a825b216f13cdcb5c093e6",
+        "expected_duration_minutes": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+        "transport_instructions": "2006dd4a2ef7348965a482b32187353636c03b94234c42eb1583f08eb03fff31",
+        "details": "fc464e14542df3a0155b5b0c95cd91a913ef8beb10007575ebc2765d0b757b8d"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c546b175-ed05-4988-8895-aad39bebf95c",
+      "label": "Star Ferry Central → Tsim Sha Tsui",
+      "values": {
+        "details": {
+          "fallback": "If ferry service has ended, pier access is too late or staff advise no suitable departure, walk to Central MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → hotel. This replaces the ferry and following TST transfer.",
+          "quickNote": "22:35 is an approximate pier arrival. Take whichever sailing is available.",
+          "fareForTwo": "HK$13 upper deck; or HK$11.20 lower.",
+          "timingType": "FLEXIBLE",
+          "recommended": "Star Ferry",
+          "farePerPerson": "Star Ferry upper deck HK$6.50 on 26 Dec public holiday.",
+          "operatingHours": "Central→TST Sat/Sun/public holidays: 07:25–22:40 every 6–8 min; 22:40–23:30 every 10–12 min. Listed last Central departure 23:30; recheck Boxing Day timetable/controls.",
+          "transportOptions": [
+            {
+              "name": "Star Ferry",
+              "notes": "20–30 min queue/boarding/crossing allowance; about 9 min on the water. No fixed sailing target.",
+              "route": "Central Pier 7 → next available Tsim Sha Tsui sailing.",
+              "approxCost": "Upper HK$6.50/adult · HK$13/two; lower HK$5.60/adult · HK$11.20/two",
+              "approxDurationMinutes": 30
+            },
+            {
+              "name": "MTR directly to hotel",
+              "notes": "35–45 min estimated; use if the ferry has ended or pier arrival is too late. Replaces both ferry and TST hotel leg.",
+              "route": "Central Pier area → Central MTR → Tsuen Wan line towards Tsuen Wan → Yau Ma Tei Exit C → hotel.",
+              "approxCost": "HK$13.20/adult · HK$26.40/two",
+              "approxDurationMinutes": 40
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "ferry"
+          ]
+        }
+      },
+      "before": {
+        "details": "c4884b3cd2a42c23ff398efb0ca6d85ed2cc7cc40c886fcd1ead1eefb76f234b"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c6b01b51-78a7-4070-9315-e66cee089e64",
+      "label": "Victoria Peak and Lugard Road",
+      "values": {
+        "details": {
+          "weather": "Check the harbour and east-facing cameras before leaving the hotel and again before sunset. Images update every five minutes.",
+          "crowdNote": "Keep this efficient; the second Peak visit tonight is for skyline lights.",
+          "quickNote": "Save the single Sky Terrace admission for tonight. If it is clear now and the evening forecast is poor, use it this morning and use the free viewpoints tonight.",
+          "timingType": "TARGET",
+          "operatingHours": "For a morning terrace visit plan on 08:30. Operator and voucher opening times differ. Recheck before going. No re-entry assumed.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "harbour",
+            "east"
+          ]
+        }
+      },
+      "before": {
+        "details": "367ab678b7d583f96d3ecdd2a761206400d39b68549b94dd447b2ef182e878e3"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "cb34c752-eea4-49b7-9810-771990e304c9",
+      "label": "Chung Wah roast goose dinner",
+      "values": {
+        "details": {
+          "fallback": "If goose is unavailable, walk to Ki’son, 546 Nathan Road near Exit A2, subject to opening and stock. About 230 m / 4 minutes mapped; allow 5–8 minutes including crossings, HK$0. This is an alternative to Chung Wah, not an extra compulsory meal.",
+          "quickNote": "Roast goose is the must-try. Start with reasonably priced rice meals for two and share so both taste it. Consider goose with char siu or crispy pork if available and good value; do not force all three meats into this meal or buy large separate platters. Char siu is sweet barbecued pork; request 半肥瘦叉燒 (half-fat, half-lean). 燒肉 / 燒腩仔 is crispy roast pork belly. Any remaining pork tasting can wait until 1 Jan. After dinner, buy bread, buns, bananas and apples near the hotel for tomorrow’s Disneyland lunch.",
+          "costStatus": "Planning estimate: HK$160–200 total for two. Current dine-in menu prices are unverified; this is not a quotation.",
+          "timingType": "FLEXIBLE",
+          "dietaryNote": "No beef and no beef broth, including any complimentary or optional soup. Ask staff to confirm; skip soup if unclear.",
+          "hotelReturn": "Walk back to Bridal Tea House via Man Ming Lane and Arthur Street: about 170 m, allow 3–5 minutes, HK$0. The rest of the evening stays free.",
+          "hoursStatus": "Recheck current prices, evening goose stock / fresh-batch timing, and whether a reservation or preorder is useful before travel.",
+          "recommended": "Walk from Exit C",
+          "operatingHours": "Published regular hours 10:00–22:00 daily. Being open at 19:00 does not guarantee goose stock or a fresh batch.",
+          "transportOptions": [
+            {
+              "name": "Walk from Exit C",
+              "notes": "Published as about 1 minute from Exit C; allow 3–5 minutes door to door for finding the exit and shop. Remain near Man Ming Lane / Nathan Road; follow signs and use crossings.",
+              "route": "Yau Ma Tei MTR Exit C → Chung Wah, G/F 497A Nathan Road",
+              "approxCost": "HK$0",
+              "approxDurationMinutes": 5
+            },
+            {
+              "name": "Walk from hotel",
+              "notes": "About 170 m / 2 minutes mapped; allow 3–5 minutes walking after any bag drop or rest.",
+              "route": "Bridal Tea House, 6 Arthur Street → Arthur Street / Man Ming Lane → Chung Wah",
+              "approxCost": "HK$0",
+              "approxDurationMinutes": 5
+            }
+          ],
+          "planningAssumption": "This uses the existing dinner slot and dinner allowance. Do not count it as a second dinner. A third-party guide reports an approximately HK$80 solo goose-and-crispy-pork set; its current contents and price remain unverified."
+        }
+      },
+      "before": {
+        "details": "8823e40696c242272a19c30389fbc29b21f5265cbf7f51d57e63df11e99577a3"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "cf428665-d5cc-5acd-8be3-a4ab49a868c6",
+      "label": "Prince Café breakfast & checkout",
+      "values": {
+        "title": "Prince Café breakfast & checkout",
+        "description": "Prince Café, 86 Rua de Fernão Mendes Pinto. Aim for egg toast or a bun and milk tea. Walk there from Asia Boutique Inn and keep luggage ready.",
+        "planned_start_time": "06:30:00",
+        "expected_duration_minutes": 45,
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AD%90%E5%92%96%E5%95%A1%E7%BE%8E%E9%A3%9F+%E6%B0%B9%E4%BB%94%E9%A3%9B%E8%83%BD%E4%BE%BF%E5%BA%A6%E8%A1%9786%E8%99%9F%E5%9C%B0%E4%B8%8BC%E8%88%96+Macau",
+        "transport_instructions": "Published opening 06:30. Allow time to walk back and check out before the 07:15 departure for Taipa Ferry Terminal. Ask the hotel to confirm hours the evening before.",
+        "details": {
+          "quickNote": "Published opening 06:30. Allow time to walk back and check out before the 07:15 departure for Taipa Ferry Terminal. Ask the hotel to confirm hours the evening before.",
+          "timingType": "TARGET",
+          "hotelReturn": "Retained Hong Kong room/main luggage; only a small overnight bag.",
+          "dietaryNote": "No beef or beef broth. Check sauces, stocks and fillings.",
+          "costStatus": "Allow MOP25–50/person, MOP50–100/two for breakfast at one café.",
+          "fallback": "[Café Vong Kei](https://www.google.com/maps/search/?api=1&query=Cafe+Vong+Kei+60+Rua+Correia+da+Silva+Taipa+Macau) · listed from 07:00, but Monday listings differ. Take away a bun or egg toast and tea only if open and quick. Otherwise use food bought the night before. Keep the 08:10 terminal target and 09:00 ferry."
+        }
+      },
+      "before": {
+        "title": "c4dfa4d0671d5b9024b2a5f169e0e494c5fdfbd90bf3c03bc8bc27c71a34110f",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_start_time": "57d4128397a8c2e9e5cb6c41480abf38ade3f11cb4f41eb9a98a81f27e3fe5ee",
+        "expected_duration_minutes": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "maps_url": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "0eba98221043cf35f54a42efdfd427424502ec47372805a338c18249cfdc5d22",
+        "details": "bf9543bbdc2dd29c0bf260947e5984ac6296e0868e6e0c0e80962075938e78e4"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "dc9d7e08-faad-4086-8162-866d51df7d68",
+      "label": "Bus 21 Tai O → Ngong Ping",
+      "values": {
+        "details": {
+          "crowdNote": "Be at the stop around 15:45. Missing 16:00 materially reduces cable-car sunset margin.",
+          "fareForTwo": "HK$15.80",
+          "timingType": "FIXED",
+          "recommended": "Bus 21",
+          "farePerPerson": "HK$7.90 weekday",
+          "transportOptions": [
+            {
+              "name": "Bus 21",
+              "route": "Tai O → Ngong Ping",
+              "approxCost": "HK$7.90/person weekday",
+              "approxDurationMinutes": 25
+            },
+            {
+              "name": "Taxi",
+              "notes": "Use immediately if the 16:00 bus is missed and a taxi is available.",
+              "route": "Tai O → Ngong Ping",
+              "approxCost": "~HK$100-150 total",
+              "approxDurationMinutes": 20
+            }
+          ],
+          "scheduleSensitive": true,
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "bus21back"
+          ]
+        }
+      },
+      "before": {
+        "details": "2072db3881be3550b4b543ef82085b5ffc30e88100864545ade2b05fb82b2ec8"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "e06d6033-026b-4356-ba81-cd634d7990d9",
+      "label": "Ruby priority return tram to Garden Road",
+      "values": {
+        "details": {
+          "booking": "prebooked",
+          "fallback": "If tram service stops, use Bus 15 to the ferry piers or GMB 1 to IFC. Adjust or skip the Garden Road walk to match your arrival point.",
+          "crowdNote": "Boarding depends on the holiday queue. Recheck the last tram, currently 23:00.",
+          "costStatus": "Prepaid for two adults. HK$0 additional.",
+          "fareForTwo": "HK$0 additional",
+          "timingType": "TARGET",
+          "recommended": "Peak Tram — Ruby return",
+          "farePerPerson": "HK$0 additional",
+          "transportOptions": [
+            {
+              "name": "Peak Tram — Ruby return",
+              "notes": "Includes access, queue and ride. Ask staff whether Ruby holders need Easy Queue registration.",
+              "route": "Upper Terminus → Ruby priority access → Garden Road Lower Terminus. Prefer the left side facing downhill.",
+              "approxCost": "Prepaid · HK$0 additional for both adults",
+              "approxDurationMinutes": 45
+            },
+            {
+              "name": "Citybus 15 — tram fallback",
+              "notes": "55–75 min estimated including waits/traffic and final walk; use if tram unavailable.",
+              "route": "The Peak bus terminus → Central Ferry Piers / Star Ferry stop → Pier 7.",
+              "approxCost": "HK$13/adult · HK$26/two",
+              "approxDurationMinutes": 65
+            },
+            {
+              "name": "Green Minibus 1 — tram fallback",
+              "notes": "45–60 min estimated; limited seats may mean another vehicle. Does not end at the pier.",
+              "route": "The Peak terminus → Hong Kong Station/IFC PTI → 10–15 min walk to Pier 7.",
+              "approxCost": "HK$11.80/adult · HK$23.60/two",
+              "approxDurationMinutes": 55
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "COMMITTED",
+          "linkIds": [
+            "peak"
+          ]
+        }
+      },
+      "before": {
+        "details": "af759f3e9f9ec8d0bbd021874bb10247b90a832b44115af47b6c5a0e8f9cadca"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "f760d7aa-0e12-576d-a29d-30e097450bb6",
+      "label": "MGM Cotai interiors",
+      "values": {
+        "details": {
+          "carry": [
+            "Original passports; gaming-floor entry 21+"
+          ],
+          "quickNote": "Spectacle atrium/public interiors and a 10–15 min gaming-floor glimpse if permitted. This late visit does not promise a dolphin or garden show.",
+          "timingType": "TARGET",
+          "eventStatus": "Dolphins / Sea Odyssey unconfirmed for 27 Dec. Current Enchanted Garden Odyssey uses flying ladybugs, not dolphins.",
+          "priorityRule": "Any confirmed daytime show would require re-anchoring and reducing another evening block.",
+          "attractionCost": "MOP0 for public sightseeing; access subject to security",
+          "operatingHours": "Current garden show 13:00 / 15:00 / 16:30 / 18:00 — not caught by this late visit.",
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "linkIds": [
+            "mgm"
+          ]
+        }
+      },
+      "before": {
+        "details": "c23d1ff648de2b3d822c5a72c0177033c3e95801d9c83f5010fe6f0733788adf"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "fc776cbc-4232-5fb1-a28c-dbae56cea6a2",
+      "label": "Skypark counter check-in",
+      "values": {
+        "itinerary_day_id": "c7b97815-7fbe-44ab-b71d-3b699f45d42d",
+        "date": "2026-12-27",
+        "sequence": 155,
+        "title": "Skypark counter check-in",
+        "item_type": "booking",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "details": {
+          "timingType": "TARGET",
+          "booking": "prebooked",
+          "carry": [
+            "Booking confirmations / ID",
+            "Comfortable clothing and secure footwear"
+          ],
+          "quickNote": "Skypark supplies safety equipment. Shoes, socks, jumpsuits and jackets are available if needed.",
+          "linkIds": [
+            "bungy",
+            "skywalk"
+          ]
+        },
+        "place_id": "262a4e72-9c41-42fd-902f-49f67eef001d",
+        "booking_id": "44ae113b-6301-4837-a0fc-7fa60b9b7e26",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Skypark+Macau+Tower%2C+Largo+da+Torre+de+Macau",
+        "planned_start_time": "12:00:00",
+        "planned_end_time": "12:30:00",
+        "expected_duration_minutes": 30,
+        "description": "Check in 30 minutes before the Bungy slot. Ask staff to coordinate Skywalk and collect both Level 58 café vouchers."
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "48b803b6-b046-54b8-864a-feccb8d34c1d",
+      "label": "Macau Tower Skywalk",
+      "values": {
+        "itinerary_day_id": "c7b97815-7fbe-44ab-b71d-3b699f45d42d",
+        "date": "2026-12-27",
+        "sequence": 162,
+        "title": "Macau Tower Skywalk",
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "details": {
+          "timingType": "TARGET",
+          "booking": "prebooked",
+          "attractionCost": "Deck admission, photos, HD video, e-certificate and international membership included.",
+          "crowdNote": "Staff may offer an earlier start if space allows. Actual time depends on the queue.",
+          "linkIds": [
+            "skywalk"
+          ]
+        },
+        "place_id": "262a4e72-9c41-42fd-902f-49f67eef001d",
+        "booking_id": "7eb023a4-f3f6-5bc8-8fe6-8364697a4e21",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Skypark+Macau+Tower%2C+Largo+da+Torre+de+Macau",
+        "planned_start_time": "14:00:00",
+        "planned_end_time": "14:30:00",
+        "expected_duration_minutes": 30,
+        "description": "Confirmed for two adults. Present the Skywalk confirmation for the 14:00–14:30 queue slot."
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2a61cd11-4c26-5e37-af05-0509deefe726",
+      "label": "Tower buffer, café and media collection",
+      "values": {
+        "itinerary_day_id": "c7b97815-7fbe-44ab-b71d-3b699f45d42d",
+        "date": "2026-12-27",
+        "sequence": 165,
+        "title": "Tower buffer, café and media collection",
+        "item_type": "activity",
+        "priority": "MUST",
+        "status": "PLANNED",
+        "details": {
+          "timingType": "BUFFER",
+          "quickNote": "Redeem the arrival vouchers for a drink and egg tart for each Skywalk participant at the Level 58 Café Bar (11:00–19:00). If delayed, shorten the Taipa snack stop first."
+        },
+        "place_id": "262a4e72-9c41-42fd-902f-49f67eef001d",
+        "booking_id": "7eb023a4-f3f6-5bc8-8fe6-8364697a4e21",
+        "planned_start_time": "14:30:00",
+        "planned_end_time": "16:00:00",
+        "expected_duration_minutes": 90,
+        "description": "Use this buffer for either activity running late, observation deck access and collecting the Skywalk media."
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7de20632-d2f0-5a37-b477-0aeca083c841",
+      "label": "Rua do Cunha · pork chop bun and egg tarts",
+      "values": {
+        "itinerary_day_id": "c7b97815-7fbe-44ab-b71d-3b699f45d42d",
+        "date": "2026-12-27",
+        "sequence": 185,
+        "title": "Rua do Cunha · pork chop bun and egg tarts",
+        "item_type": "food",
+        "priority": "WANT",
+        "status": "PLANNED",
+        "details": {
+          "timingType": "FLEXIBLE",
+          "dietaryNote": "No beef or beef broth. Check sauces, stocks and fillings.",
+          "quickNote": "Allow about 5 minutes on foot each way around the village. Choose one bun stop. If the Tower runs late, buy takeaway or skip the queue before continuing to Galaxy.",
+          "operatingHours": "Sei Kee listed 11:00–19:00. Tai Lei Loi Kei listed 08:00–18:00. Lord Stow’s Taipa 09:00–21:00. Recheck Sunday stock and closing times.",
+          "costStatus": "Planning estimates: bun MOP40–55, milk tea MOP20–35, egg tart MOP12–16 each. Optional cookie box about MOP50–100. Pay only for what you choose.",
+          "fallback": "[Tai Lei Loi Kei](https://www.google.com/maps/search/?api=1&query=Tai+Lei+Loi+Kei+35+Rua+Correia+da+Silva+Taipa+Macau) for a pork chop bun. [Lord Stow’s Bakery](https://www.google.com/maps/search/?api=1&query=Lord+Stows+Bakery+9E+Rua+do+Cunha+Taipa+Macau) for Portuguese egg tarts. [Koi Kei Bakery](https://www.google.com/maps/search/?api=1&query=Koi+Kei+Bakery+46+Rua+do+Cunha+Taipa+Macau) for optional almond cookies and souvenirs. The 46–50 Rua do Cunha branch lists 09:00–22:30."
+        },
+        "place_id": null,
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Sei+Kee+Cafe+1+Largo+dos+Bombeiros+Taipa+Macau",
+        "planned_start_time": "16:40:00",
+        "planned_end_time": "17:10:00",
+        "expected_duration_minutes": 30,
+        "description": "Walk from the inn to Sei Kee Café, 1 Largo dos Bombeiros. Share a thick-egg pork chop bun and signature milk tea."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "2c1032e2-4c2d-4c6e-94a3-6fe13a2fd2fd",
+      "label": "Save the Bungy voucher and both Tower confirmations",
+      "values": {
+        "title": "Save the Bungy voucher and both Tower confirmations",
+        "description": "Bungy for one is booked at 12:30. Save its voucher when issued. Skywalk for two is booked at 14:00–14:30. Reach the Skypark counter by noon and coordinate both queue slots."
+      },
+      "before": {
+        "title": "5d082c85db2d8bf3ba3259ffcb41114f96706f4c02d4faef58d437da15bc4003",
+        "description": "35040788ced667751d2a0985293b0479fc3d6bf282f7f506fce4afaf6d5f62c2"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "512a8c4e-9f07-4d8a-bc76-694c9ce40c90",
+      "label": "Try a Macau pork chop bun",
+      "values": {
+        "description": "Sei Kee Café · thick egg pork chop bun with milk tea. Tai Lei Loi Kei is the alternative."
+      },
+      "before": {
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "e81e0a5e-ff88-4467-af47-571999f5d499",
+      "label": "Try a Portuguese egg tart in Macau",
+      "values": {
+        "description": "Lord Stow’s Bakery, Rua do Cunha. Each Skywalk guest also has an included café drink and egg tart at the Tower."
+      },
+      "before": {
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "f42c96bf-9244-55dc-88ae-8c34be5e493f",
+      "label": "Pack India snacks for Disneyland",
+      "values": {
+        "title": "Pack India snacks for Disneyland",
+        "kind": "SHOPPING",
+        "priority": "WANT",
+        "status": "PLANNED",
+        "planned_day": "2026-12-24",
+        "due_date": "2026-12-24",
+        "description": "Thepla (shelf-stable), khakhra, protein bars, chikki, roasted chana, dry fruits, peanut butter, jam, dry chutney pudi, aloo bhujia, dry mini kachori and ketchup sachets. Prefer commercially sealed vegetarian packs with ingredient labels. India supplies ₹600–1,000 for two. Potential saving ₹3,000–5,000 versus buying every meal in the park. Both are planning estimates. Budget separately for Hong Kong groceries and dinner.",
+        "target_count": 1,
+        "completed_count": 0,
+        "sort_order": 65
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "2298c586-3a9a-527f-935b-08deb182adc3",
+      "label": "Pack sandwich supplies and refill bottles",
+      "values": {
+        "title": "Pack sandwich supplies and refill bottles",
+        "kind": "SHOPPING",
+        "priority": "WANT",
+        "status": "PLANNED",
+        "planned_day": "2026-12-24",
+        "due_date": "2026-12-24",
+        "description": "Check the spreads and sachets, ziplock bags, tissues, compact blunt cutlery and two refillable bottles. Use small non-glass containers for the park.",
+        "target_count": 1,
+        "completed_count": 0,
+        "sort_order": 66
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "bbbd6379-e34f-5abc-8020-619a2136dde8",
+      "label": "Buy bread, buns and fruit for Disneyland",
+      "values": {
+        "title": "Buy bread, buns and fruit for Disneyland",
+        "kind": "SHOPPING",
+        "priority": "WANT",
+        "status": "PLANNED",
+        "planned_day": "2026-12-29",
+        "due_date": "2026-12-29",
+        "description": "Pick up bread, buns, bananas and apples after returning to Yau Ma Tei. Allow roughly HK$30–60 for groceries for two, depending on pack sizes.",
+        "target_count": 1,
+        "completed_count": 0,
+        "sort_order": 67
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "5739bb16-1cff-5d02-bd75-e6eddc0ac1d6",
+      "label": "Macau transport — practical route and alternatives",
+      "values": {
+        "body": "All ranges are one-way planning estimates for two adults unless explicitly a published fare; actual meter, waiting, traffic, tolls and surcharges win. Keep HKD/MOP amounts in their original currency; use a real exchange rate if converting.\nHong Kong hotel → Sheung Wan: licensed taxi HKD180–260/car, 30–45 min; arrange 05:55 to target 06:40. Conditional MTR HKD15–25/person / HKD30–50/two, 45–60 min; not the early default without first-train verification.\nWharf → St Paul’s: taxi to the permitted Rua de D. Belchior Carneiro (高園街) taxi area near Macao Museum / nearest legal drop-off, then walk about 3–8 min to the ruins. Allow 25 min total (20–30 min estimate including pickup/drive/walk), MOP50–80/car estimated; not a taxi to the façade. DSAT lists a taxi stand here; temporary controls/signs and driver determine access. Walking the whole way needs about 35–45 min and retiming. Lisboa → Tower: taxi MOP35–60/car estimated, 25 min including pickup/wait and counter access, 11:35–12:00 target to check in for the booked 12:30 Bungy. Walk MOP0, 35–45 min, cannot meet that check-in from an 11:35 departure. Tower → Asia remains MOP70–110/car, 20–30 min estimated.\nAsia → Galaxy walk free MOP0, 15–25 min to the correct lobby; taxi MOP25–45/car, 10–20 min. Galaxy → Venetian walk free MOP0, 15–20 min; taxi MOP25–45/car, 10–20 min. Venetian → Parisian and Parisian → Londoner: walk free MOP0, 15–20 min each. Londoner → MGM taxi MOP25–45/car, 15 min; walk free MOP0, 20–30 min. MGM → Wynn lake walk free MOP0, 15–20 min; taxi MOP25–45/car, 10–20 min. Wynn → Asia late taxi MOP45–75/car, 15–25 min. Pai Kok/token alternatives are in the LRT note.\nOptional published visitor shuttles, not an Asia Boutique service:\n• Taipa Village near Rua do Cunha ↔ Parisian: Fri–Sun 11:00–19:00 every 12–15 min, MOP0; allow 25–40 min door-to-door. Confirm exact stop. It goes to Parisian, so choosing it means reorder/reduce browsing, not a Parisian→Venetian→Parisian detour. No Monday service under this pattern.\n• Wynn Palace → Old Taipa Village → Lisboeta → Palace: Thu–Sun 12:00–21:00 every 30 min, MOP0. Village→Wynn goes via Lisboeta; confirm bay/direction and allow waiting/walks. No 23:15 return and no assumed 21:00 departure at every intermediate stop.\n• MGM Macau ↔ Tower ↔ MGM Cotai: 09:00–23:30 every 10–15 min; Tower stops only 11:00–21:00. MOP0, budget 30–45 min including wait. Useful only for a re-anchored Tower→MGM visit, not direct to Asia and no guaranteed 16:30 show arrival. Confirm bay/direction/capacity.\n• Wynn Palace → HZMB → Taipa Ferry → Airport → Palace: published loop about 30–40 min until 21:00. An airport visitor alternative only; not a direct hotel transfer or a reason to return to the former airport base.\n\nMacau bus apps: use Google Maps first for candidate routes, bus numbers, boarding/alighting stops and walking access. Check the exact stop code, direction/destination and current diversions in DSAT’s official Bus Travelling System (巴士報站; store name may say Bus Traveling System), then watch the live vehicle position / stops remaining and any displayed arrival estimate. Macao Smart Go (澳門出行), also by DSAT, is a useful backup and offers routes plus live bus information. Tracking/ETAs can lag or fail; neither app guarantees punctuality. Recheck posted stop information and leave waiting margin. This is practical guidance for optional bus use, not a replacement for the morning taxis. Install/update from the official DSAT-linked store listing before travelling.\nOfficial DSAT: https://www.dsat.gov.mo/dsat/index.aspx?lang=en\nSmart Go (DSAT): https://play.google.com/store/apps/details?id=mo.gov.dsat.dis.travel"
+      },
+      "before": {
+        "body": "aa6b8a20b92bd86b09f8f0178bfd94a58939a71dca266c1a7065c88e6643e426"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "5f6aa17f-2995-430b-ac74-dfd13f467783",
+      "label": "Macau overnight essentials — 27–28 Dec",
+      "values": {
+        "body": "Planned overnight Sunday 27 to Monday 28 December 2026, UTC+8. Asia Boutique Inn, 146 Rua Correia da Silva, Taipa, beside Rua do Cunha, is confirmed through Agoda for one room for two, 27–28 Dec. Recorded booking amount INR5,910. Check-in is available from 14:00; our planned arrival remains 16:30 after Macau Tower. Verify room terms, early checkout and late-return access against the confirmation. Listing says no breakfast; use Prince Café from 06:30 Monday, then check out by 07:15. Buy a backup snack if early service is uncertain. Keep the confirmed Hong Kong room and main luggage; small overnight bag only.\nOutbound: 27 Dec 07:30 TurboJET Sheung Wan → Outer Harbour, about 60 min. Taxi 05:55, reach Shun Tak around 06:40. Current published weekend daytime economy HKD212/person, HKD424/two. Return: 28 Dec 09:00 Cotai Water Jet Taipa → Sheung Wan, about 60 min; standard weekday daytime Cotai Class MOP192/person, MOP384/two. Both remain placeholders; published patterns are not December ticket inventory. Follow actual cutoffs.\nReach the counter by 12:00 for the 12:30 Bungy (one person). Skywalk for two is booked 14:00–14:30. Slots govern the on-site queue. Earlier participation depends on availability and staff coordination. Allow through 16:00 for both activities and media.\nCarry both passports, valid Hong Kong re-entry documents, actual confirmations once booked and small MOP cash. Verify data for BOTH 27 and 28 Dec, including activation/expiry. Preserve Macau Money / Transport Payments guidance. No beef or beef broth.\nMorning: brief Wharf stop, St Paul’s and St Dominic’s, then Senado lunch at Wong Chi Kei 10:35–11:15. Take the Lisboa taxi by 11:35. Cut exterior photos first if delayed.\nEvening: Asia check-in → Rua do Cunha snack if time permits → Galaxy (two lobbies) → Venetian/dinner → Parisian → Londoner → MGM Cotai → Wynn fountains → Asia. This is a long day. Protect meals, bungy and ferry buffers; shorten browsing/gaming-floor looks first, then skip Londoner show waiting and reach MGM/Wynn earlier.",
+        "summary": "Senado early lunch · Tower counter 12:00 · Bungy 12:30 ×1 · Skywalk 14:00–14:30 ×2 · Taipa food and ferry"
+      },
+      "before": {
+        "body": "6c3cadc3b8f8c734af9f36b3acd1d632cf72d55cf175dfecd69d909d8a9aa039",
+        "summary": "f01971d1cdd531dec65b9872b4c5b3ce48fa5db1328840032be63e623aa6d4a1"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "8b513d28-db86-49d9-a74c-2436e0e42904",
+      "label": "Macau LRT — Pai Kok and morning ferry",
+      "values": {
+        "body": "Asia Boutique is by Rua do Cunha in Taipa Village, NOT next to Airport station. Prince Café opens at 06:30 according to its listing. Check out by 07:15. If breakfast service is late, take away or use food bought ahead. Walk to Pai Kok → direct Taipa Line towards Taipa Ferry Terminal → terminal walk. Allow 45–55 min door-to-door including walking, tickets, waiting and contingency; target terminal 08:10. Current Monday service starts 06:30, roughly every 5–10.5 min; verify station departure on date. Budget MOP10/person, MOP20/two for single tokens, verify actual fare selector.\nSimpler fallback: ask reception the previous evening for a taxi around 07:40; MOP45–75/car planning estimate, 15–25 min including pickup, target 08:10. Switch promptly if the LRT plan slips; do not wait for a Monday village shuttle.\nLate Sunday: Wynn lake → Cotai East LRT towards Barra → Pai Kok → hotel walk, 35–45 min, MOP8/person / MOP16/two token budget; verify last train. Taxi MOP45–75/car, 15–25 min, is the default after 23:15.\nTower → Asia by LRT is indirect via reaching Barra, then towards Taipa Ferry Terminal to Pai Kok and walking; MOP8–12/person / MOP16–24/two token budget, 45–60 min. Taxi MOP70–110/car, 20–30 min is the time-saving default. LRT does not directly serve Senado or Outer Harbour."
+      },
+      "before": {
+        "body": "0044d4b2148b521782d8fac2b56276eac77e095a07592ba482dd1813c6d28ac5"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "beceec11-bb39-4e20-920f-4c5a756bc4f6",
+      "label": "Disneyland — dated tickets and Christmas programme",
+      "values": {
+        "body": "Keep the confirmed two-person 30 Dec 2026 admission and original private PDF. It has two dated full-page e-tickets to scan at the Main Entrance turnstiles; no ticket-purchase queue or duplicate admission purchase. Save both pages offline; optional Disney reservation lookup is a verification step under the current ticket/supplier instructions.\n09:30 gate arrival remains; 10:00–21:30 park hours are provisional until the date-specific calendar confirms them. Yau Ma Tei → Lai King → Sunny Bay → Disneyland Resort, reverse on return. Adult Octopus fare reference HK$22.20 each way: HK$44.40 for two per leg, HK$88.80 round trip. Allow station walks, two transfers, gate/security time and the post-show exit crowd.\nWhile in World of Frozen for rides, visit the winter market/festive stalls; Olaf appearance is possible without an assigned time. Prioritise Santa Goofy’s Main Street tree lighting with snowfall/drone effects alongside castle Momentous. Fit the daytime Mickey/Minnie Christmas castle stage show around rides. Obtain all daily times from Disney; do not assume a fixed show minute. Disney Christmas Live in Concert runs 21–22 Nov and 5–6 Dec, before this visit. January 5 Arendelle Winterfest is also after the trip.\nDeparture follows the actual last show, with 20–30 min exit/station-walk buffer plus MTR time. The displayed 21:30–23:15 return budget is provisional. Early Entry is confirmed in a separate booking. Check its voucher alongside the park tickets.\nhttps://www.hongkongdisneyland.com/hkdl/disney-christmas-intl/\nhttps://www.hongkongdisneyland.com/calendars/day/\nhttps://www.mtr.com.hk/en/customer/tickets/octopus_fares.html\nPacked lunch for two: Personal food and drinks must be ready to eat, mild-smelling, and need no heating, preparation, refrigeration or temperature control in the park. Use non-glass containers. Pack commercially sealed vegetarian foods from India and check Customs rules for the ingredients. Choose shelf-stable fillings. No verified ready-to-eat shelf-stable vegetarian burger patty was identified for this plan. Wakao jackfruit patties require cooking. Leave frozen patties and perishable fillings out. India supplies ₹600–1,000 for two. Potential saving ₹3,000–5,000 versus buying every meal in the park. Both are planning estimates. Budget separately for Hong Kong groceries and dinner."
+      },
+      "before": {
+        "body": "bb52e823d4ff404c7118199588cf5fd0d6cbdc045ca2ed05e7642554cb863f30"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "c2f40516-432b-5aa3-9b54-1107211dd769",
+      "label": "Macau source links and rechecks",
+      "values": {
+        "body": "Revised 29 October 2026, Hong Kong/Macau UTC+8. Operator patterns and current standard fares are not 27–28 December seat inventory. Taxi/LRT allowances are planning estimates; actual meter/traffic/fare selector wins. Hotel update 31 October: Asia Boutique Inn is now confirmed through Agoda, recorded amount INR5,910; verify the stay terms against the confirmation. Recheck 1–2 weeks before departure and before purchase: ferry tickets/cutoffs, hotel taxes/cancellation/early checkout/late access/no-breakfast plan, both Galaxy lobbies, MGM dolphin versus current garden show, festive lighting/deck closure, village shuttle stops/directions and Pai Kok/last-train departures.\nIndependently opened: TurboJET April 2026 fare table, Cotai current schedule/fare page, Galaxy Diamond/Crystal pages, MGM current garden-show page. Crystal show timing and hotel details also follow the supplied revision and need holiday reconfirmation; no live ticket inventory checked.\nhttps://www2.turbojet.com.hk/travel-with-us-sea-ferry/\nhttps://www.cotaiwaterjet.com/ferry-schedule/hongkong-macau-taipa\nhttps://www.fishermanswharf.com.mo/visit-us/\nhttps://www.fishermanswharf.com.mo/roman-amphitheatre/\nhttps://www.macaotourism.gov.mo/en/accommodation/asia-boutique-inn/?class=2-star-guest-house\nhttps://us.trip.com/hotels/v2/macau-hotel-detail-1771323/asia-boutique-inn/\nhttps://www.taipavillagemacau.com/getting-here/\nhttps://www.parisianmacao.com/about-us/getting-here.html\nhttps://www.parisianmacao.com/amenities/eiffel-tower.html\nhttps://www.londonermacao.com/macau-attractions.html\nhttps://www.wynnresortsmacau.com/en/wynn-palace/experiences/entertainment/performance-lake-wp\nhttps://www.wynnresortsmacau.com/en/wynn-palace/shuttle-bus\nhttps://www.mlm.com.mo/en/route.html\nhttps://www.skyparkmacau.com/activities/bungy\nhttps://www.macaotourism.gov.mo/en/shows-and-entertainment/family-fun/macao-giant-panda-pavilion\nhttps://www.galaxymacau.com/entertainment/galaxy-macau-diamond-show/\nhttps://www.galaxymacau.com/entertainment/crystal-lobby/\nhttps://www.mgm.mo/en/entertainment/happening/enchanted-garden-odyssey\nhttps://www.macaotourism.gov.mo/en/shows-and-entertainment/family-fun/sea-odyssey-mgm-cotai\nhttps://www.mgm.mo/en/cotai/entertainment/sea-odyssey\nhttps://www.mgm.mo/en/visit/mgm-macau\nhttps://www.grandlisboa.com/en/getting-here\nhttps://www.macaotourism.gov.mo/en/shows-and-entertainment/gaming\nhttps://bo.io.gov.mo/bo/i/2018/52/lei17.asp\nhttps://www.dsat.gov.mo/dsat/subpage.aspx?a_id=1610600672&fid=9898\nhttps://www.td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/taxi_fare_of_hong_kong/index.html\nhttps://www.mlm.com.mo/en/general_ticket.html\nhttps://www2.turbojet.com.hk/announcement/fare-adjustment-effective-from-april-25-2026/\nhttps://www.allinmedia.com.hk/2024/06/20/macau-casinos-tighten-distribution-of-free-snacks-and-drinks-some-items-only-redeemable-with-gaming-loyalty-points/\nhttps://www.tungwah.org.hk/en/heritage/historical-architecture/man-mo-temple/opening-and-address/\nhttps://www.openrice.com/en/hongkong/r-luk-on-kui-sheung-wan-guangdong-r848035\n\n16 December booking update: Reach the counter by 12:00 for the 12:30 Bungy (one person). Skywalk for two is booked 14:00–14:30. Slots govern the on-site queue. Earlier participation depends on availability and staff coordination. Allow through 16:00 for both activities and media. Google Maps routes were opened for practical walking/driving checks; times/distances are current estimates, not December traffic guarantees. DSAT’s current taxi stand list includes Rua de D. Belchior Carneiro / 高園街 near Macao Museum, the Wharf convention centre, Grand Lisboa/Hotel Lisboa and Tower. Confirm temporary controls on the day. Bus app names and live-information functions checked against DSAT and official app information.\nhttps://www.dsat.gov.mo/dsat/taxi_station_info.aspx\nhttps://www.skyparkmacau.com/activities/skywalk\nhttps://www.dsat.gov.mo/dsat/bus_news_detail.aspx?a_id=C75A52BBCAD0757744B6CD10FE3CC80A\nhttps://www.dsat.gov.mo/dsat/index.aspx?lang=en\nhttps://play.google.com/store/apps/details?id=mo.gov.dsat.dis.travel",
+        "summary": "Noon Tower check-in · Booked queue slots · Verify voucher and ferry status"
+      },
+      "before": {
+        "body": "e39e4fa1969075ad2ce7296e86ee1e5c0ba02fe4c2134c9e3d0b2e02454d4b35",
+        "summary": "ba0a0b27e8fa60abdc25759fde6debf6103820dc0417fe85dd750f5678607b2c"
+      }
+    }
+  ]
+}

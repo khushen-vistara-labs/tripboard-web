@@ -1,6 +1,8 @@
 import { DateTime } from "luxon";
 import type { AppScreen } from "../../components/app/AppShell";
 import type { TripBoardData } from "../trip/use-tripboard-data";
+import { checksByDate, hongKongTripId, isLinkId, links } from "../links/catalog";
+import { bookingShortcuts } from "../links/booking-links";
 import { isGuideNote } from "../trip/note-sections";
 
 export type SearchData = Pick<TripBoardData, "trip" | "days" | "itinerary" | "notes" | "places" | "bookings" | "checklist" | "accounts" | "budgets" | "financialEvents" | "demoMode">;
@@ -142,8 +144,24 @@ export function buildSearchDocuments(data: SearchData, screen: AppScreen, todayD
     }
   }
 
+  if (screen === "more" || screen === "today") {
+    if (data.demoMode || data.trip.id === hongKongTripId) {
+      const ids = screen === "more" ? Object.keys(links).filter(isLinkId)
+        : (checksByDate(data.itinerary)[todayDate ?? ""] ?? []);
+      for (const id of ids) {
+        const link = links[id];
+        documents.push({ id: `link:${id}`, title: link.title, kind: "Trip link", fields: fields({ keywords: link.aliases }), href: link.url, action: "Open link" });
+      }
+    }
+    for (const shortcut of bookingShortcuts(data)) {
+      if (screen === "today" && shortcut.date !== todayDate) continue;
+      const record = documents.find((doc) => doc.id === `booking:${shortcut.booking.id}`);
+      if (record) record.fields.push(...fields({ shortcuts: shortcut.aliases }));
+    }
+  }
   if (screen === "more") {
     for (const [section, title, description] of [
+      ["links", "Trip Links", "Webcams, vouchers, QR codes and operator links"],
       ["notes", "Trip Guide", "Quick reference, language, transport, payments, and hotel details"],
       ["bookings", "Documents & files", "Bookings, travel records, and private files"],
       ["places", "Places", "Addresses and transport notes"],
