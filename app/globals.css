@@ -7353,3 +7353,82 @@ html[data-theme="dark"] .transport-options-list article > div > b {
     display: inline;
   }
 }
+
+.itinerary-print-actions, .print-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.print-workspace {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+.print-controls .button, .itinerary-print-actions .button {
+  text-decoration: none;
+}
+.print-controls .button.primary { margin-left: auto; }
+.print-personalise { margin: 0 0 14px; }
+.print-personalise summary { cursor: pointer; font-size: 14px; }
+.print-personalise .form-stack { max-width: 500px; margin: 10px 0; }
+.print-notice { font-size: 14px; }
+.itinerary-paper {
+  color-scheme: light;
+  background: #fff;
+  color: #192c28;
+  border: 1px solid #d5ded8;
+  padding: clamp(20px, 5vw, 52px);
+  font: 14px/1.45 Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+.paper-heading { border-bottom: 2px solid #26483e; padding-bottom: 12px; }
+.paper-trip { margin: 0 0 5px; font-size: .87em; font-weight: 700; color: #385b50; }
+.paper-heading h1 { font: 600 2.3em/1.12 Georgia, "Times New Roman", serif; letter-spacing: -.025em; margin: 0; }
+.paper-dates { margin: 6px 0 0; }
+.paper-facts { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.paper-facts dt, .paper-section h2, .paper-day h2 { color: #234a3d; font-weight: 700; }
+.paper-facts dt { font-size: .83em; }
+.paper-facts dd, .paper-rows dd { margin: 0; }
+.paper-section h2, .paper-day h2 { margin: 18px 0 5px; font-size: 1.12em; }
+.paper-rows { margin: 0; }
+.paper-rows > div { display: grid; grid-template-columns: 9em minmax(0,1fr); gap: 12px; border-bottom: 1px solid #dbe2de; padding: 4px 0; }
+.paper-rows dt, .paper-stop header > span { font-variant-numeric: tabular-nums; font-weight: 600; }
+.paper-address { display: block; }
+.paper-status, .paper-meta { font-size: .9em; color: #4b5753; }
+.paper-day { margin-top: 24px; }
+.paper-day h2 { border-bottom: 1px solid #748b80; padding-bottom: 5px; }
+.paper-theme { margin: 4px 0 10px; }
+.paper-stop { border-bottom: 1px solid #dbe2de; padding: 8px 0; }
+.paper-stop header { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; }
+.paper-stop header > span { color: #34574a; }
+.paper-stop h3 { font-weight: 700; font-size: 1.05em; margin: 0; }
+.paper-stop-body p { margin: 3px 0; white-space: pre-line; }
+.itinerary-paper a { color: inherit; text-decoration: underline; }
+@media (max-width: 560px) {
+  .print-controls .button.primary { margin-left: 0; }
+  .paper-rows > div { grid-template-columns: minmax(68px, 27%) minmax(0,1fr); gap: 8px; }
+}
+@page trip-itinerary {
+  size: A4 portrait;
+  margin: 14mm 17mm 17mm;
+  @bottom-right { content: counter(page) " / " counter(pages); font: 9pt Arial, sans-serif; color: #47514d; }
+}
+@media print {
+  html:has(.print-workspace), body:has(.print-workspace) {
+    background: white !important;
+    color-scheme: light;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+  }
+  .print-workspace { page: trip-itinerary; max-width: none; margin: 0; padding: 0; }
+  .print-workspace > :not(.itinerary-paper) { display: none !important; }
+  .itinerary-paper { padding: 0; border: 0; font-size: 10pt; line-height: 1.33; }
+  .paper-section h2, .paper-day h2, .paper-theme, .paper-stop header { break-after: avoid; }
+  .paper-rows > div { grid-template-columns: 35mm 1fr; gap: 3mm; break-inside: avoid; }
+  .paper-stop-body p { orphans: 2; widows: 2; }
+  .paper-day { margin-top: 5mm; }
+  .paper-stop { padding: 2mm 0; break-inside: avoid; }
+}

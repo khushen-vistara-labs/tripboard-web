@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowDown, ArrowUp, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, Filter, GripVertical, MapPin, MoveRight, Pencil, Plus, RotateCcw, Search, SkipForward, Trash2 } from "lucide-react";
+import { Printer, ArrowDown, ArrowUp, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, Filter, GripVertical, MapPin, MoveRight, Pencil, Plus, RotateCcw, Search, SkipForward, Trash2 } from "lucide-react";
 import { DateTime } from "luxon";
 import type { TripBoardData } from "../trip/use-tripboard-data";
 import type { ItineraryItem, Priority } from "../../types/domain";
@@ -67,6 +67,7 @@ export function PlanScreen({ data }: { data: TripBoardData }) {
       <div><p className="eyebrow">SHARED ITINERARY</p><h1>Plan</h1><p>Shape the days together. Every change stays shared.</p></div>
       <button className="button primary" onClick={() => setAddingItem(true)}><Plus size={17}/> Add activity</button>
     </header>
+    <div className="itinerary-print-actions"><a className="button secondary" href="/overview/print"><Printer size={16}/>Print detailed itinerary</a></div>
 
       <div className="date-navigator panel">
       <button aria-label="Previous day" disabled={currentIndex <= 0} onClick={() => { setExpandedDetailsId(null); setSelectedDate(dates[currentIndex - 1]); }}><ChevronLeft/></button>

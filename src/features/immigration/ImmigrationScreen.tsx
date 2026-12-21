@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { BadgeAlert, Check, ClipboardCheck, FileText, Landmark, Pencil, Plus, ShieldCheck, Trash2, WalletCards } from "lucide-react";
+import { Printer, BadgeAlert, Check, ClipboardCheck, FileText, Landmark, Pencil, Plus, ShieldCheck, Trash2, WalletCards } from "lucide-react";
 import type { TripNote } from "../../types/domain";
 import type { TripBoardData } from "../trip/use-tripboard-data";
 import { Modal } from "../../components/ui/Modal";
@@ -103,6 +103,7 @@ export function ImmigrationScreen({ data }: { data: TripBoardData }) {
       <button className="button primary" onClick={() => setAdding(true)}><Plus size={16}/> Add section</button>
     </header>
 
+    <div className="itinerary-print-actions"><a className="button secondary" href="/immigration/print"><Printer size={16}/>Print for immigration</a></div>
     {missingDetails && <aside className="immigration-missing" role="status"><BadgeAlert size={19}/><div><strong>Complete these before flying</strong><p>Add the property’s full address, Meghana’s designation and employer, and the exact HKD cash amount you will carry.</p></div></aside>}
 
     <section className="immigration-grid" aria-label="Immigration guide sections">

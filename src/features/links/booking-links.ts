@@ -15,12 +15,17 @@ const boarding: Record<string, { label: string; place?: string; destination?: Li
   "55e59c43-5eea-42fb-9f25-542da7e8f370": { label: "Asia Boutique Inn · hotel booking", place: hotelPlaces[1], aliases: "Taipa Macau hotel" },
 };
 
+export function placeForBooking(places: LinkData["places"], bookingId: string, activityPlaceId?: string) {
+  const placeId = boarding[bookingId]?.place ?? activityPlaceId;
+  return places.find((place) => place.id === placeId);
+}
+
 export function bookingShortcuts(data: LinkData) {
   return data.bookings.filter((b) => b.status !== "CANCELLED" && !["PASSPORT", "TRAVEL_DOCUMENT", "IMMIGRATION", "WORK_DOCUMENT", "PERSONAL_DOCUMENT", "OTHER_DOCUMENT"].includes(b.type)).map((booking) => {
     const point = boarding[booking.id];
     const activity = data.itinerary.filter((i) => i.bookingId === booking.id)
       .sort((a, b) => a.date.localeCompare(b.date) || a.sequence - b.sequence)[0];
-    const place = data.places.find((p) => p.id === (point?.place ?? activity?.placeId));
+    const place = placeForBooking(data.places, booking.id, activity?.placeId);
     const date = activity?.date ?? (booking.startsAt ? DateTime.fromISO(booking.startsAt, { zone: data.trip.timezone }).toISODate() : null);
     const skypark = booking.provider?.includes("Skypark Macau Tower");
     const slot = skypark && booking.startsAt ? [booking.startsAt, booking.endsAt]

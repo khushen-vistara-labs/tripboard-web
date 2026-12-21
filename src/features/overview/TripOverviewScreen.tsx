@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink, MapPinned } from "lucide-react";
+import { ExternalLink, MapPinned, Printer } from "lucide-react";
 import { DateTime } from "luxon";
 import { useMemo } from "react";
 import type { ItineraryItem } from "../../types/domain";
@@ -37,6 +37,10 @@ export function TripOverviewScreen({ data }: { data: TripBoardData }) {
       <span className="overview-count">{days.length} days</span>
     </header>
 
+    <div className="itinerary-print-actions">
+      <a className="button secondary" href="/immigration/print"><Printer size={16}/>Print for immigration</a>
+      <a className="button secondary" href="/overview/print"><Printer size={16}/>Print detailed itinerary</a>
+    </div>
     <section className="glance-list" aria-label="Complete trip overview">
       {days.map((date, index) => {
         const day = data.days.find((entry) => entry.date === date);

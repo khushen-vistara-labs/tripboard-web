@@ -1,0 +1,32 @@
+import { expect, test } from "@playwright/test";
+
+test("print options present distinct documents with printable traveller details", async ({ page }) => {
+  await page.goto("/overview");
+  await page.locator(".loading-screen").waitFor({ state: "hidden" });
+  test.skip(await page.getByRole("heading", { name: "Your shared trip is private" }).isVisible(), "Requires the preview trip");
+  await page.getByRole("link", { name: "Print for immigration" }).click();
+  await expect(page.getByRole("heading", { name: "Visitor Travel Itinerary" })).toBeVisible();
+  await page.getByText("Traveller names and purpose of visit", { exact: true }).click();
+  await page.getByLabel("Traveller names", { exact: true }).fill("Example Traveller");
+  await page.getByLabel("Purpose of visit", { exact: true }).fill("Holiday");
+  const paper = page.getByRole("article", { name: "Visitor Travel Itinerary" });
+  await expect(paper.getByText("Example Traveller")).toBeVisible();
+  await expect(paper.getByText("Holiday", { exact: true })).toBeVisible();
+  await expect(paper.getByText("TJ-093842")).toHaveCount(0);
+  await page.evaluate(() => { window.print = () => { document.documentElement.dataset.printed = "yes"; }; });
+  await page.getByRole("button", { name: "Print or save PDF" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-printed", "yes");
+  await page.emulateMedia({ media: "print" });
+  await expect(page.getByRole("navigation", { name: "Itinerary printing" })).toBeHidden();
+  await expect(page.getByText("Traveller names and purpose of visit")).toBeHidden();
+  await expect(paper).toBeVisible();
+  await page.emulateMedia({ media: "screen" });
+  await page.getByRole("link", { name: "View detailed itinerary" }).click();
+  await expect(page.getByRole("heading", { name: "Detailed Travel Itinerary" })).toBeVisible();
+  await expect(page.getByText(/MTR to Tung Chung, Exit B/)).toBeVisible();
+  await expect(page.getByText("Leave by 08:15", { exact: false })).toBeVisible();
+  await page.goto("/plan");
+  await expect(page.getByRole("link", { name: "Print detailed itinerary" })).toHaveAttribute("href", "/overview/print");
+  await page.goto("/immigration");
+  await expect(page.getByRole("link", { name: "Print for immigration" })).toHaveAttribute("href", "/immigration/print");
+});

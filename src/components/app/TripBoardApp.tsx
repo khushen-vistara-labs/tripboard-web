@@ -19,12 +19,16 @@ import { mutationSummary } from "../../lib/offline/conflicts";
 import { Modal } from "../ui/Modal";
 import { SectionSearch } from "../../features/search/SectionSearch";
 
-export function TripBoardApp({ screen }: { screen: AppScreen }) {
+import { PrintItinerary } from "../../features/print/PrintItinerary";
+import type { PrintFormat } from "../../features/print/itinerary";
+
+type TripBoardProps = { screen: AppScreen; printFormat?: PrintFormat };
+export function TripBoardApp({ screen, printFormat }: TripBoardProps) {
   const [queryClient] = useState(() => new QueryClient({ defaultOptions: { queries: { staleTime: 30_000, retry: 2 } } }));
-  return <QueryClientProvider client={queryClient}><TripBoardInner screen={screen}/></QueryClientProvider>;
+  return <QueryClientProvider client={queryClient}><TripBoardInner screen={screen} printFormat={printFormat}/></QueryClientProvider>;
 }
 
-function TripBoardInner({ screen }: { screen: AppScreen }) {
+function TripBoardInner({ screen, printFormat }: TripBoardProps) {
   const data = useTripBoardData();
   const [online, setOnline] = useState(() => typeof navigator === "undefined" ? true : navigator.onLine);
   const [queued, setQueued] = useState<OfflineMutation[]>([]);
@@ -61,6 +65,8 @@ function TripBoardInner({ screen }: { screen: AppScreen }) {
   if (data.loading) return <div className="loading-screen"><span className="brand-mark"><span>✈</span></span><h1>Opening your trip…</h1><p>Bringing today’s plan and offline copy up to date.</p></div>;
   if (data.authRequired) return <div className="auth-gate"><span className="brand-mark">T</span><h1>Your shared trip is private</h1><p>Sign in with the invited email address to continue.</p><a className="button primary" href="/login">Sign in</a></div>;
   if (!data.dataAvailable) return <NewTripSetup data={data}/>;
+
+  if (printFormat) return <PrintItinerary data={data} format={printFormat} preview={data.demoMode} notice={data.error ?? undefined}/>;
 
   return <AppShell screen={screen} trip={data.trip} demoMode={data.demoMode} online={online}>
     <SyncState online={online} queued={queued} onRetry={async (id) => { await retryMutation(id); window.dispatchEvent(new Event("tripboard:sync")); }} onDiscard={async (id) => { await discardMutation(id); await data.refresh(); }}/>
