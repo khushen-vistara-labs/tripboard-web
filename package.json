@@ -29,6 +29,7 @@
     "update:confirmed-holidays": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=confirmed-holidays-2026-12-05.json",
     "update:trip-links-food-tower": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=trip-links-food-tower-2026-12-16.json",
     "update:airports": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=airports-2026-12-23.json",
+    "update:checklist": "node --env-file=.env.local --import tsx scripts/update-macau.ts --manifest=checklist-2026-12-24.json",
     "sync:trip-guide": "node --env-file=.env.local --import tsx scripts/sync-trip-guide.ts",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next --ignore-pattern .vercel --ignore-pattern .output",
     "db:generate": "drizzle-kit generate"

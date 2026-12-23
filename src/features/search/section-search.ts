@@ -3,6 +3,7 @@ import type { AppScreen } from "../../components/app/AppShell";
 import type { TripBoardData } from "../trip/use-tripboard-data";
 import { checksByDate, hongKongTripId, isLinkId, links } from "../links/catalog";
 import { bookingShortcuts } from "../links/booking-links";
+import { checklistSection } from "../checklist/sections";
 import { isGuideNote } from "../trip/note-sections";
 
 export type SearchData = Pick<TripBoardData, "trip" | "days" | "itinerary" | "notes" | "places" | "bookings" | "checklist" | "accounts" | "budgets" | "financialEvents" | "demoMode">;
@@ -102,7 +103,7 @@ export function buildSearchDocuments(data: SearchData, screen: AppScreen, todayD
   if (["today", "checklist"].includes(screen)) {
     for (const item of data.checklist) {
       if (screen === "today" && item.plannedDay !== todayDate) continue;
-      documents.push({ id: `checklist:${item.id}`, title: item.title, kind: "Checklist item", date: item.plannedDay, fields: [...fields({ description: item.description, notes: item.notes, kind: item.kind, priority: item.priority, status: item.status, date: dateText(item.plannedDay), neighbourhood: item.neighbourhood, dietaryWarning: item.dietaryWarning }), ...placeFields(item.linkedPlaceId)], href: item.groupName ? `/checklist?focus=${item.id}` : `/checklist?kind=${item.kind}`, action: "Open checklist" });
+      documents.push({ id: `checklist:${item.id}`, title: item.title, kind: "Checklist item", date: item.plannedDay, fields: [...fields({ section: checklistSection(item), description: item.description, notes: item.notes, kind: item.kind, priority: item.priority, status: item.status, date: dateText(item.plannedDay), neighbourhood: item.neighbourhood, dietaryWarning: item.dietaryWarning }), ...placeFields(item.linkedPlaceId)], href: checklistSection(item) ? `/checklist?focus=${item.id}` : `/checklist?kind=${item.kind}`, action: "Open checklist" });
     }
   }
 

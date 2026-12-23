@@ -8,7 +8,7 @@ import { checklistProgress } from "./progress";
 import { DateTime } from "luxon";
 import { zoneLabel } from "../../lib/dates/trip-time";
 import { Modal } from "../../components/ui/Modal";
-import { reorderIds } from "../itinerary/rules";
+import { checklistSection, checklistSections, reorderSection } from "./sections";
 
 const kindOptions: { id: ChecklistKind | "ALL"; label: string; icon: typeof MapPin }[] = [
   { id: "ALL", label: "All", icon: Sparkles }, { id: "PLACE", label: "Places", icon: MapPin }, { id: "FOOD", label: "Food", icon: Utensils }, { id: "EXPERIENCE", label: "Experiences", icon: Star }, { id: "SHOPPING", label: "Shopping", icon: ShoppingBag },
@@ -32,31 +32,43 @@ export function ChecklistScreen({ data }: { data: TripBoardData }) {
     row.scrollIntoView({ block: "center", behavior: "instant" });
     row.focus({ preventScroll: true });
   }, []);
+  function revealSection(item: Pick<ChecklistItem, "groupName" | "plannedDay">) {
+    const name = checklistSection({ ...item, tripId: data.trip.id });
+    if (!name) return;
+    requestAnimationFrame(() => {
+      const group = Array.from(document.querySelectorAll<HTMLDetailsElement>(".checklist-list details"))
+        .find((element) => element.querySelector("summary")?.textContent === name);
+      if (group) {
+        group.open = true;
+        group.scrollIntoView({ block: "nearest" });
+      }
+    });
+  }
   const must = checklistProgress(data.checklist, "MUST");
   const optional = checklistProgress(data.checklist, "OPTIONAL");
   const categoryStats = kindOptions.slice(1).map((option) => ({ ...option, progress: checklistProgress(data.checklist.filter((item) => item.kind === option.id)) }));
   const orderedChecklist = useMemo(() => [...data.checklist].sort((a, b) => a.sortOrder - b.sortOrder || a.title.localeCompare(b.title)), [data.checklist]);
-  const filtered = useMemo(() => orderedChecklist.filter((item) => (kind === "ALL" || item.kind === kind) && (status === "ALL" || item.status === status) && (priority === "ALL" || item.priority === priority) && [item.title, item.groupName, item.notes].join(" ").toLowerCase().includes(search.toLowerCase())), [orderedChecklist, kind, status, priority, search]);
-  const proposeOrder = (sourceId: string, targetId: string) => {
-    const reordered = reorderIds(orderedChecklist.map((item) => item.id), sourceId, targetId);
-    if (reordered) void data.reorderChecklist(reordered);
-  };
-  const nudge = (id: string, delta: -1 | 1) => {
-    const ids = orderedChecklist.map((item) => item.id);
-    const index = ids.indexOf(id); const target = index + delta;
-    if (index < 0 || target < 0 || target >= ids.length) return;
-    [ids[index], ids[target]] = [ids[target], ids[index]];
-    void data.reorderChecklist(ids);
-  };
+  const places = useMemo(() => new Map(data.places.map((place) => [place.id, place.name])), [data.places]);
+  const query = search.trim().toLowerCase();
+  const groups = useMemo(() => checklistSections(orderedChecklist).map(({ name, items }) => ({
+    name,
+    items: items.filter((item) => (kind === "ALL" || item.kind === kind)
+      && (status === "ALL" || item.status === status)
+      && (priority === "ALL" || item.priority === priority)
+      && [item.title, name, item.plannedDay, item.notes, item.description, item.neighbourhood, places.get(item.linkedPlaceId ?? "")]
+        .join(" ").toLowerCase().includes(query)),
+  })).filter((group) => group.items.length), [orderedChecklist, kind, status, priority, query, places]);
 
-  const groups = [...new Set(filtered.map((item) => item.groupName).filter((name): name is string => Boolean(name)))];
-  function renderRow(item: ChecklistItem) {
-    const fullIndex = orderedChecklist.findIndex((entry) => entry.id === item.id);
-    return <ChecklistRow key={item.id} item={item} timezone={data.trip.timezone} dragging={draggingId === item.id} canMoveUp={fullIndex > 0} canMoveDown={fullIndex >= 0 && fullIndex < orderedChecklist.length - 1}
+  function renderRow(item: ChecklistItem, index: number, visible: ChecklistItem[]) {
+    const move = (source: string, target: string) => {
+      const reordered = reorderSection(orderedChecklist, visible, source, target);
+      if (reordered) void data.reorderChecklist(reordered);
+    };
+    return <ChecklistRow key={item.id} item={item} timezone={data.trip.timezone} place={places.get(item.linkedPlaceId ?? "")} dragging={draggingId === item.id} canMoveUp={index > 0} canMoveDown={index < visible.length - 1}
       onDragStart={(event) => { setDraggingId(item.id); event.dataTransfer.effectAllowed = "move"; event.dataTransfer.setData("text/plain", item.id); }}
       onDragEnd={() => setDraggingId(null)}
-      onDrop={(event) => { event.preventDefault(); const sourceId = event.dataTransfer.getData("text/plain") || draggingId; if (sourceId) proposeOrder(sourceId, item.id); setDraggingId(null); }}
-      onMoveUp={() => nudge(item.id, -1)} onMoveDown={() => nudge(item.id, 1)}
+      onDrop={(event) => { event.preventDefault(); const sourceId = event.dataTransfer.getData("text/plain") || draggingId; if (sourceId) move(sourceId, item.id); setDraggingId(null); }}
+      onMoveUp={() => move(item.id, visible[index - 1].id)} onMoveDown={() => move(item.id, visible[index + 1].id)}
       onToggle={() => void data.toggleChecklist(item.id)} onEdit={() => setEditing(item)} onSkip={() => { if (window.confirm(`Skip “${item.title}”? You can restore it later.`)) void data.editChecklistItem(item.id, { status: "SKIPPED" }); }} onRestore={() => void data.editChecklistItem(item.id, { status: "PLANNED", completedCount: 0 })} onDelete={() => { if (window.confirm(`Delete “${item.title}”?`)) void data.deleteChecklistItem(item.id); }}/>
   }
 
@@ -75,34 +87,38 @@ export function ChecklistScreen({ data }: { data: TripBoardData }) {
       <div className="checklist-toolbar"><div className="kind-tabs">{kindOptions.map((option) => <button className={kind === option.id ? "active" : ""} onClick={() => setKind(option.id)} key={option.id}>{option.label}</button>)}</div><div className="checklist-filters"><label className="search-field compact"><Search size={15}/><span className="sr-only">Search checklist</span><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search"/></label><label className="select-field small"><Filter size={14}/><select aria-label="Filter checklist status" value={status} onChange={(event) => setStatus(event.target.value)}><option value="ALL">Any status</option><option value="PLANNED">Not done</option><option value="COMPLETED">Completed</option><option value="SKIPPED">Skipped</option></select></label><label className="select-field small"><select aria-label="Filter priority" value={priority} onChange={(event) => setPriority(event.target.value as Priority | "ALL")}><option value="ALL">Any priority</option><option value="MUST">Must</option><option value="WANT">Want</option><option value="OPTIONAL">Optional</option></select><ChevronDown size={14}/></label></div></div>
       {kind === "FOOD" && data.checklist.some((item) => item.kind === "FOOD" && item.priority === "MUST" && item.status !== "COMPLETED") && <div className="food-alert"><Utensils size={17}/><div><strong>Important foods still not tried</strong><p>Must-try food remains on the list. Completion is always explicit.</p></div></div>}
       <div className="checklist-list">
-        {groups.map((name) => <details key={name} className="trip-details" open={search.trim() ? true : undefined}>
+        {groups.map(({ name, items }) => name ? <details key={name} className="trip-details" open={query ? true : undefined}>
           <summary>{name}</summary>
-          {filtered.filter((item) => item.groupName === name).map(renderRow)}
-        </details>)}
-        {filtered.filter((item) => !item.groupName).map(renderRow)}
+          {items.map(renderRow)}
+        </details> : items.map(renderRow))}
       </div>
-      {filtered.length === 0 && <div className="empty-state"><CheckCircle2 size={28}/><h3>{kind === "FOOD" ? "Everything in this food view is done 🎉" : "Nothing matches this view"}</h3><p>Try another category or clear the filters.</p></div>}
+      {groups.length === 0 && <div className="empty-state"><CheckCircle2 size={28}/><h3>{kind === "FOOD" ? "Everything in this food view is done 🎉" : "Nothing matches this view"}</h3><p>Try another category or clear the filters.</p></div>}
     </section>
 
-    {showAdd && <ChecklistItemModal data={data} onClose={() => setShowAdd(false)} onSave={async (item) => { await data.addChecklistItem(item); setShowAdd(false); }}/>}
-    {editing && <ChecklistItemModal data={data} initial={editing} onClose={() => setEditing(null)} onSave={async (item) => { await data.editChecklistItem(editing.id, item); setEditing(null); }}/>}
+    {showAdd && <ChecklistItemModal data={data} onClose={() => setShowAdd(false)} onSave={async (item) => { await data.addChecklistItem(item); setShowAdd(false); revealSection(item); }}/>}
+    {editing && <ChecklistItemModal data={data} initial={editing} onClose={() => setEditing(null)} onSave={async (item) => { await data.editChecklistItem(editing.id, item); setEditing(null); if (editing.plannedDay !== item.plannedDay) revealSection({ ...editing, ...item }); }}/>}
   </>;
 }
 
-function ChecklistRow({ item, timezone, dragging, canMoveUp, canMoveDown, onDragStart, onDragEnd, onDrop, onMoveUp, onMoveDown, onToggle, onEdit, onSkip, onRestore, onDelete }: { item: ChecklistItem; timezone: string; dragging: boolean; canMoveUp: boolean; canMoveDown: boolean; onDragStart: (event: React.DragEvent<HTMLElement>) => void; onDragEnd: () => void; onDrop: (event: React.DragEvent<HTMLElement>) => void; onMoveUp: () => void; onMoveDown: () => void; onToggle: () => void; onEdit: () => void; onSkip: () => void; onRestore: () => void; onDelete: () => void }) {
+function ChecklistRow({ item, timezone, place, dragging, canMoveUp, canMoveDown, onDragStart, onDragEnd, onDrop, onMoveUp, onMoveDown, onToggle, onEdit, onSkip, onRestore, onDelete }: { item: ChecklistItem; timezone: string; place?: string; dragging: boolean; canMoveUp: boolean; canMoveDown: boolean; onDragStart: (event: React.DragEvent<HTMLElement>) => void; onDragEnd: () => void; onDrop: (event: React.DragEvent<HTMLElement>) => void; onMoveUp: () => void; onMoveDown: () => void; onToggle: () => void; onEdit: () => void; onSkip: () => void; onRestore: () => void; onDelete: () => void }) {
   const complete = item.status === "COMPLETED";
   const skipped = item.status === "SKIPPED";
   const Icon = item.kind === "FOOD" ? Utensils : item.kind === "PLACE" ? MapPin : item.kind === "SHOPPING" ? ShoppingBag : Star;
-  const range = item.groupName && item.plannedDay && item.dueDate && item.dueDate !== item.plannedDay;
+  const section = checklistSection(item);
+  const range = item.groupName && item.plannedDay && item.dueDate && item.dueDate > item.plannedDay;
+  const day = item.plannedDay && DateTime.fromISO(item.plannedDay).toFormat("d LLL");
   const planned = item.remindAt ? DateTime.fromISO(item.remindAt, { zone: timezone }).toFormat("d LLL · HH:mm") + " " + zoneLabel(timezone)
     : range ? DateTime.fromISO(item.plannedDay!).toFormat("d") + "–" + DateTime.fromISO(item.dueDate!).toFormat("d LLL")
-    : item.plannedDay ? new Date(`${item.plannedDay}T00:00:00`).toLocaleDateString("en", { day: "numeric", month: "short" }) : "";
-  const note = item.notes ?? item.neighbourhood ?? item.description ?? (item.groupName ? "" : item.kind.toLowerCase());
+    : day && !section.startsWith(day) ? day : "";
+  const note = item.notes ?? item.description ?? item.neighbourhood;
+  const location = section && !item.groupName && !complete && place && ![item.title, note].join(" ").includes(place) ? place : undefined;
+  const detail = section ? [planned, location, note] : [item.notes ?? item.neighbourhood ?? item.description ?? item.kind.toLowerCase(), planned && "Planned " + planned];
+  if (item.targetCount > 1) detail.push(`${item.completedCount}/${item.targetCount}`);
   return <article id={`checklist-${item.id}`} tabIndex={-1} className={`checklist-row ${complete ? "complete" : ""}${dragging ? " dragging" : ""}`} draggable onDragStart={onDragStart} onDragEnd={onDragEnd} onDragOver={(event) => { event.preventDefault(); event.dataTransfer.dropEffect = "move"; }} onDrop={onDrop}>
     <button type="button" className="checklist-drag-handle" aria-label={`Reorder ${item.title}`} title="Drag to reorder"><GripVertical size={17}/></button>
     <button className="check-button" onClick={onToggle} aria-label={`${complete ? "Mark incomplete" : "Mark complete"}: ${item.title}`}>{complete ? <CheckCircle2 size={23}/> : <Circle size={23}/>}</button>
     <span className={`kind-icon kind-${item.kind.toLowerCase()}`}><Icon size={17}/></span>
-    <div className="checklist-content"><div><h3>{item.title}</h3>{item.favourite && <Heart className="favourite" size={14} fill="currentColor"/>}<span className={`priority-badge ${item.priority.toLowerCase()}`}>{item.priority}</span></div><p>{item.groupName ? [planned, note].filter(Boolean).join(" · ") : [note, planned && "Planned " + planned].filter(Boolean).join(" · ")}{item.targetCount > 1 ? ` · ${item.completedCount}/${item.targetCount}` : ""}</p></div>
+    <div className="checklist-content"><div><h3>{item.title}</h3>{item.favourite && <Heart className="favourite" size={14} fill="currentColor"/>}<span className={`priority-badge ${item.priority.toLowerCase()}`}>{item.priority}</span></div>{detail.some(Boolean) && <p>{detail.filter(Boolean).join(" · ")}</p>}</div>
     <div className="checklist-row-actions"><button type="button" onClick={onMoveUp} disabled={!canMoveUp} aria-label={`Move ${item.title} earlier`} title="Move earlier"><ArrowUp size={15}/></button><button type="button" onClick={onMoveDown} disabled={!canMoveDown} aria-label={`Move ${item.title} later`} title="Move later"><ArrowDown size={15}/></button><button onClick={onEdit} aria-label={`Edit ${item.title}`} title="Edit"><Pencil size={15}/></button>{skipped ? <button type="button" className="checklist-restore-action" onClick={onRestore} title="Restore to the checklist"><RotateCcw size={15}/><span>Restore</span></button> : !complete && <button type="button" className="checklist-skip-action" onClick={onSkip} title="Skip this item"><CircleOff size={15}/><span>Skip</span></button>}<button onClick={onDelete} aria-label={`Delete ${item.title}`} title="Delete"><Trash2 size={15}/></button></div>
   </article>;
 }

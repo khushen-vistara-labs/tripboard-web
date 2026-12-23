@@ -1,0 +1,793 @@
+{
+  "tripId": "73c7883d-cff1-4abd-a0b0-ec8a5a543e1f",
+  "timezone": "Asia/Hong_Kong",
+  "changes": [
+    {
+      "table": "checklist_items",
+      "id": "4880a000-7bf8-59fe-830b-c46d0c9216de",
+      "label": "Save the harbour cruise voucher",
+      "match": {
+        "title": "Save the harbour cruise voucher"
+      },
+      "values": {
+        "title": "Save the harbour cruise voucher",
+        "notes": "Save the KKday voucher for two and the pier map offline. Find RP staff at Pier 2 by 19:15–19:20 for the 19:50 sailing. Check in by 19:30.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-25",
+        "status": "PLANNED",
+        "sort_order": 1,
+        "linked_itinerary_item_id": "33ec2cdd-6955-520d-acd2-13a1259bd584",
+        "linked_place_id": "b6e9650d-cdea-5b5e-b01c-14dcda9ad9cd"
+      }
+    },
+    {
+      "id": "8482bd37-3db5-4e3e-af05-edfcd19a1fd2",
+      "table": "checklist_items",
+      "label": "Check Peak visibility",
+      "values": {
+        "title": "Check Peak visibility",
+        "notes": "Check the Peak webcams and the morning forecast. If visibility is poor, keep Happy Valley and Dim Sum Square Kitchen, then reassess the Peak later.",
+        "description": null
+      },
+      "before": {
+        "title": "35805e68bd019ba32b7ba63503d8a38447b5cae7951c2a768298dcb23ea63d7a",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "20a1b5f80459eac55f41af82534916c996e10ea88ca3a8b4db16389d059deeea"
+      }
+    },
+    {
+      "id": "ec4c6adc-a8e0-4ef8-a7a8-63241cdebc22",
+      "table": "checklist_items",
+      "label": "Check Peak Tram queues and traffic",
+      "values": {
+        "title": "Check Peak Tram queues and traffic",
+        "notes": "Check tram and road access before leaving. Keep the Ruby return for tonight and use Bus 15 after Lee Tung Avenue.",
+        "sort_order": 2
+      },
+      "before": {
+        "title": "bf9bf9bd40e172c20230a347b3f310def4b89d18fb5ebdc5bf7d823117a04c81",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "id": "652cd79d-0eae-4807-b752-29ca7601505f",
+      "table": "checklist_items",
+      "label": "Check the festive shows",
+      "values": {
+        "title": "Check the festive shows",
+        "notes": "Recheck the 18:00 Central light show and 19:00 Lee Tung snowfall. Check the last terrace admission, downhill tram and Star Ferry before heading back up.",
+        "sort_order": 3
+      },
+      "before": {
+        "title": "87ac6f4110b0e859b0ffc50de2488bd2c79236dd0f7d6e678def6ddf2c0d6f0a",
+        "notes": "0318aa97c17e068f3f19a134fe51216d34f19c8f9818c9a0d362530713445a0b",
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "id": "3b01357e-ca07-44e1-af0c-98a72879008e",
+      "table": "checklist_items",
+      "label": "Save both Ruby tickets",
+      "values": {
+        "title": "Save both Ruby tickets",
+        "notes": "Save both adult vouchers offline. Take the first tram before noon. Keep the single Sky Terrace entry for the evening unless the morning view is better.",
+        "sort_order": 1
+      },
+      "before": {
+        "title": "1567b76b08405cbad20fe85796c7721d912b90213f0c18e6b546f74f3e0a4793",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+      }
+    },
+    {
+      "id": "a38accff-9d96-581d-b413-52dfd3d9984e",
+      "table": "checklist_items",
+      "label": "Confirm dim sum lunch service",
+      "values": {
+        "title": "Confirm dim sum lunch service",
+        "notes": "Check Boxing Day hours with Dim Sum Square Kitchen before the 12:25 lunch. Call +852 3521 0868 if needed.",
+        "sort_order": 4
+      },
+      "before": {
+        "title": "468618d4486536b89843c1d0e17af529092dfdf1b9d3d3915c0624dfe45f0b9d",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "d029fa3a95e174a19934857f535eb9427d967218a36ea014b70ad704bc6c8d1c"
+      }
+    },
+    {
+      "id": "58114b06-c8db-41d9-9cd5-cc488587ecf3",
+      "table": "checklist_items",
+      "label": "Try Hong Kong milk tea",
+      "values": {
+        "planned_day": "2026-12-26",
+        "linked_place_id": "667f035f-a082-4ff4-8776-723f1043b2ae",
+        "linked_itinerary_item_id": "6491b580-d1a3-415a-acd5-726e13863abd",
+        "sort_order": 6
+      },
+      "before": {
+        "planned_day": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_place_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+      }
+    },
+    {
+      "id": "8f6f701e-4a61-45b3-b529-4297897407c8",
+      "table": "checklist_items",
+      "label": "Try an egg tart",
+      "values": {
+        "planned_day": "2026-12-26",
+        "linked_place_id": "667f035f-a082-4ff4-8776-723f1043b2ae",
+        "linked_itinerary_item_id": "6491b580-d1a3-415a-acd5-726e13863abd",
+        "sort_order": 7
+      },
+      "before": {
+        "planned_day": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_place_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+      }
+    },
+    {
+      "id": "cc903601-2ad4-49be-a526-da34532b9ffe",
+      "table": "checklist_items",
+      "label": "Try pineapple bun",
+      "values": {
+        "sort_order": 5
+      },
+      "before": {
+        "sort_order": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+      }
+    },
+    {
+      "id": "9b35c24f-1d65-4e88-8d49-ea9e0510f608",
+      "table": "checklist_items",
+      "label": "Try pineapple bun with butter",
+      "values": {
+        "sort_order": 8
+      },
+      "before": {
+        "sort_order": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9"
+      }
+    },
+    {
+      "id": "7bfd49dc-dd93-4f1a-8b3a-89a85c48b510",
+      "table": "checklist_items",
+      "label": "Try old-school dim sum",
+      "values": {
+        "notes": "Share har gow, siu mai, spring-roll rice rolls and crispy BBQ pork buns. Check fillings, sauces and broth for beef.",
+        "sort_order": 9
+      },
+      "before": {
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "b5fc5c7b-4f10-5974-9130-f96c3b8470f6",
+      "label": "Arrange the morning taxi",
+      "match": {
+        "title": "Arrange the morning taxi"
+      },
+      "values": {
+        "title": "Arrange the morning taxi",
+        "notes": "Ask the hotel to arrange a 05:55 pickup on 27 Dec for Shun Tak Centre. Aim to arrive by 06:40. Pick up breakfast snacks tonight.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-26",
+        "status": "PLANNED",
+        "sort_order": 12,
+        "linked_itinerary_item_id": "0762506b-9d0b-4798-aa3b-c2faf25f6f4f",
+        "linked_place_id": "923ba383-597f-446b-93de-e449ef075e94"
+      }
+    },
+    {
+      "id": "20793ec7-dbb3-4855-a586-5f9d4253d86f",
+      "table": "checklist_items",
+      "label": "Pack the Macau overnight bag",
+      "values": {
+        "planned_day": "2026-12-26",
+        "title": "Pack the Macau overnight bag",
+        "notes": "Pack both passports, signed PAR slips, Hong Kong landing records, hotel and ferry confirmations, chargers and MOP cash. Leave the main bags in the Hong Kong room.",
+        "description": null,
+        "sort_order": 10
+      },
+      "before": {
+        "planned_day": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
+        "title": "8d86613a48edbe6847b7974a0e40b0ea8ac1c1b9a717b54e516b72423004c3ad",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "ac56c53ddab1044f0e8db0f4a751d82df466c268b3d36badc690e8daa644efbb",
+        "sort_order": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a"
+      }
+    },
+    {
+      "id": "770135ac-9325-4da3-81a0-9931fb8a2e7e",
+      "table": "checklist_items",
+      "label": "Check Macau roaming",
+      "values": {
+        "planned_day": "2026-12-26",
+        "title": "Check Macau roaming",
+        "notes": "Verify both SIMs are active with data available for 27–28 Dec. Check roaming settings and test both phones on arrival.",
+        "sort_order": 11
+      },
+      "before": {
+        "planned_day": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
+        "title": "0c612d2ca2c418b59fb315f0ee730df3f3616d68488ab8ee6aa07b7d5726b2c7",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894"
+      }
+    },
+    {
+      "id": "43a0c4a2-d7a9-41d6-80f4-be650dfb2215",
+      "table": "checklist_items",
+      "label": "Save the TurboJET tickets",
+      "values": {
+        "planned_day": "2026-12-26",
+        "due_date": null,
+        "title": "Save the TurboJET tickets",
+        "notes": "Confirmed for 07:30 on 27 Dec from Sheung Wan to Outer Harbour. Save both tickets offline and check redemption and boarding cutoffs.",
+        "description": null,
+        "linked_itinerary_item_id": "119d30f1-3963-4981-91be-1580a0e32c98",
+        "sort_order": 13
+      },
+      "before": {
+        "planned_day": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
+        "due_date": "6acf9310c02192cab48cdfeae19ab82af37f5c20d585b2916003e16d89ec701d",
+        "title": "7e4af075226bac8ed6ff89ca51ba9b18b01d7f3e6af16d9b4871bfbd37ad90c1",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "cb1eefaed91fc4fa0b3f4f90d514f6ee6d7a6fe52df8c17f197e2a6878d59ded",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+      }
+    },
+    {
+      "id": "e46e8ba8-16db-413b-ab37-6a2d145416cd",
+      "table": "checklist_items",
+      "label": "Check Macau transport and show times",
+      "values": {
+        "title": "Check Macau transport and show times",
+        "notes": "Check ferry notices, shuttle stops, Galaxy lobby shows and Wynn fountains. Plan a taxi after the fountains if shuttles have stopped.",
+        "description": null,
+        "sort_order": 2
+      },
+      "before": {
+        "title": "477c9c60b9a97c412eff7c6520d7c145cc2f8e227fe66c8733d2b8f74a5100f3",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "99124f930483cc58bc3edd95e0a41a5b8659b1099b1bae2df012f915d766ac69",
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "id": "2c1032e2-4c2d-4c6e-94a3-6fe13a2fd2fd",
+      "table": "checklist_items",
+      "label": "Save the Macau Tower vouchers",
+      "values": {
+        "title": "Save the Macau Tower vouchers",
+        "notes": "Check the Bungy voucher for one and Skywalk confirmation for two. Bring ID and secure shoes. Reach the Skypark counter by noon for the 12:30 and 14:00 slots.",
+        "sort_order": 3
+      },
+      "before": {
+        "title": "d4f36647e666becb9f98bbeaa871d2a74bb78238d42de0c9b57cd1bd84285e6a",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+      }
+    },
+    {
+      "id": "6f3f8b24-478a-4dea-836e-95472d63f168",
+      "table": "checklist_items",
+      "label": "Fisherman’s Wharf photos",
+      "values": {
+        "sort_order": 4
+      },
+      "before": {
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "id": "4f5887aa-94af-432e-bc4f-94c4180d8d61",
+      "table": "checklist_items",
+      "label": "Try wonton noodles",
+      "values": {
+        "title": "Try wonton noodles",
+        "notes": "Ask about beef in the broth and filling at lunch near Senado Square. Try another day if needed.",
+        "planned_day": "2026-12-27",
+        "linked_place_id": "5c0a6fec-2167-59fa-8577-c7d8f26360fd",
+        "linked_itinerary_item_id": "0fb29cd3-3faa-40ca-8de0-740ec8de088f",
+        "sort_order": 5
+      },
+      "before": {
+        "title": "8d7894eb844087816cba0bbdc1f017c913149d80f7fd272ec9b9dd3fd385a493",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_day": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_place_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "2fb3fef1-b331-5a6b-af52-fc097fe692b5",
+      "label": "Collect the Skywalk photos and café vouchers",
+      "match": {
+        "title": "Collect the Skywalk photos and café vouchers"
+      },
+      "values": {
+        "title": "Collect the Skywalk photos and café vouchers",
+        "notes": "Ask for both Level 58 café vouchers at check-in. Collect the media before leaving the Tower.",
+        "kind": "EXPERIENCE",
+        "priority": "WANT",
+        "planned_day": "2026-12-27",
+        "status": "PLANNED",
+        "sort_order": 6,
+        "linked_itinerary_item_id": "2a61cd11-4c26-5e37-af05-0509deefe726",
+        "linked_place_id": "262a4e72-9c41-42fd-902f-49f67eef001d"
+      }
+    },
+    {
+      "id": "e81e0a5e-ff88-4467-af47-571999f5d499",
+      "table": "checklist_items",
+      "label": "Try a Portuguese egg tart in Macau",
+      "values": {
+        "sort_order": 7
+      },
+      "before": {
+        "sort_order": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09"
+      }
+    },
+    {
+      "id": "512a8c4e-9f07-4d8a-bc76-694c9ce40c90",
+      "table": "checklist_items",
+      "label": "Try a Macau pork chop bun",
+      "values": {
+        "sort_order": 8
+      },
+      "before": {
+        "sort_order": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+      }
+    },
+    {
+      "id": "6c92c81b-d8fd-4451-80f5-00e576638cbe",
+      "table": "checklist_items",
+      "label": "Wynn Palace night fountains",
+      "values": {
+        "sort_order": 11
+      },
+      "before": {
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "bd823172-a924-5ba4-bd99-8f0ca54321f7",
+      "label": "Check the morning ferry transfer",
+      "match": {
+        "title": "Check the morning ferry transfer"
+      },
+      "values": {
+        "title": "Check the morning ferry transfer",
+        "notes": "Confirm early checkout and Prince Café hours tonight. Leave by 07:15 for Pai Kok LRT and have a taxi backup for Taipa Ferry Terminal.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-27",
+        "status": "PLANNED",
+        "sort_order": 10,
+        "linked_itinerary_item_id": "0bd1f373-093c-506a-8266-f1780a68dae5",
+        "linked_place_id": "60d936b7-571c-5ef4-b24b-56460a705c02"
+      }
+    },
+    {
+      "id": "17f774aa-3a1b-46aa-88f9-05926c19a42b",
+      "table": "checklist_items",
+      "label": "Save the Cotai Water Jet tickets",
+      "values": {
+        "planned_day": "2026-12-27",
+        "due_date": null,
+        "title": "Save the Cotai Water Jet tickets",
+        "notes": "Confirmed for 09:00 on 28 Dec from Taipa to Sheung Wan. Save both tickets and check the boarding cutoff. Aim for 08:10 at the terminal with passports and re-entry papers.",
+        "description": null,
+        "linked_itinerary_item_id": "72b60c75-d85d-447f-8695-b67378e1dd21",
+        "sort_order": 9
+      },
+      "before": {
+        "planned_day": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
+        "due_date": "6acf9310c02192cab48cdfeae19ab82af37f5c20d585b2916003e16d89ec701d",
+        "title": "4b32f5eb3087f47225c43c308120c93224414c2f0d178aeebaafeab287c8eb2f",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "b997106ec55cf378482daeaa6f64075c9fa6163f9b724e2c767cb4bc7886da4c",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+      }
+    },
+    {
+      "id": "7ff69056-3590-416b-99e2-a559ee97811d",
+      "table": "checklist_items",
+      "label": "Check Choi Hung photo access",
+      "values": {
+        "title": "Check Choi Hung photo access",
+        "notes": "Only use open public areas. Skip the estate stops if immigration or lunch runs late.",
+        "sort_order": 1
+      },
+      "before": {
+        "title": "e726e80d2c327890457b957cefe3b92e74025662aa3bda9e398e7e82736692d8",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "id": "d0d4d784-4af7-438b-ad19-9be75eef0358",
+      "table": "checklist_items",
+      "label": "Walk through Ping Shek Estate",
+      "values": {
+        "notes": "Visit only if public access is open. Respect residents and go straight to Mong Kok if short on time.",
+        "sort_order": 2
+      },
+      "before": {
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+      }
+    },
+    {
+      "id": "040227cf-6bc0-4db5-a4a3-0cc022809f5c",
+      "table": "checklist_items",
+      "label": "Try curry fish balls",
+      "values": {
+        "planned_day": "2026-12-28",
+        "linked_itinerary_item_id": "96abeee9-7691-4c69-b2a4-5278802951ec"
+      },
+      "before": {
+        "planned_day": "ff883158e65e5b0a81c0913f90cbee1bc8f2ae3f181fe7f615e81a77ce3033d8",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "87701bb5-acb9-5f16-afea-a0a28e954e92",
+      "label": "Try grilled oysters or squid",
+      "match": {
+        "title": "Try grilled oysters or squid"
+      },
+      "values": {
+        "title": "Try grilled oysters or squid",
+        "notes": "Share a small portion before dinner if hungry. Check the price first.",
+        "kind": "FOOD",
+        "priority": "WANT",
+        "planned_day": "2026-12-28",
+        "status": "PLANNED",
+        "sort_order": 4,
+        "linked_itinerary_item_id": "fbc9434c-4b53-4c06-8e55-294ca5c1df92",
+        "linked_place_id": "9d2e474d-a48b-41b6-975e-4cde7a356c88"
+      }
+    },
+    {
+      "id": "77586b32-10c2-4bb2-95fd-25fd6e85a7a5",
+      "table": "checklist_items",
+      "label": "Try claypot rice",
+      "values": {
+        "title": "Try claypot rice",
+        "notes": "Order the octopus and diced chicken claypot. Check for beef or beef broth.",
+        "linked_itinerary_item_id": "c724e9c1-e235-4c86-9228-2175f819a2ce",
+        "sort_order": 5
+      },
+      "before": {
+        "title": "6b19dd0784f5bbdc76ad06f54329a3f3d9ce1a22c016c462e2bc473591f38330",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+      }
+    },
+    {
+      "id": "3024339d-0b35-4a70-b396-4a30eed41c8b",
+      "table": "checklist_items",
+      "label": "Try the fried oyster cake",
+      "values": {
+        "priority": "WANT",
+        "title": "Try the fried oyster cake",
+        "notes": "Share a small oyster cake with the claypot rice.",
+        "planned_day": "2026-12-28",
+        "linked_itinerary_item_id": "c724e9c1-e235-4c86-9228-2175f819a2ce",
+        "sort_order": 6
+      },
+      "before": {
+        "priority": "d5af10d35cfe6401cd2b64d8cbf0c8aedb7953c3606d7d28d85c5ea53d0217c8",
+        "title": "d300b2ba224bf9011ffdb42a2d6f8db96b0a9da461efe5757ae359daf343b32e",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_day": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
+        "linked_itinerary_item_id": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+      }
+    },
+    {
+      "id": "62e50513-1897-4a57-b5c8-e571e4508d2d",
+      "table": "checklist_items",
+      "label": "Try Chinese sweet soup",
+      "values": {
+        "notes": "Try black sesame paste or walnut sweet soup after dinner.",
+        "sort_order": 7
+      },
+      "before": {
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "e2c79037-6d87-514e-8a19-c0a19e87766f",
+      "label": "Save the cable car voucher",
+      "match": {
+        "title": "Save the cable car voucher"
+      },
+      "values": {
+        "title": "Save the cable car voucher",
+        "notes": "Download the confirmed Crystal Plus round-trip voucher. Check redemption at Tung Chung and keep the return ticket accessible.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-29",
+        "status": "PLANNED",
+        "sort_order": 1,
+        "linked_itinerary_item_id": "90baee74-8d27-47b0-b667-ee72a0a58452",
+        "linked_place_id": "d6fd6bc1-bb00-4eb9-a4a3-d1b3e0f6f4db"
+      }
+    },
+    {
+      "id": "0baaf377-1904-4648-a971-d6771970b814",
+      "table": "checklist_items",
+      "label": "Check cable car and bus times",
+      "values": {
+        "title": "Check cable car and bus times",
+        "notes": "Check Ngong Ping 360 hours, weather and last boarding. Verify the 16:00 route 21 bus from Tai O and route 23 backup before setting out.",
+        "sort_order": 2
+      },
+      "before": {
+        "title": "cbf82d2fb99bafc2c262b94908bc0283ae799edba8fb98050e2bd6d55a05b129",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf"
+      }
+    },
+    {
+      "id": "2f7ce255-9265-564e-b8a7-0c402aa368f1",
+      "table": "checklist_items",
+      "label": "Check roast goose availability",
+      "values": {
+        "planned_day": "2026-12-29",
+        "title": "Check roast goose availability",
+        "notes": "Check Chung Wah’s dinner prices and goose stock. Use Ki’son in Yau Ma Tei if needed.",
+        "sort_order": 3
+      },
+      "before": {
+        "planned_day": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "title": "0d3c2d710800cbc6697b53fa1cab2495b5bc47317b5ff778e7c6ff142d96e309",
+        "notes": "e0235c6fca2cd56920d62058ad9256e155b8fdc89142494c9bbb11bc45507722",
+        "sort_order": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b"
+      }
+    },
+    {
+      "id": "5ba3ed41-2a92-42e5-804c-641f95c8c499",
+      "table": "checklist_items",
+      "label": "Take a Tai O boat ride",
+      "values": {
+        "title": "Take a Tai O boat ride",
+        "notes": "Only if operating and there is time to get back to the return bus.",
+        "sort_order": 4
+      },
+      "before": {
+        "title": "ae4de4c5a8a2ec034790845c959588145797cb19f924d5bc1de48f22fc4e518b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+      }
+    },
+    {
+      "id": "4a94b703-a269-5aa2-925f-ab6a8cdddc09",
+      "table": "checklist_items",
+      "label": "Try half-fat, half-lean char siu",
+      "values": {
+        "notes": "Ask for 半肥瘦叉燒. Share a combination rice plate if available, or try it at another convenient meal."
+      },
+      "before": {
+        "notes": "1f8a8cf4a4cee5ece01edbcb2cce8f75532335502ecaf3601f6997140da17586"
+      }
+    },
+    {
+      "id": "5a1a1085-1c44-559e-ae8a-15dd70d8b1be",
+      "table": "checklist_items",
+      "label": "Try crispy roast pork belly",
+      "values": {
+        "notes": "Look for 燒肉 or 燒腩仔. Share with char siu if available. Check any soup for beef."
+      },
+      "before": {
+        "notes": "10de7497e798633528ac78899b51e14ed325908067c0e3c8f344f82b4c63c6f2"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "aff31e9f-85c6-5fa6-b4ac-fa7420382ccf",
+      "label": "Check Disneyland early entry",
+      "match": {
+        "title": "Check Disneyland early entry"
+      },
+      "values": {
+        "title": "Check Disneyland early entry",
+        "notes": "Open the separate Early Entry Pass and check the date, arrival window and entrance. Adjust the morning train if the pass requires an earlier start.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-29",
+        "status": "PLANNED",
+        "sort_order": 69,
+        "linked_itinerary_item_id": "3a13846f-1c6f-43f2-87a9-1e6a75623f57",
+        "linked_place_id": "4771a521-b80c-47f4-a963-f50065874179"
+      }
+    },
+    {
+      "id": "0551e80b-7ee1-4961-ab0a-3bd6020da95b",
+      "table": "checklist_items",
+      "label": "Save both park tickets",
+      "values": {
+        "planned_day": "2026-12-29",
+        "title": "Save both park tickets",
+        "notes": "Save both full pages of the dated admission PDF offline for the turnstiles. Keep the Early Entry Pass handy too.",
+        "sort_order": 68
+      },
+      "before": {
+        "planned_day": "fd2b1a0695eb23c1db5d89f75b3e7ce54df2ae341fac8cc9a1be0acab97395df",
+        "title": "3eefabdb92556e5c9fa0dcfec42ddbbf21d989deb6ff513cdfd6f92a80996de3",
+        "notes": "b9c852a597a5ed6b4dceafe187876843fdbbbffafa991d91bfe0ba4dd5fd0e8c",
+        "sort_order": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "f5d4f31f-f2c3-5048-80a4-20e822630463",
+      "label": "Check the 3-in-1 meal voucher",
+      "match": {
+        "title": "Check the 3-in-1 meal voucher"
+      },
+      "values": {
+        "title": "Check the 3-in-1 meal voucher",
+        "notes": "Save the voucher offline and check participating outlets, meal windows and redemption steps before choosing where to eat.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "status": "PLANNED",
+        "sort_order": 2,
+        "linked_itinerary_item_id": "3a13846f-1c6f-43f2-87a9-1e6a75623f57",
+        "linked_place_id": "4771a521-b80c-47f4-a963-f50065874179"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "3ab659ba-8f18-5263-a996-be6c1fbc31cf",
+      "label": "Pack lunch and water bottles",
+      "match": {
+        "title": "Pack lunch and water bottles"
+      },
+      "values": {
+        "title": "Pack lunch and water bottles",
+        "notes": "Make the sandwiches before leaving. Pack ready-to-eat snacks, fruit and two refillable bottles in non-glass containers.",
+        "kind": "OTHER",
+        "priority": "WANT",
+        "planned_day": "2026-12-30",
+        "status": "PLANNED",
+        "sort_order": 3,
+        "linked_itinerary_item_id": "3a13846f-1c6f-43f2-87a9-1e6a75623f57",
+        "linked_place_id": "4771a521-b80c-47f4-a963-f50065874179"
+      }
+    },
+    {
+      "id": "0311b3c9-bba1-4591-a1dd-220935d7a0bc",
+      "table": "checklist_items",
+      "label": "Check park hours and shows",
+      "values": {
+        "title": "Check park hours and shows",
+        "notes": "Check the daily timetable for the castle show, tree lighting and Momentous. Allow 20–30 minutes for viewing spots and check the last MTR home.",
+        "sort_order": 4
+      },
+      "before": {
+        "title": "afdde007aaa14d644fdd00994b94fce43370a6d90855fccab50d59811bb978d2",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "5f9c4ab08cac7457e9111a30e4664920607ea2c115a1433d7be98e97e64244ca"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "1751112f-abad-5e21-bab6-49ed65bd030b",
+      "label": "Check for yacht updates",
+      "match": {
+        "title": "Check for yacht updates"
+      },
+      "values": {
+        "title": "Check for yacht updates",
+        "notes": "Look for any KKday or CRUX update about the minimum group size or a change to the meeting point for tomorrow night.",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "status": "PLANNED",
+        "sort_order": 5,
+        "linked_itinerary_item_id": "1ff82da7-9a76-5c45-8d5c-3d3b0cffc4fa",
+        "linked_place_id": "900dbe07-60ba-5dab-ae80-dc4020443066"
+      }
+    },
+    {
+      "id": "d8171e49-1c0a-4325-9a2f-b7a88d174ef8",
+      "table": "checklist_items",
+      "label": "Check New Year’s Eve transport",
+      "values": {
+        "title": "Check New Year’s Eve transport",
+        "notes": "Check fireworks, marine notices, crowd controls, road closures and overnight MTR service. Verify the return landing with the crew.",
+        "sort_order": 1
+      },
+      "before": {
+        "title": "6b5b25595e7f1108a3aa5bbd36320d0767d3c2665d21450f3cd803185eea7a6a",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+      }
+    },
+    {
+      "id": "6376b4de-21f6-4191-b92e-e311d58ca327",
+      "table": "checklist_items",
+      "label": "Prepare for the yacht",
+      "values": {
+        "title": "Prepare for the yacht",
+        "notes": "Save the Group A voucher, CRUX contact and pier map offline. Bring ID, warm layers and charged phones. Aim for 22:10–22:20 at Landing No. 4 on Hoi Fai Road for the 22:30 meeting.",
+        "description": null,
+        "sort_order": 20
+      },
+      "before": {
+        "title": "2b2152389b47b49dd20daea0e25aed41cc9c44cfba5d7c0d2acaae8d4c6a16a6",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "3ad36befdc6464ff39eb1ed53bdc3da144ddbddaf406e56d5f1e3931e15b12f9",
+        "sort_order": "e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b"
+      }
+    },
+    {
+      "id": "85a0c78b-78af-4517-9019-c45277483e30",
+      "table": "checklist_items",
+      "label": "Bring small notes for Canal Road",
+      "values": {
+        "title": "Bring small notes for Canal Road",
+        "notes": "If taking part, set aside HK$100–200 from the existing cash reserve and confirm the price first.",
+        "sort_order": 1
+      },
+      "before": {
+        "title": "a653c0569e4df5c838bea4cc7c337b49d53264a065070fe1ff1c8aac3f1e2dd1",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c"
+      }
+    },
+    {
+      "id": "f536e2b2-0669-4efb-819c-97dbc18150b2",
+      "table": "checklist_items",
+      "label": "Try cheung fun",
+      "values": {
+        "planned_day": "2027-01-01",
+        "notes": "Keung Kee on Lockhart Road is an option for pan-fried rice rolls if you choose it for the Causeway Bay snack stop.",
+        "sort_order": 2
+      },
+      "before": {
+        "planned_day": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "bcccef75-f89e-568a-bafc-9f156fa796e5",
+      "label": "Check the Elf Village projections",
+      "match": {
+        "title": "Check the Elf Village projections"
+      },
+      "values": {
+        "title": "Check the Elf Village projections",
+        "notes": "Check show notices and access to Lan Fong Road and Pak Sha Road before walking over from the snack stop. Aim for 19:00.",
+        "kind": "OTHER",
+        "priority": "WANT",
+        "planned_day": "2027-01-01",
+        "status": "PLANNED",
+        "sort_order": 3,
+        "linked_itinerary_item_id": "02ac4ac7-ca6b-47e7-a035-d7c6135b8ccc",
+        "linked_place_id": "c0dbd9f5-bfb2-44b5-a07c-221f544ff199"
+      }
+    }
+  ]
+}
