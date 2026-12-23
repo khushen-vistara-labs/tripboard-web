@@ -70,6 +70,7 @@ export interface Booking {
   title: string;
   provider?: string;
   reference?: string;
+  timezone?: string;
   startsAt?: string;
   endsAt?: string;
   location?: string;
@@ -118,6 +119,8 @@ export interface TransportOption {
 
 /** Structured, phone-friendly context for a planned itinerary item. */
 export interface ItineraryDetails {
+  timezone?: string;
+  endTimezone?: string;
   linkIds?: string[];
   transportOptions?: TransportOption[];
   /** Name of the preferred option from transportOptions. */
@@ -156,6 +159,8 @@ export interface ChecklistItem {
   targetCount: number;
   completedCount: number;
   plannedDay?: string;
+  groupName?: string;
+  remindAt?: string;
   dueDate?: string;
   status: "PLANNED" | "COMPLETED" | "SKIPPED";
   neighbourhood?: string;

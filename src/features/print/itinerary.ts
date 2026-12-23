@@ -1,7 +1,7 @@
 import { DateTime } from "luxon";
 import type { Booking, ItineraryItem } from "../../types/domain";
 import type { TripBoardData } from "../trip/use-tripboard-data";
-import { inTripTimezone } from "../../lib/dates/trip-time";
+import { inTripTimezone, zoneLabel } from "../../lib/dates/trip-time";
 import { placeForBooking, statusLabel } from "../links/booking-links";
 
 export type PrintData = Pick<TripBoardData, "trip" | "days" | "itinerary" | "bookings" | "places" | "notes">;
@@ -71,9 +71,10 @@ export function visitFacts(data: PrintData) {
 export function journeyTime(booking: Booking, item: ItineraryItem | undefined, zone: string) {
   if (item) {
     const start = item.plannedStartTime?.slice(0, 5);
-    return [calendarDate(item.date, "d LLL"), start].filter(Boolean).join(" · ");
+    return [calendarDate(item.date, "d LLL"), [start, zoneLabel(item.details?.timezone)].filter(Boolean).join(" ")].filter(Boolean).join(" · ");
   }
   // Standalone bookings store UTC instants. Label the conversion, particularly for flights abroad.
+  zone = booking.timezone ?? zone;
   if (booking.startsAt) return inTripTimezone(booking.startsAt, zone).toFormat("d LLL · HH:mm") + " (" + zone.replaceAll("_", " ") + ")";
   return "Time to be confirmed";
 }

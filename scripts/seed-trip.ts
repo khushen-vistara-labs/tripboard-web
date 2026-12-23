@@ -8,6 +8,7 @@ const TimingType = z.enum(["FIXED", "TARGET", "FLEXIBLE", "OPTIONAL", "WEATHER_D
 const CostScope = z.enum(["PERSON", "PARTY"]);
 const CostStatus = z.enum(["COMMITTED", "EXPECTED", "OPTIONAL"]);
 const ItineraryDetails = z.object({
+  timezone: z.string().optional(), endTimezone: z.string().optional(),
   transportOptions: z.array(z.object({ name: z.string().min(1), approxDurationMinutes: z.number().int().positive(), approxCost: z.string().min(1), route: z.string().min(1), notes: z.string().optional() })).optional(),
   recommended: z.string().optional(),
   farePerPerson: z.string().optional(), fareForTwo: z.string().optional(), attractionCost: z.string().optional(),
@@ -116,6 +117,7 @@ export const SeedSchema = z.object({
       type: z.string(),
       title: z.string(),
       provider: z.string().optional(),
+      timezone: z.string().optional(),
       startsAt: z.string().optional(),
       endsAt: z.string().optional(),
       amount: z.number().optional(),
@@ -350,7 +352,7 @@ if (existingTrip && (process.argv.includes("--sync-itinerary") || syncTripConten
   const bookingIds = new Map<string, string>();
   for (const booking of seed.bookings) {
     const id = [booking.title, ...(booking.syncTitles ?? [])].map((title) => bookingsByTitle.get(title)).find(Boolean);
-    const payload = { trip_id: existingTrip.id, type: booking.type, title: booking.title, provider: booking.provider, starts_at: booking.startsAt, ends_at: booking.endsAt, amount: booking.amount, currency: booking.currency, status: booking.status, updated_by: owner.id };
+    const payload = { trip_id: existingTrip.id, type: booking.type, title: booking.title, provider: booking.provider, timezone: booking.timezone, starts_at: booking.startsAt, ends_at: booking.endsAt, amount: booking.amount, currency: booking.currency, status: booking.status, updated_by: owner.id };
     if (id) {
       const { error } = await admin.from("bookings").update(payload).eq("id", id);
       if (error) throw error;
@@ -575,6 +577,7 @@ const { data: bookings, error: bookingError } = await admin
       type: booking.type,
       title: booking.title,
       provider: booking.provider,
+      timezone: booking.timezone,
       starts_at: booking.startsAt,
       ends_at: booking.endsAt,
       amount: booking.amount,

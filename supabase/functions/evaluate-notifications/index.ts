@@ -1,6 +1,6 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import webpush from "npm:web-push@3.6.7";
-import { budgetThresholdForPercent, dailySummaryCandidates, lowWalletThreshold, preferenceAllows, type NotificationCandidate } from "../_shared/notification-rules.ts";
+import { activityDeadline, checklistReminder, zonedParts, timeToMinutes, budgetThresholdForPercent, dailySummaryCandidates, lowWalletThreshold, preferenceAllows, type NotificationCandidate } from "../_shared/notification-rules.ts";
 
 const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
 const serviceRole = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
@@ -23,9 +23,11 @@ Deno.serve(async (request) => {
 
   for (const trip of trips ?? []) {
     const local = zonedParts(now, trip.timezone);
-    const [itemsResult, bookingsResult, membersResult, preferencesResult, budgetsResult, spendingResult, walletsResult] = await Promise.all([
-      admin.from("itinerary_items").select("id, title, date, planned_start_time, planned_end_time, expected_duration_minutes, recommended_departure_time, status").eq("trip_id", trip.id).eq("date", local.date).in("status", ["PLANNED", "MOVED"]),
-      admin.from("bookings").select("id, title, starts_at, status").eq("trip_id", trip.id).in("status", ["PLACEHOLDER", "CONFIRMED"]),
+    const adjacent = [-1, 0, 1].map((offset) => zonedParts(new Date(now.getTime() + offset * 86400000), trip.timezone).date);
+    const [itemsResult, checklistResult, bookingsResult, membersResult, preferencesResult, budgetsResult, spendingResult, walletsResult] = await Promise.all([
+      admin.from("itinerary_items").select("id, title, date, planned_start_time, planned_end_time, expected_duration_minutes, recommended_departure_time, status, details").eq("trip_id", trip.id).in("date", adjacent).in("status", ["PLANNED", "MOVED"]),
+      admin.from("checklist_items").select("id, title, remind_at, status").eq("trip_id", trip.id).eq("status", "PLANNED").lte("remind_at", now.toISOString()).gt("remind_at", new Date(now.getTime() - 1800000).toISOString()),
+      admin.from("bookings").select("id, title, starts_at, status, type").eq("trip_id", trip.id).in("status", ["PLACEHOLDER", "CONFIRMED"]),
       admin.from("trip_members").select("user_id").eq("trip_id", trip.id).is("removed_at", null),
       admin.from("notification_preferences").select("user_id,morning_summary,leave_soon,overdue_item,end_of_day,budget_warning,booking_reminder,low_wallet").eq("trip_id", trip.id),
       admin.from("budgets").select("id, budget_scope, category, date, amount, currency").eq("trip_id", trip.id),
@@ -33,20 +35,28 @@ Deno.serve(async (request) => {
       admin.from("stored_value_balances").select("account_id,name,currency,balance").eq("trip_id", trip.id),
     ]);
     if (itemsResult.error || bookingsResult.error || membersResult.error || preferencesResult.error || budgetsResult.error || spendingResult.error || walletsResult.error) continue;
+    const today = (itemsResult.data ?? []).filter((item) => item.date === local.date);
     const summaryContext = { name: trip.name, date: local.date, minutes: local.minutes, startDate: trip.start_date, endDate: trip.end_date };
-    const candidates: NotificationCandidate[] = dailySummaryCandidates({ ...summaryContext, items: itemsResult.data ?? [] });
+    const candidates: NotificationCandidate[] = dailySummaryCandidates({ ...summaryContext, items: today });
+
+    for (const task of checklistResult.data ?? []) candidates.push(...checklistReminder(task, now));
 
     for (const item of itemsResult.data ?? []) {
+      const clock = item.details?.timezone ? zonedParts(now, item.details.timezone) : local;
+      if (item.date !== clock.date) continue;
       if (item.recommended_departure_time) {
-        const departure = timeToMinutes(item.recommended_departure_time); const until = departure - local.minutes;
-        if (until >= 15 && until <= 25) candidates.push({ type: "LEAVE_SOON", entityId: item.id, title: "Leave soon", body: `Leave in approximately ${until} minutes for ${item.title}.`, dedupeKey: `leave:${item.id}:${local.date}:${Math.floor(departure / 15)}`, url: "/today" });
+        const departure = timeToMinutes(item.recommended_departure_time); const until = departure - clock.minutes;
+        if (until >= 15 && until <= 25) candidates.push({ type: "LEAVE_SOON", entityId: item.id, title: "Leave soon", body: `Leave in approximately ${until} minutes for ${item.title}.`, dedupeKey: `leave:${item.id}:${clock.date}:${Math.floor(departure / 15)}`, url: "/today" });
       }
-      const deadline = item.planned_end_time ? timeToMinutes(item.planned_end_time) : item.planned_start_time ? timeToMinutes(item.planned_start_time) + (item.expected_duration_minutes ?? 0) : null;
-      if (deadline !== null && local.minutes > deadline + trip.overdue_grace_minutes) candidates.push({ type: "OVERDUE_ITEM", entityId: item.id, title: "Still unresolved", body: `${item.title} has not been marked completed.`, dedupeKey: `overdue:${item.id}:${local.date}:${Math.floor(local.minutes / 120)}`, url: "/plan" });
+      const deadline = activityDeadline(item);
+      if (deadline !== null && clock.minutes > deadline + trip.overdue_grace_minutes) candidates.push({ type: "OVERDUE_ITEM", entityId: item.id, title: "Still unresolved", body: `${item.title} has not been marked completed.`, dedupeKey: `overdue:${item.id}:${clock.date}:${Math.floor(clock.minutes / 120)}`, url: "/plan" });
     }
 
     for (const booking of bookingsResult.data ?? []) {
       if (!booking.starts_at) continue;
+      // An overall ticket and its first leg can share the same departure.
+      if (booking.id === "39b0f2d9-2db3-4b64-8d4b-41ce00930ae2" && bookingsResult.data?.some((other) =>
+        other.type === "FLIGHT" && other.starts_at === booking.starts_at && other.id !== booking.id)) continue;
       const until = (new Date(booking.starts_at).getTime() - now.getTime()) / 60000;
       if (until >= 30 && until <= 60) candidates.push({ type: "BOOKING_REMINDER", entityId: booking.id, title: "Booking coming up", body: `${booking.title} is coming up. Your reference and ticket are ready.`, dedupeKey: `booking:${booking.id}:60m`, url: `/bookings?open=${booking.id}` });
     }
@@ -85,7 +95,8 @@ Deno.serve(async (request) => {
           candidate = current;
         }
         if (candidate.entityId && !["BUDGET_WARNING", "LOW_WALLET"].includes(candidate.type)) {
-          const { data: current } = await admin.from(candidate.type === "BOOKING_REMINDER" ? "bookings" : "itinerary_items").select("status").eq("id", candidate.entityId).maybeSingle();
+          const table = candidate.type === "BOOKING_REMINDER" ? "bookings" : candidate.type === "CHECKLIST_REMINDER" ? "checklist_items" : "itinerary_items";
+          const { data: current } = await admin.from(table).select("status").eq("id", candidate.entityId).eq("trip_id", trip.id).maybeSingle();
           const actionable = candidate.type === "BOOKING_REMINDER" ? ["PLACEHOLDER", "CONFIRMED"] : ["PLANNED", "MOVED"];
           if (!current || !actionable.includes(current.status)) continue;
         }
@@ -109,11 +120,4 @@ Deno.serve(async (request) => {
   return Response.json({ evaluatedAt: now.toISOString(), notificationsCreated: created, pushesSent: pushed });
 });
 
-function zonedParts(date: Date, timeZone: string) {
-  const parts = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(date);
-  const get = (type: Intl.DateTimeFormatPartTypes) => parts.find((part) => part.type === type)?.value ?? "00";
-  return { date: `${get("year")}-${get("month")}-${get("day")}`, minutes: Number(get("hour")) * 60 + Number(get("minute")) };
-}
-
-function timeToMinutes(value: string) { const [hours, minutes] = value.slice(0, 5).split(":").map(Number); return hours * 60 + minutes; }
 function safeHost(endpoint: string) { try { return new URL(endpoint).host; } catch { return "invalid"; } }

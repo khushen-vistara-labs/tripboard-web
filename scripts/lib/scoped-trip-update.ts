@@ -4,7 +4,7 @@ export type Row = Record<string, unknown> & { id: string };
 export const writableTables = ["places", "bookings", "itinerary_days", "itinerary_items", "trip_notes", "checklist_items"] as const;
 export type Table = typeof writableTables[number];
 export type Snapshot = Record<string, Row[]>;
-export interface Change { insertBookingReferenceHash?: string; table: Table; id: string; label: string; values?: Record<string, unknown>; before?: Record<string, string>; remove?: boolean; match?: Record<string, unknown>; transforms?: Record<string, { replace?: { from: string; to: string }[]; append?: string }> }
+export interface Change { flightSchedule?: boolean; confirmedSubmission?: boolean; insertBookingReferenceHash?: string; table: Table; id: string; label: string; values?: Record<string, unknown>; before?: Record<string, string>; remove?: boolean; match?: Record<string, unknown>; transforms?: Record<string, { replace?: { from: string; to: string }[]; append?: string }> }
 export interface Update { tripId: string; timezone: string; changes: Change[] }
 export interface Operation { change: Change; kind: "insert" | "update" | "delete"; current?: Row; values?: Record<string, unknown> }
 const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(canonical) : value && typeof value === "object" ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([key, item]) => [key, canonical(item)])) : value ?? null;
@@ -58,7 +58,10 @@ export function planUpdate(snapshot: Snapshot, update: Update): Operation[] {
     }
     const values = Object.fromEntries(Object.entries({ ...change.values, ...transformed }).map(([key, value]) => [key, typeof value === "string" && key.endsWith("_id") ? aliases.get(value) ?? value : value]));
     for (const key of Object.keys(values)) if (["id", "trip_id", "version", "created_at", "updated_at", "created_by", "updated_by", "completed_at", "completed_by", "payment_account_id", "booking_reference", "travellers"].includes(key)) throw new Error(`Protected field: ${key}`);
-    if ("completed_count" in values && (values.completed_count !== 0 || (current && !equal(current.completed_count, values.completed_count)))) throw new Error(`Protected completion count: ${change.label}`);
+    const confirmedSubmission = change.confirmedSubmission && change.table === "checklist_items" && !change.before
+      && values.status === "COMPLETED" && values.completed_count === 1
+      && (!current || (current.status === "COMPLETED" && current.completed_count === 1));
+    if ("completed_count" in values && !confirmedSubmission && (values.completed_count !== 0 || (current && !equal(current.completed_count, values.completed_count)))) throw new Error(`Protected completion count: ${change.label}`);
     if (!current) {
       if (change.before) throw new Error(`Reviewed record no longer exists: ${change.label}`);
       operations.push({ change, kind: "insert", values });
@@ -70,7 +73,9 @@ export function planUpdate(snapshot: Snapshot, update: Update): Operation[] {
       const notes = change.transforms?.notes;
       const appendOnly = current.status === "CONFIRMED" && typeof notes?.append === "string" && notes.append.length > 0
         && !notes.replace?.length && Object.keys(values).length === 1 && !Object.keys(change.values ?? {}).length;
-      if (!appendOnly) throw new Error(`Preserving ${current.status} booking: ${change.label}`);
+      const scheduleCorrection = change.flightSchedule && current.status === "CONFIRMED" && current.type === "FLIGHT"
+        && Object.keys(values).every((key) => ["starts_at", "ends_at", "timezone"].includes(key) || (key === "notes" && !current.notes));
+      if (!appendOnly && !scheduleCorrection) throw new Error(`Preserving ${current.status} booking: ${change.label}`);
     }
     if (["itinerary_items", "checklist_items"].includes(change.table) && (current.status === "COMPLETED" || current.status === "SKIPPED" || current.completed_at || Number(current.completed_count ?? 0) > 0)) throw new Error(`Preserving historical progress: ${change.label}`);
     for (const key of Object.keys(patch)) if (digest(current[key]) !== change.before?.[key]) throw new Error(`Newer live value conflicts: ${change.label} / ${key}`);

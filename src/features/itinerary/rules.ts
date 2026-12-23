@@ -12,14 +12,18 @@ export function itineraryTemporalState(
   if (item.status === "COMPLETED") return "DONE";
   if (item.status === "SKIPPED") return "SKIPPED";
 
-  const now = DateTime.fromISO(nowIso, { setZone: true }).setZone(tripTimezone);
-  const dayEnd = DateTime.fromISO(item.date, { zone: tripTimezone }).endOf("day");
+  const zone = item.details?.timezone ?? tripTimezone;
+  const now = DateTime.fromISO(nowIso, { setZone: true }).setZone(zone);
+  const dayEnd = DateTime.fromISO(item.date, { zone }).endOf("day");
   if (now > dayEnd && !item.plannedStartTime) return "UNRESOLVED";
 
-  const endTime = item.plannedEndTime ?? item.plannedStartTime;
+  // Elapsed flight time accounts for the destination offset and overnight arrivals.
+  const elapsed = item.details?.endTimezone && item.plannedStartTime && item.expectedDurationMinutes;
+  const endTime = elapsed ? item.plannedStartTime : item.plannedEndTime ?? item.plannedStartTime;
   if (!endTime) return now > dayEnd ? "UNRESOLVED" : "UPCOMING";
-  let deadline = DateTime.fromISO(`${item.date}T${endTime}`, { zone: tripTimezone });
-  if (!item.plannedEndTime) deadline = deadline.plus({ minutes: item.expectedDurationMinutes ?? 0 });
+  let deadline = DateTime.fromISO(`${item.date}T${endTime}`, { zone });
+  if (elapsed || !item.plannedEndTime) deadline = deadline.plus({ minutes: item.expectedDurationMinutes ?? 0 });
+  else if (item.plannedStartTime && endTime < item.plannedStartTime) deadline = deadline.plus({ days: 1 });
   deadline = deadline.plus({ minutes: graceMinutes });
   return now > deadline ? (now > dayEnd ? "UNRESOLVED" : "OVERDUE") : "UPCOMING";
 }

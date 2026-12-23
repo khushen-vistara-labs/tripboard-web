@@ -1,0 +1,2172 @@
+{
+  "tripId": "73c7883d-cff1-4abd-a0b0-ec8a5a543e1f",
+  "timezone": "Asia/Hong_Kong",
+  "changes": [
+    {
+      "table": "bookings",
+      "id": "572df554-4190-4497-b729-95069de1b0ab",
+      "label": "Vietnam Airlines VN982 Bengaluru → Hanoi",
+      "values": {
+        "starts_at": "2026-12-24T18:10:00+00:00",
+        "ends_at": "2026-12-24T22:45:00+00:00",
+        "timezone": "Asia/Kolkata",
+        "notes": "BLR T2 · 24 Dec 23:40 IST → HAN T2 · 25 Dec 05:45 ICT. Harshith 16E, Meghana 16G. Economy Lite. Hindu meal request confirmed. Hanoi transit 4h 45m."
+      },
+      "before": {
+        "starts_at": "10d51e31176aa5fe7c275b3594189cf40d514c547c8744a3ba46a605ff518953",
+        "ends_at": "9974ec7645a3d4e05a01819271999f029a1562aeb27c280f94f020204ec174b2",
+        "timezone": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "flightSchedule": true
+    },
+    {
+      "table": "itinerary_items",
+      "id": "ef201e79-8dc9-4b3e-9afa-48424b83aa05",
+      "label": "Vietnam Airlines VN982: Bengaluru to Hanoi (transit)",
+      "values": {
+        "sequence": 100,
+        "planned_start_time": "23:40:00",
+        "planned_end_time": "05:45:00",
+        "expected_duration_minutes": 275,
+        "transport_instructions": "BLR T2 · 24 Dec 23:40 IST → HAN T2 · 25 Dec 05:45 ICT. Harshith 16E, Meghana 16G. Economy Lite. Hindu meal request confirmed. Hanoi transit 4h 45m.",
+        "details": {
+          "timingType": "FIXED",
+          "timezone": "Asia/Kolkata",
+          "endTimezone": "Asia/Ho_Chi_Minh",
+          "linkIds": [
+            "blrFlights"
+          ]
+        }
+      },
+      "before": {
+        "sequence": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "planned_start_time": "05f3919932f8a87d50c024d9d8f2df4f27e67321f6ed42e3344f960895ff7d05",
+        "planned_end_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "expected_duration_minutes": "a0d177b4967a6d99f4ff117defe1c0d23d4e78ca4630febcb948ee9e4520eff3",
+        "transport_instructions": "0995063f8dc294a3df2a54b3e32194e2b4b48d3ba5138e01ef27cdcb5930a9f5",
+        "details": "34c25a5947949cdf2d922ba290f86d1e80ddff1e1b2b470806193d10e3bdd028"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "4e6b90fd-dd4d-4882-bc31-1492c7e80540",
+      "label": "Vietnam Airlines VN592 Hanoi → Hong Kong",
+      "values": {
+        "starts_at": "2026-12-25T03:30:00+00:00",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "notes": "HAN T2 · 10:30 ICT → HKG T1 · 13:30 HKT. Harshith 37G, Meghana 37E. Economy Lite. Seafood meal request confirmed."
+      },
+      "before": {
+        "starts_at": "13620b6e9fc183be2b624de3d7a50c365e671b83003d9a38caa6d46117f651ec",
+        "timezone": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "flightSchedule": true
+    },
+    {
+      "table": "itinerary_items",
+      "id": "2e14e333-59f8-4d2e-ade1-bcfa5bb19fe0",
+      "label": "Vietnam Airlines VN592: Hanoi to Hong Kong",
+      "values": {
+        "planned_start_time": "10:30:00",
+        "expected_duration_minutes": 120,
+        "transport_instructions": "HAN T2 · 10:30 ICT → HKG T1 · 13:30 HKT. Harshith 37G, Meghana 37E. Economy Lite. Seafood meal request confirmed.",
+        "details": {
+          "timingType": "FIXED",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "endTimezone": "Asia/Hong_Kong",
+          "linkIds": [
+            "arrivals"
+          ]
+        }
+      },
+      "before": {
+        "planned_start_time": "f25f020bda7482b2141bead01c11f6fef16b5d49f407a913473c422d1ca5357f",
+        "expected_duration_minutes": "28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14",
+        "transport_instructions": "ff2f2626192a8db5a4b0c4db6721dc87fe30fc67e6efeec62513a38663b7a009",
+        "details": "34c25a5947949cdf2d922ba290f86d1e80ddff1e1b2b470806193d10e3bdd028"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "700fed5a-ae1b-44e8-a9a7-4d8bc1f3bed4",
+      "label": "Vietnam Airlines VN593 Hong Kong → Hanoi",
+      "values": {
+        "ends_at": "2027-01-02T08:45:00+00:00",
+        "timezone": "Asia/Hong_Kong",
+        "notes": "HKG T1 · 14:30 HKT → HAN T2 · 15:45 ICT. Harshith 14B, Meghana 14A. Economy Classic. Seafood meal request confirmed. Hanoi transit 3h 05m."
+      },
+      "before": {
+        "ends_at": "556a1a090a97d46c7eab5b23305403848760d9f03c226d6c6fc32c248bfd6011",
+        "timezone": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "flightSchedule": true
+    },
+    {
+      "table": "itinerary_items",
+      "id": "d52e9872-ca07-440d-abfc-8b2e76f309db",
+      "label": "Vietnam Airlines VN593: Hong Kong to Hanoi (transit)",
+      "values": {
+        "planned_end_time": "15:45:00",
+        "expected_duration_minutes": 135,
+        "transport_instructions": "HKG T1 · 14:30 HKT → HAN T2 · 15:45 ICT. Harshith 14B, Meghana 14A. Economy Classic. Seafood meal request confirmed. Hanoi transit 3h 05m.",
+        "details": {
+          "timingType": "FIXED",
+          "timezone": "Asia/Hong_Kong",
+          "endTimezone": "Asia/Ho_Chi_Minh",
+          "linkIds": [
+            "departures"
+          ]
+        }
+      },
+      "before": {
+        "planned_end_time": "af6ef0c43c5828fc136c82d1352b231f75bd837ef231810e78597da64e438ebc",
+        "expected_duration_minutes": "38d66d9692ac590000a91b03a88da1c88d51fab2b78f63171f553ecc551a0c6f",
+        "transport_instructions": "5145e1ed5daf3d4c87e367082d2546ea5d6aaccb86c02682796c0f6c5fef676a",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "19c68e8e-0818-4118-a664-20dc0f1b581a",
+      "label": "Vietnam Airlines VN983 Hanoi → Bengaluru",
+      "values": {
+        "starts_at": "2027-01-02T11:50:00+00:00",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "notes": "HAN T2 · 18:50 ICT → BLR T2 · 22:25 IST. Harshith 15G, Meghana 15E. Economy Classic."
+      },
+      "before": {
+        "starts_at": "d705892088c4e5e9032b24f6c5d981a73d26ca40bdd738755a082ae1032dbc08",
+        "timezone": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "notes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "flightSchedule": true
+    },
+    {
+      "table": "itinerary_items",
+      "id": "26d50bfe-cc57-4d01-b114-b5af4944700a",
+      "label": "Vietnam Airlines VN983: Hanoi to Bengaluru",
+      "values": {
+        "planned_start_time": "18:50:00",
+        "planned_end_time": "22:25:00",
+        "expected_duration_minutes": 305,
+        "transport_instructions": "HAN T2 · 18:50 ICT → BLR T2 · 22:25 IST. Harshith 15G, Meghana 15E. Economy Classic.",
+        "details": {
+          "timingType": "FIXED",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "endTimezone": "Asia/Kolkata",
+          "linkIds": [
+            "blrFlights"
+          ]
+        }
+      },
+      "before": {
+        "planned_start_time": "8962a6464e6167a739f7243b58195a118f58cc10d59764680294636af37f164a",
+        "planned_end_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "expected_duration_minutes": "a0d177b4967a6d99f4ff117defe1c0d23d4e78ca4630febcb948ee9e4520eff3",
+        "transport_instructions": "b829163f705d2c8cb65cb73872a2243a2762fbfc13803d9fe7f15f3e85d0791a",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "39b0f2d9-2db3-4b64-8d4b-41ce00930ae2",
+      "label": "Flight: BLR to HKG",
+      "values": {
+        "starts_at": "2026-12-24T18:10:00+00:00",
+        "ends_at": "2026-12-25T05:30:00+00:00",
+        "timezone": "Asia/Kolkata"
+      },
+      "before": {
+        "starts_at": "10d51e31176aa5fe7c275b3594189cf40d514c547c8744a3ba46a605ff518953",
+        "ends_at": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "timezone": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "flightSchedule": true
+    },
+    {
+      "table": "bookings",
+      "id": "2438f1f0-3001-533f-8078-c8e120b214ff",
+      "label": "080 International Lounge",
+      "match": {
+        "title": "080 International Lounge"
+      },
+      "values": {
+        "title": "080 International Lounge",
+        "type": "OTHER",
+        "provider": "TFS",
+        "status": "CONFIRMED",
+        "starts_at": "2026-12-24T15:15:00+00:00",
+        "timezone": "Asia/Kolkata",
+        "location": "Bengaluru T2 · International departures, Level 4, opposite Irish House",
+        "notes": "Confirmed for Harshith and Meghana at 20:45 IST. Show the two existing TFS QRs after security. Late admission is unconfirmed. EliteAssist 1800 571 8990."
+      }
+    },
+    {
+      "table": "bookings",
+      "id": "3bef28f2-eed0-5ae7-a10c-b487c2d81490",
+      "label": "SH Premium Lounge Ha Noi 3",
+      "match": {
+        "title": "SH Premium Lounge Ha Noi 3"
+      },
+      "values": {
+        "title": "SH Premium Lounge Ha Noi 3",
+        "type": "OTHER",
+        "provider": "SH Premium Lounge",
+        "status": "PLACEHOLDER",
+        "location": "Hanoi T2 · Level 4, West Wing, near Gate 37",
+        "notes": "Meghana · 2 Jan, after VN593. No pass purchased. Prefer flexible admission with Harshith after transfer security. Check prices and delay terms on 29–30 Dec. LoungeEase advertises 3 hours from US$31. LoungePair advertises US$40 until voucher expiry and optional US$5 FlexiPass for unused pass changes or cancellation. Airport Connects offers fixed or flexible dates. Verify live checkout price, transit access and change policy. Otherwise buy on site if available and time permits."
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7e89085c-5342-511d-bb83-3c7e3edd6b7b",
+      "label": "Bengaluru Airport",
+      "match": {
+        "title": "Bengaluru Airport",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Bengaluru Airport",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 1,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Ask for T2 Departures near Gate 3. Unload both bags and collect a trolley.",
+        "planned_start_time": "18:45:00",
+        "planned_end_time": "18:55:00",
+        "expected_duration_minutes": 10,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "crowdNote": "Allow for Christmas Eve crowds. These airport times are targets. Follow the boarding pass and displays.",
+          "linkIds": [
+            "blrFlights"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1ae401ef-7ba8-5bc1-aa11-07438ef2197b",
+      "label": "FTI-TTP enrolment",
+      "match": {
+        "title": "FTI-TTP enrolment",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "FTI-TTP enrolment",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 2,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "WANT",
+        "description": "Look for the counter outside T2 opposite Departure Gate 3. Show both passports and the matching application QRs.",
+        "planned_start_time": "18:55:00",
+        "planned_end_time": "19:30:00",
+        "expected_duration_minutes": 35,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "quickNote": "The counter opened on 30 Nov 2026. Complete document checks, photos and fingerprints. Both applications are in. Activation can take longer.",
+          "fallback": "If closed or crowded, defer enrolment and head inside. Use regular immigration until approved.",
+          "linkIds": [
+            "fti"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "12ac2558-ccb7-51be-8a6b-7055c7315eec",
+      "label": "Terminal entry",
+      "match": {
+        "title": "Terminal entry",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Terminal entry",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 3,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Show passports and same-day tickets. Boarding passes will be issued at check-in.",
+        "planned_start_time": "19:30:00",
+        "planned_end_time": "19:45:00",
+        "expected_duration_minutes": 15,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a36fc614-b7b0-50a6-9c85-112411cad200",
+      "label": "Vietnam Airlines counter",
+      "match": {
+        "title": "Vietnam Airlines counter",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Vietnam Airlines counter",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 4,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Find the counter on the displays, check opening time and get the documents ready.",
+        "planned_start_time": "19:45:00",
+        "planned_end_time": "20:20:00",
+        "expected_duration_minutes": 35,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "operatingHours": "International check-in normally opens 3 hours before departure (20:40 IST) and closes 50 minutes before (22:50). Join early if it opens sooner.",
+          "quickNote": "Online check-in failed for HAN–HKG despite both travellers being eligible. ADC status “conditional not OK” (19680) and “condition not confirmed” (19679). PAR may need review, but the exact reason is unknown. The booking and seats are unchanged.",
+          "linkIds": [
+            "flight"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1cd16186-438c-5bb0-89d7-2c42fe7d7b27",
+      "label": "Check-in queue",
+      "match": {
+        "title": "Check-in queue",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Check-in queue",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 5,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Join the queue for manual checks. Have the signed PAR slips and passports in hand.",
+        "planned_start_time": "20:20:00",
+        "planned_end_time": "20:40:00",
+        "expected_duration_minutes": 20,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "crowdNote": "Stay near the counter if the queue has yet to open."
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "07dd4766-5b51-5346-be9a-8d78936768dd",
+      "label": "Check-in and bag drop",
+      "match": {
+        "title": "Check-in and bag drop",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Check-in and bag drop",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 6,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Present passports and PAR slips. Complete manual verification, check both bags through to HKG and keep the tag receipts.",
+        "planned_start_time": "20:40:00",
+        "planned_end_time": "21:30:00",
+        "expected_duration_minutes": 50,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "carry": [
+            "Return tickets and hotel confirmations if requested"
+          ],
+          "quickNote": "Request both boarding passes per person. Check VN982 16E/16G and VN592 37G/37E (Harshith/Meghana). Note the gate and boarding time."
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "16e29853-b41b-511b-aedf-557cb2f9f741",
+      "label": "Departure immigration",
+      "match": {
+        "title": "Departure immigration",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Departure immigration",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 7,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Show passport and boarding pass. Use regular counters unless FTI-TTP is active.",
+        "planned_start_time": "21:30:00",
+        "planned_end_time": "22:00:00",
+        "expected_duration_minutes": 30,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "carry": [
+            "PAR slips",
+            "Return tickets",
+            "Hotel details"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "737579cf-b812-512d-8e73-d95247ff60c4",
+      "label": "Security",
+      "match": {
+        "title": "Security",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Security",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 8,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Empty bottles. Keep liquids and the electronics pouch accessible. Check all belongings before leaving.",
+        "planned_start_time": "22:00:00",
+        "planned_end_time": "22:25:00",
+        "expected_duration_minutes": 25,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "quickNote": "Follow tray instructions for phones, power banks, camera, torch, accessories and any laptop or tablet. Remove watches, belts, wallets, coins, jackets or shoes as directed. Leave clothes and packing cubes packed unless asked.",
+          "fallback": "If screening runs late, go straight to the gate."
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c0d1d040-aaf3-5ef1-82d3-5dd2dbc4ee10",
+      "label": "080 International Lounge",
+      "match": {
+        "title": "080 International Lounge",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "080 International Lounge",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 9,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "OPTIONAL",
+        "description": "Only if boarding time and distance allow. After security, go to Level 4 opposite Irish House. Show both existing TFS QRs first.",
+        "planned_start_time": "22:25:00",
+        "planned_end_time": "22:45:00",
+        "expected_duration_minutes": 20,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "OPTIONAL",
+          "eventStatus": "Confirmed for two at 20:45 IST. Late entry is unverified.",
+          "crowdNote": "Short queues could mean arrival around 21:30–22:00. Expect 22:00 or later. Skip if tight.",
+          "fallback": "Only if refused, ask about cancellation, restoring the quota or using physical cards. Avoid a second charge or visit.",
+          "quickNote": "EliteAssist 1800 571 8990",
+          "linkIds": [
+            "tfs",
+            "blr"
+          ]
+        },
+        "booking_id": "2438f1f0-3001-533f-8078-c8e120b214ff"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "a59240d2-6f1d-529f-81db-0e09ea86c40e",
+      "label": "Boarding",
+      "match": {
+        "title": "Boarding",
+        "date": "2026-12-24"
+      },
+      "values": {
+        "title": "Boarding",
+        "itinerary_day_id": "fa7e03c2-a685-4fa4-9810-3e52f56b2504",
+        "date": "2026-12-24",
+        "sequence": 10,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Be at the VN982 gate by 22:45 or earlier if the boarding pass requires it. Check displays for changes.",
+        "planned_start_time": "22:45:00",
+        "planned_end_time": "23:40:00",
+        "expected_duration_minutes": 55,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "074177d9-c32c-566c-b25a-e33162ce63a5",
+      "label": "Hanoi transfer",
+      "match": {
+        "title": "Hanoi transfer",
+        "date": "2026-12-25"
+      },
+      "values": {
+        "title": "Hanoi transfer",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "date": "2026-12-25",
+        "sequence": -40,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Stay airside in international T2. Follow International Transfer / Connecting Flights, away from Vietnam Arrivals. Go to Level 2 for missing passes and Level 3 for security as directed.",
+        "planned_start_time": "05:45:00",
+        "planned_end_time": "06:30:00",
+        "expected_duration_minutes": 45,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "TARGET",
+          "quickNote": "With through-checked bags, no routine baggage collection or Vietnamese immigration. Follow airline instructions if anything changes.",
+          "carry": [
+            "Passports",
+            "Onward tickets",
+            "PAR slips if requested"
+          ],
+          "linkIds": [
+            "noiBai"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "0256f63f-2494-520e-9676-7642dc9b0c05",
+      "label": "Find the gate",
+      "match": {
+        "title": "Find the gate",
+        "date": "2026-12-25"
+      },
+      "values": {
+        "title": "Find the gate",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "date": "2026-12-25",
+        "sequence": -30,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Check the VN592 gate and walking time before choosing a lounge. Use the toilets and freshen up.",
+        "planned_start_time": "06:30:00",
+        "planned_end_time": "07:30:00",
+        "expected_duration_minutes": 60,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "109d9af5-8dc9-560c-a09d-962a466a9253",
+      "label": "Breakfast and rest",
+      "match": {
+        "title": "Breakfast and rest",
+        "date": "2026-12-25"
+      },
+      "values": {
+        "title": "Breakfast and rest",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "date": "2026-12-25",
+        "sequence": -20,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "OPTIONAL",
+        "description": "Prefer SH Premium Lounge Ha Noi 3 if convenient. Each traveller should present their own Priority Pass and onward boarding pass.",
+        "planned_start_time": "07:30:00",
+        "planned_end_time": "09:15:00",
+        "expected_duration_minutes": 105,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "OPTIONAL",
+          "operatingHours": "West Wing, Level 4 near Gates 37–38. Opens 06:00, up to 3 hours. Priority Pass lists international transit access.",
+          "quickNote": "Confirm both complimentary visits before admission. Avoid a paid guest charge.",
+          "fallback": "East Wing on Level 4 opens around 06:30. Priority Pass lists Gates 21–22, the operator mentions Gate 28. Follow current signs. Skip if short on time.",
+          "dietaryNote": "Ask which dishes and broths are free of beef.",
+          "linkIds": [
+            "hanWest",
+            "han"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "4f7519d0-bc5b-5d77-a6e4-57ad915c11ca",
+      "label": "Boarding gate",
+      "match": {
+        "title": "Boarding gate",
+        "date": "2026-12-25"
+      },
+      "values": {
+        "title": "Boarding gate",
+        "itinerary_day_id": "a7fc2bf7-4cad-429d-93a3-a83d18c3bb38",
+        "date": "2026-12-25",
+        "sequence": -10,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Leave the lounge by 09:15. Aim to reach the VN592 gate by 09:30 or earlier if directed.",
+        "planned_start_time": "09:15:00",
+        "planned_end_time": "09:30:00",
+        "expected_duration_minutes": 15,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "96205d03-5016-4a5a-89d9-5e5ccac6dff2",
+      "label": "Land at Hong Kong International Airport",
+      "values": {
+        "description": "At T1 immigration show passports, signed PAR slips and supporting documents if requested. Keep the landing slips, collect both bags, check tags and clear customs.",
+        "details": {
+          "carry": [
+            "Both passports and Hong Kong entry documents",
+            "Offline Trip.com order QR, Octopus voucher and CSL PDF",
+            "SIM eject tool and charged phones"
+          ],
+          "payWith": "Use the collected Tourist Octopus cards for A21 if ready; contactless card is backup.",
+          "fallback": "If clearance slips, shift the pickup/transfer targets together. Do not skip the booked A01/A16 collections to search for 1O1O.",
+          "quickNote": "After customs: SmarTone at A16 → prepaid Tourist Octopus cards at A01 → at most 5 min asking whether an airport 1O1O still operates and accepts this CSL voucher. Historical references place it on T1 L5; current official shop lists omit it. If absent, refused or queued, continue to the hotel and redeem at Hankow Road this evening.",
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET",
+          "crowdNote": "Allow 60–90 minutes or more on Christmas Day. Keep the booked cruise check-in protected. Defer CSL if needed.",
+          "linkIds": [
+            "par",
+            "airportSim",
+            "customs"
+          ]
+        }
+      },
+      "before": {
+        "description": "5faea4edce8ddb6794459abce93fb0514f67885516a3440f8e4e0794036b7591",
+        "details": "c3fbd0f07dda5486ae0ab1063a36538561af3b52df2b62f465ae52bd1cb90c43"
+      }
+    },
+    {
+      "table": "trip_notes",
+      "id": "da297e8e-751c-460f-b87e-54f77c76127e",
+      "label": "Arrival at Hong Kong Airport",
+      "values": {
+        "body": "VN592 lands at T1 at 13:30 HKT. Present passports and signed PAR slips, retain landing records, match both bag tags and clear customs. Allow 60–90 minutes plus Christmas crowds. Shift pickup targets if delayed. Use airport Wi-Fi and save the order QR/vouchers offline.\nSmarTone: U Roaming, Terminal 1 Arrivals counter A16; saved booking hours 07:00–23:30 daily. Show the Trip.com order-detail QR and passport, complete real-name registration and test data.\nTourist Octopus: collect the TWO prepaid cards at Arrivals Hall A, A01 Eternal East; voucher hours 08:00–21:00. Each includes HK$50. Check T-Union logo and balance.\nThen spend at most 5 min asking whether a 1O1O still operates on T1 L5 and redeems this exact Agoda/KKday CSL voucher. Older references name it; the current official shop lists and designated redemption list omit the airport. Do not rely on airport redemption or search other floors.\nTarget 15:15 A21 towards Hung Hom. Alight at Man Ming Lane for Bridal Tea House. Rest until 17:10, then take the MTR to TST. Target Hankow Road 17:35–18:05 only if CSL is still needed. Withdraw a small amount of HKD if needed.\nAllow time for the public pier. Aim for 19:15–19:20 at Tsim Sha Tsui Public Pier No. 2 for the confirmed 19:50 RP cruise. If delayed, postpone CSL and use SmarTone. See Stars of Christmas from the Cultural Centre before boarding if time permits, then Northern Lights after dinner."
+      },
+      "before": {
+        "body": "8086163b0b0578392b95764132fdad6228431e8b0a27fbb477ca0822e27350bb"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "b4309cec-0916-4681-9a52-4bafd9c4a861",
+      "label": "Pack and prepare for departure",
+      "values": {
+        "description": "Repack and weigh each bag. Keep the camera, spare batteries and power banks in carry-on. Check large liquids and sharp items.",
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET",
+          "quickNote": "Charge both phones. Save lounge passes offline and keep passports and tickets handy. Verify FTI-TTP, checkout, the A21 stop, transport backup and Bengaluru pickup.",
+          "linkIds": [
+            "fti",
+            "citybus",
+            "traffic"
+          ]
+        }
+      },
+      "before": {
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "635a837a-1df4-40be-b0f7-4342a820b0dd",
+      "label": "Breakfast if flight timing permits",
+      "values": {
+        "planned_start_time": "07:30:00",
+        "planned_end_time": "08:30:00",
+        "expected_duration_minutes": 60,
+        "description": "Wake up and have breakfast. Complete both Air Suvidha declarations at 08:00 HKT before checkout.",
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET",
+          "quickNote": "Eat locally before leaving if time permits: cha chaan teng/bakery, milk tea, eggs/toast or pineapple bun.",
+          "linkIds": [
+            "airSuvidha"
+          ]
+        }
+      },
+      "before": {
+        "planned_start_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "planned_end_time": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "expected_duration_minutes": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "details": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "3d75bd99-4965-535b-8e31-55dfca46d323",
+      "label": "Hotel checkout",
+      "match": {
+        "title": "Hotel checkout",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Hotel checkout",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 15,
+        "item_type": "hotel",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Finish packing and check out. Reconfirm both flights and the A21 service before leaving.",
+        "planned_start_time": "08:30:00",
+        "planned_end_time": "09:30:00",
+        "expected_duration_minutes": 60,
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET",
+          "linkIds": [
+            "departures",
+            "citybus",
+            "traffic"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "9fc5ed47-9d19-41f4-99ac-0504801c7f93",
+      "label": "A21 Yau Ma Tei → Hong Kong International Airport",
+      "values": {
+        "planned_start_time": "09:30:00",
+        "planned_end_time": "11:15:00",
+        "expected_duration_minutes": 105,
+        "description": "Walk to the A21 stop at 09:30. Aim to board by 09:45 and reach T1 between 10:50 and 11:15 HKT.",
+        "transport_instructions": "Walk to the A21 stop at 09:30. Aim to board by 09:45 and reach T1 between 10:50 and 11:15 HKT.",
+        "details": {
+          "recommended": "A21 airport bus",
+          "transportOptions": [
+            {
+              "name": "A21 airport bus",
+              "notes": "Direct and luggage-friendly.",
+              "route": "Nathan Road / Yau Ma Tei → Hong Kong International Airport",
+              "approxCost": "~HK$35/person",
+              "approxDurationMinutes": 75
+            },
+            {
+              "name": "Taxi + Airport Express",
+              "notes": "Faster but much more expensive.",
+              "route": "Taxi to Kowloon Station → Airport Express",
+              "approxCost": "~HK$130-180 total for two",
+              "approxDurationMinutes": 45
+            },
+            {
+              "name": "Taxi",
+              "notes": "Most convenient door-to-door option.",
+              "route": "Hotel → Airport",
+              "approxCost": "~HK$280-360 total plus tolls",
+              "approxDurationMinutes": 35
+            },
+            {
+              "name": "MTR + Airport Express",
+              "route": "Yau Ma Tei → Airport Express interchange → Airport",
+              "approxCost": "~HK$110-130/person",
+              "approxDurationMinutes": 50
+            }
+          ],
+          "estimatedCostScope": "PARTY",
+          "estimatedCostStatus": "EXPECTED",
+          "timingType": "TARGET",
+          "timezone": "Asia/Hong_Kong",
+          "fallback": "If holiday traffic or delays threaten check-in, take a taxi to Kowloon Station for Airport Express or go directly by taxi with luggage.",
+          "linkIds": [
+            "citybus",
+            "traffic",
+            "mtr"
+          ]
+        }
+      },
+      "before": {
+        "planned_start_time": "f35c2041529bcdb3c1db34f2acf533833c066d521d12264f4a0cc2b53a5095be",
+        "planned_end_time": "641c2a1d3b18484d7ddeacb09d117cbb00506288f3f019c706085d22c37e89be",
+        "expected_duration_minutes": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc",
+        "description": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "transport_instructions": "8de1ef2e021bafaf9275f0b419887c5f9595bb103a9c74425181de8df372f043",
+        "details": "0884fded410314b05c967a03704ad773636f3a7e82be09ed668fc64f6630f79e"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "14eaac6f-3975-506d-ada9-12b39e6ef5a4",
+      "label": "Check-in and bag drop",
+      "match": {
+        "title": "Check-in and bag drop",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Check-in and bag drop",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 21,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Vietnam Airlines is listed at T1, aisle D. Reconfirm on displays. Expect the counter around 11:30.",
+        "planned_start_time": "11:30:00",
+        "planned_end_time": "12:20:00",
+        "expected_duration_minutes": 50,
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET",
+          "quickNote": "Show passports and passes or tickets. Request both sectors for each person. Verify BLR on both tags, keep receipts and check the boarding time and gate.",
+          "linkIds": [
+            "hkAirlines",
+            "departures"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "84078ea2-dca4-5c13-8812-3ce85fd734d1",
+      "label": "Security and immigration",
+      "match": {
+        "title": "Security and immigration",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Security and immigration",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 22,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Clear security first, then departure immigration. Smart lanes may allow liquids and electronics to stay packed. Keep them accessible and follow staff instructions.",
+        "planned_start_time": "12:20:00",
+        "planned_end_time": "12:50:00",
+        "expected_duration_minutes": 30,
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "f8927ce1-8b78-517c-b56a-b9fa696f7e85",
+      "label": "Plaza Premium Lounge",
+      "match": {
+        "title": "Plaza Premium Lounge",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Plaza Premium Lounge",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 23,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "OPTIONAL",
+        "description": "Choose the nearest lounge for lunch. Gates 1 and 35 are on Level 6, Gate 60 on Level 7.",
+        "planned_start_time": "12:50:00",
+        "planned_end_time": "13:30:00",
+        "expected_duration_minutes": 40,
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "OPTIONAL",
+          "quickNote": "Use individual Priority Pass memberships. Confirm both allowances, including Meghana’s reset. Avoid guest charges and advance payment if both visits are covered. Typically up to two hours, but leave by 13:30.",
+          "fallback": "Skip for long queues or a distant gate.",
+          "linkIds": [
+            "hkLounge",
+            "plaza"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "6f1d3bc4-85c1-564e-924f-720d48e48204",
+      "label": "VN593 boarding gate",
+      "match": {
+        "title": "VN593 boarding gate",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "VN593 boarding gate",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 24,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Aim to reach the VN593 gate by 13:45. Leave earlier if required by the boarding pass.",
+        "planned_start_time": "13:30:00",
+        "planned_end_time": "13:45:00",
+        "expected_duration_minutes": 15,
+        "details": {
+          "timezone": "Asia/Hong_Kong",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "44180588-e1c9-54f2-a917-fb7052cfeb7e",
+      "label": "Hanoi transfer",
+      "match": {
+        "title": "Hanoi transfer",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Hanoi transfer",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 31,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Stay airside in international T2. Follow International Transfer / Connecting Flights, away from Vietnam Arrivals. Go to Level 2 for missing passes and Level 3 for security as directed.",
+        "planned_start_time": "15:45:00",
+        "planned_end_time": "16:30:00",
+        "expected_duration_minutes": 45,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "TARGET",
+          "quickNote": "With through-checked bags, no routine baggage collection or Vietnamese immigration. Follow airline instructions if anything changes. Check the VN983 gate before paying for a lounge.",
+          "linkIds": [
+            "noiBai"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "17fb6982-9127-5528-a67d-a09a7aed9d98",
+      "label": "SH Premium Lounge Ha Noi 3",
+      "match": {
+        "title": "SH Premium Lounge Ha Noi 3",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "SH Premium Lounge Ha Noi 3",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 32,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "OPTIONAL",
+        "description": "Use the West Wing near Gate 37 only if convenient for both. Allow time for refreshments and toilets.",
+        "planned_start_time": "16:30:00",
+        "planned_end_time": "17:40:00",
+        "expected_duration_minutes": 70,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "OPTIONAL",
+          "quickNote": "Harshith plans to use Priority Pass. Meghana can show a flexible voucher if purchased or check the walk-in price. Show both boarding passes and confirm admission first.",
+          "fallback": "Skip paid entry if VN593 or security runs late.",
+          "dietaryNote": "Ask which dishes and broths are free of beef.",
+          "linkIds": [
+            "hanWest",
+            "airportConnects"
+          ]
+        },
+        "booking_id": "3bef28f2-eed0-5ae7-a10c-b487c2d81490"
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "f25c1354-01f6-5031-b56b-07a3cfc00c4b",
+      "label": "VN983 boarding gate",
+      "match": {
+        "title": "VN983 boarding gate",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "VN983 boarding gate",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 33,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Leave by 17:40 to reach the VN983 gate by 18:00, or earlier if directed.",
+        "planned_start_time": "17:40:00",
+        "planned_end_time": "18:00:00",
+        "expected_duration_minutes": 20,
+        "details": {
+          "timezone": "Asia/Ho_Chi_Minh",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "286c7b7c-19ee-5947-bb08-80f082abb659",
+      "label": "Bengaluru arrivals",
+      "match": {
+        "title": "Bengaluru arrivals",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Bengaluru arrivals",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 41,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Disembark and walk to T2 international arrivals. Allow extra time for New Year queues.",
+        "planned_start_time": "22:25:00",
+        "planned_end_time": "22:45:00",
+        "expected_duration_minutes": 20,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "7229ca76-2374-5ed9-a6fc-8ece5b8dc6d9",
+      "label": "Health checks and immigration",
+      "match": {
+        "title": "Health checks and immigration",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Health checks and immigration",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 42,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Have Air Suvidha confirmations ready for any health checks. Verify FTI-TTP status before immigration.",
+        "planned_start_time": "22:45:00",
+        "planned_end_time": "23:15:00",
+        "expected_duration_minutes": 30,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "quickNote": "If active, scan the boarding pass and passport as directed at the e-gates and complete biometric authentication.",
+          "fallback": "Otherwise use regular counters. If enrolment was deferred, ask about arrivals biometrics only if convenient.",
+          "linkIds": [
+            "fti",
+            "airSuvidha"
+          ]
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "c6d5ad82-6351-5a6c-9563-d64c2136f1c7",
+      "label": "Baggage claim",
+      "match": {
+        "title": "Baggage claim",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Baggage claim",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 43,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Find the VN983 belt and collect both bags. Check tags, contents and damage. Report missing or damaged bags before leaving baggage claim.",
+        "planned_start_time": "23:15:00",
+        "planned_end_time": "23:50:00",
+        "expected_duration_minutes": 35,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET"
+        }
+      }
+    },
+    {
+      "table": "itinerary_items",
+      "id": "1ae84143-0079-51b8-ab6d-f1b4b27e2f8c",
+      "label": "Customs and exit",
+      "match": {
+        "title": "Customs and exit",
+        "date": "2027-01-02"
+      },
+      "values": {
+        "title": "Customs and exit",
+        "itinerary_day_id": "84ac5f1c-5e59-4693-b7f5-d0ba54d57bc5",
+        "date": "2027-01-02",
+        "sequence": 44,
+        "item_type": "transport",
+        "status": "PLANNED",
+        "priority": "MUST",
+        "description": "Use the appropriate customs channel, declare applicable goods and keep purchase invoices. Confirm the cab once bags are in hand or the exit time is clear.",
+        "planned_start_time": "23:50:00",
+        "planned_end_time": "00:05:00",
+        "expected_duration_minutes": 15,
+        "details": {
+          "timezone": "Asia/Kolkata",
+          "timingType": "TARGET",
+          "quickNote": "Target pickup around midnight, into 3 Jan IST. Allow extra time for the 22:00–05:00 Trumpet Flyover diversions towards the city.",
+          "fallback": "Go home directly. Only consider the arrivals lounge for a long pickup delay with confirmed complimentary access. No advance booking."
+        }
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "37fd36d8-ccd1-5ee2-90dd-5845d0ea8caa",
+      "label": "Submit both FTI-TTP applications",
+      "match": {
+        "title": "Submit both FTI-TTP applications"
+      },
+      "values": {
+        "title": "Submit both FTI-TTP applications",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 68,
+        "status": "COMPLETED",
+        "notes": "Both application QRs received. Biometrics and activation are pending.",
+        "completed_count": 1
+      },
+      "confirmedSubmission": true
+    },
+    {
+      "table": "checklist_items",
+      "id": "eda2074f-1c6b-586f-91fa-dce67764ac44",
+      "label": "Pack both original passports",
+      "match": {
+        "title": "Pack both original passports"
+      },
+      "values": {
+        "title": "Pack both original passports",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 69,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "8b066fcd-7866-52f3-acc3-b993e1c976cb",
+      "label": "Print and sign both PAR slips",
+      "match": {
+        "title": "Print and sign both PAR slips"
+      },
+      "values": {
+        "title": "Print and sign both PAR slips",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 70,
+        "status": "PLANNED",
+        "notes": "Use a separate blank white A4 sheet for each traveller. Check the details against the passports."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "19571a5c-a8df-55d2-8ee6-5b8e0fd16321",
+      "label": "Save round-trip e-tickets and hotel confirmations",
+      "match": {
+        "title": "Save round-trip e-tickets and hotel confirmations"
+      },
+      "values": {
+        "title": "Save round-trip e-tickets and hotel confirmations",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 71,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "a7ddca8b-a2c3-5a91-8ecf-b55daf38a889",
+      "label": "Save paid seat receipts and insurance documents",
+      "match": {
+        "title": "Save paid seat receipts and insurance documents"
+      },
+      "values": {
+        "title": "Save paid seat receipts and insurance documents",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 72,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "10b008c3-795d-5e4e-a342-2bcabd200623",
+      "label": "Save both FTI-TTP application QRs",
+      "match": {
+        "title": "Save both FTI-TTP application QRs"
+      },
+      "values": {
+        "title": "Save both FTI-TTP application QRs",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 73,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "feb483fc-6bc4-5ebf-a94a-b0b64a8f25f0",
+      "label": "Pack both Priority Pass cards",
+      "match": {
+        "title": "Pack both Priority Pass cards"
+      },
+      "values": {
+        "title": "Pack both Priority Pass cards",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 74,
+        "status": "PLANNED",
+        "notes": "Save digital memberships too."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "a4611c9e-f64b-5453-a1a6-0ed091ad9638",
+      "label": "Save both 080 Lounge QRs",
+      "match": {
+        "title": "Save both 080 Lounge QRs"
+      },
+      "values": {
+        "title": "Save both 080 Lounge QRs",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 75,
+        "status": "PLANNED",
+        "notes": "Use the existing confirmed TFS bookings."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "8b4adf7f-72ef-5a5e-81fe-6115520fd629",
+      "label": "Save SIM and Tourist Octopus vouchers",
+      "match": {
+        "title": "Save SIM and Tourist Octopus vouchers"
+      },
+      "values": {
+        "title": "Save SIM and Tourist Octopus vouchers",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 76,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "eb5da97a-04a9-562d-9bc0-27c0666bd55a",
+      "label": "Check offline access on both phones",
+      "match": {
+        "title": "Check offline access on both phones"
+      },
+      "values": {
+        "title": "Check offline access on both phones",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 77,
+        "status": "PLANNED",
+        "notes": "Open all documents and vouchers without a data connection."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "1f7c08ba-fbde-5137-bab5-2bc1da61fa79",
+      "label": "Recheck outbound flights and terminals",
+      "match": {
+        "title": "Recheck outbound flights and terminals"
+      },
+      "values": {
+        "title": "Recheck outbound flights and terminals",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 78,
+        "status": "PLANNED",
+        "notes": "VN982 from Bengaluru T2 and VN592 from Hanoi T2."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "89319ea1-c163-5d6d-98c0-27af9fc2f814",
+      "label": "Pack personal bags",
+      "match": {
+        "title": "Pack personal bags"
+      },
+      "values": {
+        "title": "Pack personal bags",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 79,
+        "status": "PLANNED",
+        "notes": "Keep documents, wallets, cash, cards, essential medicines, phones, earphones and a charging cable handy. Protect the torch switch."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "d86db75a-ad17-52fa-9057-d807b63d2633",
+      "label": "Move camera and batteries to hand baggage",
+      "match": {
+        "title": "Move camera and batteries to hand baggage"
+      },
+      "values": {
+        "title": "Move camera and batteries to hand baggage",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 80,
+        "status": "PLANNED",
+        "notes": "Keep lenses and all spare lithium batteries out of checked bags. Protect battery terminals individually."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "df931081-49d0-5119-99d8-a578a2d33297",
+      "label": "Check power bank labels",
+      "match": {
+        "title": "Check power bank labels"
+      },
+      "values": {
+        "title": "Check power bank labels",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 81,
+        "status": "PLANNED",
+        "notes": "Carry up to two per person, each marked 100 Wh or less, in your personal bag."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "473ae38e-f5b4-5124-a69c-b3bfb2164efc",
+      "label": "Organise electronics",
+      "match": {
+        "title": "Organise electronics"
+      },
+      "values": {
+        "title": "Organise electronics",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 82,
+        "status": "PLANNED",
+        "notes": "Use a removable pouch for small devices. Pack adapters and spare cables in the cabin bag."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "6c921590-648f-5a10-9fdb-bd9be098e19d",
+      "label": "Pack cabin bags",
+      "match": {
+        "title": "Pack cabin bags"
+      },
+      "values": {
+        "title": "Pack cabin bags",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 83,
+        "status": "PLANNED",
+        "notes": "Add winterwear, a spare outfit per person, permitted packaged snacks and empty water bottles."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "8eac101e-3c91-588c-ad9a-6fba35ab9b5e",
+      "label": "Separate cabin liquids",
+      "match": {
+        "title": "Separate cabin liquids"
+      },
+      "values": {
+        "title": "Separate cabin liquids",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 84,
+        "status": "PLANNED",
+        "notes": "Containers of 100 ml or less in one transparent resealable 1-litre bag per person."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "d49f4e40-085a-580c-a81c-22c8a0301028",
+      "label": "Move sharp items and large liquids to checked bags",
+      "match": {
+        "title": "Move sharp items and large liquids to checked bags"
+      },
+      "values": {
+        "title": "Move sharp items and large liquids to checked bags",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 85,
+        "status": "PLANNED",
+        "notes": "Check steel cutlery, scissors, bladed razors, full-size toiletries, remaining clothes, shoes and bulky non-electronic accessories."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "8a170ca1-dbfe-5c64-8614-63160dc0d7e4",
+      "label": "Measure and weigh each bag",
+      "match": {
+        "title": "Measure and weigh each bag"
+      },
+      "values": {
+        "title": "Measure and weigh each bag",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 86,
+        "status": "PLANNED",
+        "notes": "Per person, one checked piece up to 23 kg and 158 cm total dimensions. Cabin bag 56 × 36 × 23 cm and personal item 40 × 30 × 15 cm, 10 kg combined. Include wheels and handles."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "22a53c46-6ef4-549b-b045-71972d5b6745",
+      "label": "Charge both phones before leaving",
+      "match": {
+        "title": "Charge both phones before leaving"
+      },
+      "values": {
+        "title": "Charge both phones before leaving",
+        "group_name": "Before leaving Bengaluru",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 87,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "cb5f17c8-5de2-53d2-9adb-fa6331c8defa",
+      "label": "Complete both biometric enrolments",
+      "match": {
+        "title": "Complete both biometric enrolments"
+      },
+      "values": {
+        "title": "Complete both biometric enrolments",
+        "group_name": "Bengaluru departure",
+        "kind": "OTHER",
+        "priority": "WANT",
+        "planned_day": "2026-12-24",
+        "sort_order": 88,
+        "status": "PLANNED",
+        "notes": "Defer if the queue puts check-in at risk."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "f334e5d2-6706-5dbb-8693-4fc70edc425d",
+      "label": "Verify documents at the counter",
+      "match": {
+        "title": "Verify documents at the counter"
+      },
+      "values": {
+        "title": "Verify documents at the counter",
+        "group_name": "Bengaluru departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 89,
+        "status": "PLANNED",
+        "notes": "Online check-in failed. Show both passports and signed PAR slips. Have return tickets and hotel bookings ready."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "716ae1b7-ac5d-522e-ba15-514249a6ce53",
+      "label": "Check both bags through to HKG",
+      "match": {
+        "title": "Check both bags through to HKG"
+      },
+      "values": {
+        "title": "Check both bags through to HKG",
+        "group_name": "Bengaluru departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 90,
+        "status": "PLANNED",
+        "notes": "Read the final destination on each tag and keep the receipts."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "ac8a5971-9aa4-5941-a4e4-b1af44ca172f",
+      "label": "Check all four boarding passes",
+      "match": {
+        "title": "Check all four boarding passes"
+      },
+      "values": {
+        "title": "Check all four boarding passes",
+        "group_name": "Bengaluru departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 91,
+        "status": "PLANNED",
+        "notes": "Harshith / Meghana · VN982 16E / 16G, VN592 37G / 37E. Confirm boarding times and gates."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "cd4522b4-eb80-5215-af23-37faa7efbcca",
+      "label": "Collect everything after security",
+      "match": {
+        "title": "Collect everything after security"
+      },
+      "values": {
+        "title": "Collect everything after security",
+        "group_name": "Bengaluru departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-24",
+        "sort_order": 92,
+        "status": "PLANNED",
+        "notes": "Check trays and pockets before walking away."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "6e0c4444-cf15-5573-9c1b-e4281307767a",
+      "label": "Confirm the VN592 gate",
+      "match": {
+        "title": "Confirm the VN592 gate"
+      },
+      "values": {
+        "title": "Confirm the VN592 gate",
+        "group_name": "Hanoi outbound transit",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-25",
+        "sort_order": 93,
+        "status": "PLANNED",
+        "notes": "Check the boarding time, walking distance and any change of gate."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "33d428c7-8723-5f96-85bf-179fff268777",
+      "label": "Verify both lounge visits",
+      "match": {
+        "title": "Verify both lounge visits"
+      },
+      "values": {
+        "title": "Verify both lounge visits",
+        "group_name": "Hanoi outbound transit",
+        "kind": "OTHER",
+        "priority": "OPTIONAL",
+        "planned_day": "2026-12-25",
+        "sort_order": 94,
+        "status": "PLANNED",
+        "notes": "Use separate memberships, check for guest fees and ask about beef and broth."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "4b1f6597-79a8-50c1-855b-b392c3768fe4",
+      "label": "Keep both landing records",
+      "match": {
+        "title": "Keep both landing records"
+      },
+      "values": {
+        "title": "Keep both landing records",
+        "group_name": "Hong Kong arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-25",
+        "sort_order": 95,
+        "status": "PLANNED",
+        "notes": "Retain any slips issued at immigration."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "79770e24-f6b1-5198-a341-780b49595941",
+      "label": "Match both bags to the receipts",
+      "match": {
+        "title": "Match both bags to the receipts"
+      },
+      "values": {
+        "title": "Match both bags to the receipts",
+        "group_name": "Hong Kong arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-25",
+        "sort_order": 96,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "376e94c3-e07e-4ddf-87e9-3480cad59c52",
+      "label": "Collect and verify SmarTone + CSL SIMs",
+      "values": {
+        "group_name": "Hong Kong arrival",
+        "sort_order": 97
+      },
+      "before": {
+        "group_name": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sort_order": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "80ef2ccf-2dd6-5a26-a3df-3acdd15022ee",
+      "label": "Collect both Tourist Octopus cards",
+      "match": {
+        "title": "Collect both Tourist Octopus cards"
+      },
+      "values": {
+        "title": "Collect both Tourist Octopus cards",
+        "group_name": "Hong Kong arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-25",
+        "sort_order": 98,
+        "status": "PLANNED",
+        "notes": "A01 after SmarTone A16. Check balances and the T-Union logo."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "343f58f3-dcb4-513f-a316-488b17ec7773",
+      "label": "Arrange Meghana’s Hanoi lounge pass",
+      "match": {
+        "title": "Arrange Meghana’s Hanoi lounge pass"
+      },
+      "values": {
+        "title": "Arrange Meghana’s Hanoi lounge pass",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-29",
+        "sort_order": 99,
+        "status": "PLANNED",
+        "due_date": "2026-12-30",
+        "notes": "Pending for 2 Jan. Aim for SH Premium Lounge Ha Noi 3 with Harshith on Priority Pass. Check transit eligibility and late-entry terms. VN593 lands at 15:45 ICT. Allow 30–60 minutes for transfer. Avoid a fixed 16:00 slot. Compare LoungeEase (from US$31 for 3 hours), LoungePair (US$40, optional US$5 FlexiPass) and Airport Connects in Trip Links. Prefer a flexible voucher or buy on arrival if time permits."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "c19d503b-bda4-5a97-8f59-75d8bb38c57c",
+      "label": "Reconfirm both return flights",
+      "match": {
+        "title": "Reconfirm both return flights"
+      },
+      "values": {
+        "title": "Reconfirm both return flights",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 100,
+        "status": "PLANNED",
+        "due_date": "2026-12-31",
+        "notes": "Check VN593 and VN983 status, scheduled times and terminals."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "b56806d9-cd8e-567a-ad93-69af64c9a959",
+      "label": "Check both FTI-TTP activations",
+      "match": {
+        "title": "Check both FTI-TTP activations"
+      },
+      "values": {
+        "title": "Check both FTI-TTP activations",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 101,
+        "status": "PLANNED",
+        "due_date": "2026-12-31",
+        "notes": "Use ordinary immigration if either approval is pending."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "0b9aaaed-e716-5d7f-809b-c91d56943a62",
+      "label": "Confirm Priority Pass allowances",
+      "match": {
+        "title": "Confirm Priority Pass allowances"
+      },
+      "values": {
+        "title": "Confirm Priority Pass allowances",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 102,
+        "status": "PLANNED",
+        "due_date": "2026-12-31",
+        "notes": "Ask both issuers for visits remaining and the reset date. Verify Meghana’s planned Hong Kong visit and Hanoi pass arrangement. Do not assume a 1 Jan reset."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "a7390696-1012-5879-9d07-f623e071f436",
+      "label": "Check through-baggage to Bengaluru",
+      "match": {
+        "title": "Check through-baggage to Bengaluru"
+      },
+      "values": {
+        "title": "Check through-baggage to Bengaluru",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 103,
+        "status": "PLANNED",
+        "due_date": "2026-12-31"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "b11b3b10-4a83-54da-ae0f-bd8d37090e72",
+      "label": "Check A21 alerts and the airport backup",
+      "match": {
+        "title": "Check A21 alerts and the airport backup"
+      },
+      "values": {
+        "title": "Check A21 alerts and the airport backup",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 104,
+        "status": "PLANNED",
+        "due_date": "2026-12-31"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "2123af75-e420-53cd-8c5e-b632153a2986",
+      "label": "Shortlist Bengaluru pickup options",
+      "match": {
+        "title": "Shortlist Bengaluru pickup options"
+      },
+      "values": {
+        "title": "Shortlist Bengaluru pickup options",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 105,
+        "status": "PLANNED",
+        "due_date": "2026-12-31"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "87b3d0bd-34fe-587c-82fb-8ed61c2d0b31",
+      "label": "Recheck Air Suvidha requirements",
+      "match": {
+        "title": "Recheck Air Suvidha requirements"
+      },
+      "values": {
+        "title": "Recheck Air Suvidha requirements",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2026-12-30",
+        "sort_order": 106,
+        "status": "PLANNED",
+        "due_date": "2026-12-31",
+        "notes": "Use the free government portal. Indian passport holders are exempt from the separate e-Arrival Card."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "6c91ca1e-7b58-5f75-ac28-227911362c93",
+      "label": "Check in for the return flights",
+      "match": {
+        "title": "Check in for the return flights"
+      },
+      "values": {
+        "title": "Check in for the return flights",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 107,
+        "status": "PLANNED",
+        "remind_at": "2027-01-01T06:30:00+00:00",
+        "notes": "Try both passengers and sectors. Save issued passes offline. Harshith / Meghana · VN593 14B / 14A, VN983 15G / 15E. If VN983 is unavailable, retry after 19:50 HKT (18:50 ICT). For ADC or other errors, use the HKG counter."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "eb31c4da-e8fe-539e-a607-d980aa4962e7",
+      "label": "Repack and weigh all bags",
+      "match": {
+        "title": "Repack and weigh all bags"
+      },
+      "values": {
+        "title": "Repack and weigh all bags",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 108,
+        "status": "PLANNED",
+        "notes": "At the hotel, check each personal, cabin and checked bag."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "8440c768-b655-5ed9-b6c5-137bc2061815",
+      "label": "Separate batteries, liquids and sharp items",
+      "match": {
+        "title": "Separate batteries, liquids and sharp items"
+      },
+      "values": {
+        "title": "Separate batteries, liquids and sharp items",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 109,
+        "status": "PLANNED",
+        "notes": "Camera, power banks and spare batteries in carry-on. Large liquids and sharp items in checked bags."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "e401801b-9f87-5080-8f9d-9e1099586c47",
+      "label": "Prepare passports, tickets and lounge passes",
+      "match": {
+        "title": "Prepare passports, tickets and lounge passes"
+      },
+      "values": {
+        "title": "Prepare passports, tickets and lounge passes",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 110,
+        "status": "PLANNED",
+        "notes": "Keep documents accessible. Download Priority Pass details and any paid vouchers offline."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "9c77dece-d05f-5f47-ac66-3cc175256d00",
+      "label": "Recheck FTI-TTP and charge both phones",
+      "match": {
+        "title": "Recheck FTI-TTP and charge both phones"
+      },
+      "values": {
+        "title": "Recheck FTI-TTP and charge both phones",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 111,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "9a008804-4b8e-5a4f-9197-aee20e291b6b",
+      "label": "Verify checkout and the A21 stop",
+      "match": {
+        "title": "Verify checkout and the A21 stop"
+      },
+      "values": {
+        "title": "Verify checkout and the A21 stop",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 112,
+        "status": "PLANNED",
+        "notes": "Have the taxi and Airport Express fallback ready."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "f1c964c5-c869-5dc9-a0af-64c08f8a0c42",
+      "label": "Confirm pickup arrangements in Bengaluru",
+      "match": {
+        "title": "Confirm pickup arrangements in Bengaluru"
+      },
+      "values": {
+        "title": "Confirm pickup arrangements in Bengaluru",
+        "group_name": "Return preparation",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-01",
+        "sort_order": 113,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "95408ec2-6eda-5a09-9cd4-d8865552ef74",
+      "label": "Air Suvidha 2.0",
+      "match": {
+        "title": "Air Suvidha 2.0"
+      },
+      "values": {
+        "title": "Air Suvidha 2.0",
+        "group_name": "Hong Kong departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 114,
+        "status": "PLANNED",
+        "remind_at": "2027-01-02T00:00:00+00:00",
+        "notes": "Check the official portal before checkout and prepare both declarations if still required. Include Hong Kong, Macau and relevant transit history. Use VN983 to Bengaluru, 22:25 IST. The 24-hour window starts at 00:55 HKT on 2 Jan (1 Jan 22:25 IST / 23:55 ICT). Use only the free official portal."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "04c619b9-a54c-5257-b929-05a9782b819b",
+      "label": "Submit and save Harshith’s declaration offline",
+      "match": {
+        "title": "Submit and save Harshith’s declaration offline"
+      },
+      "values": {
+        "title": "Submit and save Harshith’s declaration offline",
+        "group_name": "Hong Kong departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 115,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "d7798617-2c12-5789-999c-9b6a3756f052",
+      "label": "Submit and save Meghana’s declaration offline",
+      "match": {
+        "title": "Submit and save Meghana’s declaration offline"
+      },
+      "values": {
+        "title": "Submit and save Meghana’s declaration offline",
+        "group_name": "Hong Kong departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 116,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "d4b48a53-fc43-57ab-81d1-5417e3a4a806",
+      "label": "Check both BLR tags and retain receipts",
+      "match": {
+        "title": "Check both BLR tags and retain receipts"
+      },
+      "values": {
+        "title": "Check both BLR tags and retain receipts",
+        "group_name": "Hong Kong departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 117,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "9e005aee-0d99-593a-83af-24b05aa0c589",
+      "label": "Verify both return boarding passes per person",
+      "match": {
+        "title": "Verify both return boarding passes per person"
+      },
+      "values": {
+        "title": "Verify both return boarding passes per person",
+        "group_name": "Hong Kong departure",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 118,
+        "status": "PLANNED",
+        "notes": "Check seats, gates and boarding times before leaving the counter."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "cce0e96c-c8b2-5f6a-bf24-595b01f14f2d",
+      "label": "Confirm separate lounge admission",
+      "match": {
+        "title": "Confirm separate lounge admission"
+      },
+      "values": {
+        "title": "Confirm separate lounge admission",
+        "group_name": "Hong Kong departure",
+        "kind": "OTHER",
+        "priority": "OPTIONAL",
+        "planned_day": "2027-01-02",
+        "sort_order": 119,
+        "status": "PLANNED",
+        "notes": "Use individual complimentary access if available. Skip if short of time."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "23bc3de7-a6b1-5c25-be61-78313466d28e",
+      "label": "Check the VN983 gate and boarding time",
+      "match": {
+        "title": "Check the VN983 gate and boarding time"
+      },
+      "values": {
+        "title": "Check the VN983 gate and boarding time",
+        "group_name": "Hanoi return transit",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 120,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "1e6ef51f-654b-58ee-83a7-3d893edb53d6",
+      "label": "Check lounge entry before paying",
+      "match": {
+        "title": "Check lounge entry before paying"
+      },
+      "values": {
+        "title": "Check lounge entry before paying",
+        "group_name": "Hanoi return transit",
+        "kind": "OTHER",
+        "priority": "OPTIONAL",
+        "planned_day": "2027-01-02",
+        "sort_order": 121,
+        "status": "PLANNED",
+        "notes": "Confirm time, price and both admissions. Show passes and vouchers. Skip if delayed."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "0734ffd8-cd80-569e-82fa-016a0e3c341e",
+      "label": "Have health confirmations and FTI-TTP status ready",
+      "match": {
+        "title": "Have health confirmations and FTI-TTP status ready"
+      },
+      "values": {
+        "title": "Have health confirmations and FTI-TTP status ready",
+        "group_name": "Bengaluru arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 122,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "76941b6f-5044-571d-b7f5-45fe675fe0a1",
+      "label": "Inspect both checked bags",
+      "match": {
+        "title": "Inspect both checked bags"
+      },
+      "values": {
+        "title": "Inspect both checked bags",
+        "group_name": "Bengaluru arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 123,
+        "status": "PLANNED",
+        "notes": "Report damage or missing bags before leaving baggage claim."
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "2d63a057-9af4-5e25-ab08-37224d5d1f15",
+      "label": "Keep receipts and declare applicable goods",
+      "match": {
+        "title": "Keep receipts and declare applicable goods"
+      },
+      "values": {
+        "title": "Keep receipts and declare applicable goods",
+        "group_name": "Bengaluru arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 124,
+        "status": "PLANNED"
+      }
+    },
+    {
+      "table": "checklist_items",
+      "id": "29377a10-e71d-50e1-bcd4-a355f5653b87",
+      "label": "Confirm the cab after bag collection",
+      "match": {
+        "title": "Confirm the cab after bag collection"
+      },
+      "values": {
+        "title": "Confirm the cab after bag collection",
+        "group_name": "Bengaluru arrival",
+        "kind": "OTHER",
+        "priority": "MUST",
+        "planned_day": "2027-01-02",
+        "sort_order": 125,
+        "status": "PLANNED",
+        "notes": "Allow extra time for the overnight Trumpet Flyover diversions."
+      }
+    }
+  ]
+}

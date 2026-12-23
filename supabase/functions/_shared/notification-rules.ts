@@ -2,7 +2,7 @@ export type NotificationPreference = Record<string, unknown> | undefined;
 
 export function preferenceAllows(type: string, preference?: NotificationPreference) {
   if (!preference) return type !== "LOW_WALLET";
-  const column: Record<string, string> = { MORNING_SUMMARY: "morning_summary", LEAVE_SOON: "leave_soon", OVERDUE_ITEM: "overdue_item", END_OF_DAY: "end_of_day", BUDGET_WARNING: "budget_warning", BOOKING_REMINDER: "booking_reminder", LOW_WALLET: "low_wallet" };
+  const column: Record<string, string> = { MORNING_SUMMARY: "morning_summary", LEAVE_SOON: "leave_soon", OVERDUE_ITEM: "overdue_item", END_OF_DAY: "end_of_day", BUDGET_WARNING: "budget_warning", BOOKING_REMINDER: "booking_reminder", CHECKLIST_REMINDER: "booking_reminder", LOW_WALLET: "low_wallet" };
   const key = column[type];
   return key ? preference[key] !== false : true;
 }
@@ -52,4 +52,35 @@ export function dailySummaryCandidates(context: DailySummaryContext): Notificati
     return [{ type: "END_OF_DAY", title: "Review today", body: `${count} ${noun} still ${count === 1 ? "needs" : "need"} a decision. Mark done, move, skip, or leave unresolved.`, dedupeKey: `review:${context.date}`, url: `/plan?date=${context.date}` }];
   }
   return [];
+}
+
+export function checklistReminder(item: { id: string; title: string; remind_at: string; status: string }, now: Date): NotificationCandidate[] {
+  const age = now.getTime() - Date.parse(item.remind_at);
+  if (item.status !== "PLANNED" || !(age >= 0 && age < 30 * 60_000)) return [];
+  return [{
+    type: "CHECKLIST_REMINDER", entityId: item.id, title: item.title, body: "Open the checklist for details.",
+    dedupeKey: `checklist:${item.id}:${item.remind_at}`, url: `/checklist?focus=${item.id}`,
+  }];
+}
+
+export function zonedParts(date: Date, timeZone: string) {
+  const parts = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(date);
+  const get = (type: Intl.DateTimeFormatPartTypes) => parts.find((part) => part.type === type)?.value ?? "00";
+  return { date: `${get("year")}-${get("month")}-${get("day")}`, minutes: Number(get("hour")) * 60 + Number(get("minute")) };
+}
+
+export function timeToMinutes(value: string) {
+  const [hours, minutes] = value.slice(0, 5).split(":").map(Number);
+  return hours * 60 + minutes;
+}
+
+export function activityDeadline(item: {
+  planned_start_time?: string | null; planned_end_time?: string | null; expected_duration_minutes?: number | null;
+  details?: { endTimezone?: string } | null;
+}) {
+  const start = item.planned_start_time ? timeToMinutes(item.planned_start_time) : null;
+  if (start !== null && (item.details?.endTimezone || !item.planned_end_time)) return start + (item.expected_duration_minutes ?? 0);
+  if (!item.planned_end_time) return null;
+  const end = timeToMinutes(item.planned_end_time);
+  return start !== null && end < start ? end + 1440 : end;
 }

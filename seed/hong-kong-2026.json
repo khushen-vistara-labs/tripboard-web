@@ -916,28 +916,36 @@
       "date": "2026-12-24",
       "title": "Vietnam Airlines VN982: Bengaluru to Hanoi (transit)",
       "type": "transport",
-      "start": "23:35",
-      "durationMinutes": 285,
+      "start": "23:40",
+      "durationMinutes": 275,
       "priority": "MUST",
       "sequence": 1,
-      "transportInstructions": "Departs Bengaluru Kempegowda International Airport, Terminal 2, at 23:35 on 24 Dec (arrives Hanoi Noi Bai Terminal 2 at 05:50 on 25 Dec). Economy Lite; seat 14E; one checked bag. Hindu meal request confirmed. This is the first leg of the Hong Kong journey, with a Hanoi transit, not a separate booking.",
+      "transportInstructions": "BLR T2 · 24 Dec 23:40 IST → HAN T2 · 25 Dec 05:45 ICT. Harshith 16E, Meghana 16G. Economy Lite. Hindu meal request confirmed. Hanoi transit 4h 45m.",
       "timingType": "FIXED",
-      "bookingKey": "flight-vn982"
+      "bookingKey": "flight-vn982",
+      "end": "05:45",
+      "details": {
+        "timezone": "Asia/Kolkata",
+        "endTimezone": "Asia/Ho_Chi_Minh"
+      }
     },
     {
       "date": "2026-12-25",
       "title": "Vietnam Airlines VN592: Hanoi to Hong Kong",
       "type": "transport",
-      "start": "10:35",
+      "start": "10:30",
       "end": "13:30",
-      "durationMinutes": 115,
+      "durationMinutes": 120,
       "priority": "MUST",
       "sequence": 0,
       "placeKey": "hkg-airport",
-      "transportInstructions": "Depart Hanoi Noi Bai International Airport, Terminal 2, at 10:35; arrive Hong Kong International Airport, Terminal 1, at 13:30. Economy Lite; seat 30A; one checked bag. Seafood meal request confirmed. Continuation of the Bengaluru → Hanoi → Hong Kong journey.",
+      "transportInstructions": "HAN T2 · 10:30 ICT → HKG T1 · 13:30 HKT. Harshith 37G, Meghana 37E. Economy Lite. Seafood meal request confirmed.",
       "timingType": "FIXED",
       "bookingKey": "flight-vn592",
-      "details": {}
+      "details": {
+        "timezone": "Asia/Ho_Chi_Minh",
+        "endTimezone": "Asia/Hong_Kong"
+      }
     },
     {
       "date": "2026-12-25",
@@ -3877,13 +3885,13 @@
       "date": "2027-01-02",
       "title": "A21 Yau Ma Tei → Hong Kong International Airport",
       "type": "transport",
-      "start": "10:00",
-      "end": "11:20",
-      "durationMinutes": 80,
+      "start": "09:30",
+      "end": "11:15",
+      "durationMinutes": 105,
       "priority": "MUST",
       "sequence": 20,
       "placeKey": "hkg-airport",
-      "transportInstructions": "Leave approximately 4h15–4h30 before flight departure. Target airport around 3 hours before departure. Taxi to Kowloon Station + Airport Express is the backup if timing/traffic/luggage requires it.",
+      "transportInstructions": "Walk to the A21 stop at 09:30. Aim to board by 09:45 and reach T1 between 10:50 and 11:15 HKT. If holiday traffic or delays threaten check-in, take a taxi to Kowloon Station for Airport Express or go directly by taxi with luggage.",
       "estimatedCost": 69.2,
       "estimatedCostCurrency": "HKD",
       "estimatedCostScope": "PARTY",
@@ -3926,24 +3934,35 @@
       "title": "Vietnam Airlines VN593: Hong Kong to Hanoi (transit)",
       "type": "transport",
       "start": "14:30",
-      "end": "15:40",
-      "durationMinutes": 130,
+      "end": "15:45",
+      "durationMinutes": 135,
       "priority": "MUST",
       "sequence": 30,
       "placeKey": "hkg-airport",
-      "transportInstructions": "Depart Hong Kong International Airport, Terminal 1, at 14:30; arrive Hanoi Noi Bai International Airport, Terminal 2, at 15:40. Economy Classic; seat 14B; one checked bag. Seafood meal request confirmed. Hanoi is a transit stop, not a separate booking.",
-      "bookingKey": "flight-vn593"
+      "transportInstructions": "HKG T1 · 14:30 HKT → HAN T2 · 15:45 ICT. Harshith 14B, Meghana 14A. Economy Classic. Seafood meal request confirmed. Hanoi transit 3h 05m.",
+      "bookingKey": "flight-vn593",
+      "timingType": "FIXED",
+      "details": {
+        "timezone": "Asia/Hong_Kong",
+        "endTimezone": "Asia/Ho_Chi_Minh"
+      }
     },
     {
       "date": "2027-01-02",
       "title": "Vietnam Airlines VN983: Hanoi to Bengaluru",
       "type": "transport",
-      "start": "19:10",
-      "durationMinutes": 285,
+      "start": "18:50",
+      "durationMinutes": 305,
       "priority": "MUST",
       "sequence": 40,
-      "transportInstructions": "Depart Hanoi Noi Bai International Airport, Terminal 2, at 19:10; arrive Bengaluru Kempegowda International Airport, Terminal 2, at 22:25 local time. Economy Classic; one checked bag. Final leg of the Hong Kong → Hanoi → Bengaluru return journey.",
-      "bookingKey": "flight-vn983"
+      "transportInstructions": "HAN T2 · 18:50 ICT → BLR T2 · 22:25 IST. Harshith 15G, Meghana 15E. Economy Classic.",
+      "bookingKey": "flight-vn983",
+      "end": "22:25",
+      "timingType": "FIXED",
+      "details": {
+        "timezone": "Asia/Ho_Chi_Minh",
+        "endTimezone": "Asia/Kolkata"
+      }
     }
   ],
   "accounts": [
@@ -3993,18 +4012,20 @@
       "type": "FLIGHT",
       "title": "Vietnam Airlines VN982 Bengaluru → Hanoi",
       "provider": "Vietnam Airlines",
-      "startsAt": "2026-12-24T23:35:00+05:30",
-      "endsAt": "2026-12-25T05:50:00+07:00",
-      "status": "CONFIRMED"
+      "startsAt": "2026-12-24T23:40:00+05:30",
+      "endsAt": "2026-12-25T05:45:00+07:00",
+      "status": "CONFIRMED",
+      "timezone": "Asia/Kolkata"
     },
     {
       "key": "flight-vn592",
       "type": "FLIGHT",
       "title": "Vietnam Airlines VN592 Hanoi → Hong Kong",
       "provider": "Vietnam Airlines",
-      "startsAt": "2026-12-25T10:35:00+07:00",
+      "startsAt": "2026-12-25T10:30:00+07:00",
       "endsAt": "2026-12-25T13:30:00+08:00",
-      "status": "CONFIRMED"
+      "status": "CONFIRMED",
+      "timezone": "Asia/Ho_Chi_Minh"
     },
     {
       "key": "flight-vn593",
@@ -4012,17 +4033,19 @@
       "title": "Vietnam Airlines VN593 Hong Kong → Hanoi",
       "provider": "Vietnam Airlines",
       "startsAt": "2027-01-02T14:30:00+08:00",
-      "endsAt": "2027-01-02T15:40:00+07:00",
-      "status": "CONFIRMED"
+      "endsAt": "2027-01-02T15:45:00+07:00",
+      "status": "CONFIRMED",
+      "timezone": "Asia/Hong_Kong"
     },
     {
       "key": "flight-vn983",
       "type": "FLIGHT",
       "title": "Vietnam Airlines VN983 Hanoi → Bengaluru",
       "provider": "Vietnam Airlines",
-      "startsAt": "2027-01-02T19:10:00+07:00",
+      "startsAt": "2027-01-02T18:50:00+07:00",
       "endsAt": "2027-01-02T22:25:00+05:30",
-      "status": "CONFIRMED"
+      "status": "CONFIRMED",
+      "timezone": "Asia/Ho_Chi_Minh"
     },
     {
       "key": "hotel-bridal-tea-house",

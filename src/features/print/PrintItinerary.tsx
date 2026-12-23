@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowLeft, Printer } from "lucide-react";
 import type { Booking, ItineraryItem } from "../../types/domain";
+import { zoneLabel } from "../../lib/dates/trip-time";
 import { formatDuration } from "../../lib/dates/duration";
 import { bookingStatus, calendarDate, itineraryDays, journeyTime, travelArrangements, travellerNames, visitFacts, type PrintData, type PrintFormat } from "./itinerary";
 
@@ -51,7 +52,7 @@ export function PrintItinerary({ data, format, preview, notice }: { data: PrintD
       {visitor && journeys.length > 0 && <section className="paper-section"><h2>Travel arrangements</h2>
         <dl className="paper-rows">{journeys.map(({ booking, item }) => <div key={booking.id}>
           <dt>{journeyTime(booking, item, data.trip.timezone)}</dt>
-          <dd>{booking.title}{item?.plannedEndTime && <span className="paper-status"> · arrives {item.plannedEndTime.slice(0, 5)}</span>} <span className="paper-status">· {bookingStatus(booking)}</span></dd>
+          <dd>{booking.title}{item?.plannedEndTime && <span className="paper-status"> · arrives {item.plannedEndTime.slice(0, 5)} {zoneLabel(item.details?.endTimezone)}{item.plannedStartTime && item.plannedEndTime < item.plannedStartTime ? " (+1)" : ""}</span>} <span className="paper-status">· {bookingStatus(booking)}</span></dd>
         </div>)}</dl>
       </section>}
       {visitor ? <section className="paper-section"><h2>Day-by-day itinerary</h2>
@@ -78,7 +79,9 @@ function detailText(value: string) {
 
 function DetailedStop({ item, place, booking }: { item: ItineraryItem; place?: string; booking?: Booking }) {
   const d = item.details;
-  const clock = [item.plannedStartTime, item.plannedEndTime].filter((t): t is string => Boolean(t)).map((t) => t.slice(0, 5)).join("–");
+  const overnight = item.plannedStartTime && item.plannedEndTime && item.plannedEndTime < item.plannedStartTime;
+  const clock = [item.plannedStartTime && [item.plannedStartTime.slice(0, 5), zoneLabel(d?.timezone)].join(" ").trim(),
+    item.plannedEndTime && [item.plannedEndTime.slice(0, 5), zoneLabel(d?.endTimezone), overnight && "(+1)"].filter(Boolean).join(" ")].filter(Boolean).join("–");
   const description = [...new Set([item.description, item.transportInstructions, d?.quickNote].filter((v): v is string => Boolean(v)))];
   const instructions = description.join(" ").toLowerCase();
   const extra = (text?: string) => text && !instructions.includes(text.trim().toLowerCase().replace(/[.!]$/, "")) ? text : undefined;

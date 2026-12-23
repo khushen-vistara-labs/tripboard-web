@@ -26,7 +26,7 @@ export function bookingShortcuts(data: LinkData) {
     const activity = data.itinerary.filter((i) => i.bookingId === booking.id)
       .sort((a, b) => a.date.localeCompare(b.date) || a.sequence - b.sequence)[0];
     const place = placeForBooking(data.places, booking.id, activity?.placeId);
-    const date = activity?.date ?? (booking.startsAt ? DateTime.fromISO(booking.startsAt, { zone: data.trip.timezone }).toISODate() : null);
+    const date = activity?.date ?? (booking.startsAt ? DateTime.fromISO(booking.startsAt, { zone: booking.timezone ?? data.trip.timezone }).toISODate() : null);
     const skypark = booking.provider?.includes("Skypark Macau Tower");
     const slot = skypark && booking.startsAt ? [booking.startsAt, booking.endsAt]
       .filter((time): time is string => Boolean(time))

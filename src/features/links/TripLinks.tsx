@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { itineraryDate } from "../../lib/dates/trip-time";
 import { DateTime } from "luxon";
 import { ExternalLink, Search } from "lucide-react";
 import type { TripBoardData } from "../trip/use-tripboard-data";
@@ -22,7 +23,7 @@ export function TripLinks({ data, onOpenTicket }: { data: TripBoardData; onOpenT
     const timer = window.setInterval(() => setNow(Date.now()), 30_000);
     return () => window.clearInterval(timer);
   }, []);
-  const today = data.demoMode ? "2026-12-28" : DateTime.fromMillis(now, { zone: data.trip.timezone }).toISODate()!;
+  const today = data.demoMode ? "2026-12-28" : itineraryDate(DateTime.fromMillis(now, { zone: data.trip.timezone }), data.itinerary);
   const thisTrip = data.trip.id === hongKongTripId || data.demoMode;
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const matches = (text: string) => terms.every((term) => text.toLowerCase().includes(term));

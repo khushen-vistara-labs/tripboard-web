@@ -77,7 +77,7 @@ export function buildSearchDocuments(data: SearchData, screen: AppScreen, todayD
     const booking = bookings.get(id ?? "");
     return booking ? fields({ booking: booking.title, provider: booking.provider, reference: booking.reference, location: booking.location, bookingNotes: booking.notes, travellers: booking.travellers, files: booking.files.map((file) => file.name) }) : [];
   };
-  const onDate = (timestamp?: string) => timestamp ? DateTime.fromISO(timestamp, { zone: data.trip.timezone }).toISODate() ?? undefined : undefined;
+  const onDate = (timestamp?: string, zone = data.trip.timezone) => timestamp ? DateTime.fromISO(timestamp, { zone }).toISODate() ?? undefined : undefined;
 
   if (["today", "plan", "overview"].includes(screen)) {
     for (const day of data.days) {
@@ -102,7 +102,7 @@ export function buildSearchDocuments(data: SearchData, screen: AppScreen, todayD
   if (["today", "checklist"].includes(screen)) {
     for (const item of data.checklist) {
       if (screen === "today" && item.plannedDay !== todayDate) continue;
-      documents.push({ id: `checklist:${item.id}`, title: item.title, kind: "Checklist item", date: item.plannedDay, fields: [...fields({ description: item.description, notes: item.notes, kind: item.kind, priority: item.priority, status: item.status, date: dateText(item.plannedDay), neighbourhood: item.neighbourhood, dietaryWarning: item.dietaryWarning }), ...placeFields(item.linkedPlaceId)], href: `/checklist?kind=${item.kind}`, action: "Open checklist" });
+      documents.push({ id: `checklist:${item.id}`, title: item.title, kind: "Checklist item", date: item.plannedDay, fields: [...fields({ description: item.description, notes: item.notes, kind: item.kind, priority: item.priority, status: item.status, date: dateText(item.plannedDay), neighbourhood: item.neighbourhood, dietaryWarning: item.dietaryWarning }), ...placeFields(item.linkedPlaceId)], href: item.groupName ? `/checklist?focus=${item.id}` : `/checklist?kind=${item.kind}`, action: "Open checklist" });
     }
   }
 
@@ -123,7 +123,7 @@ export function buildSearchDocuments(data: SearchData, screen: AppScreen, todayD
 
   if (["today", "more", "bookings"].includes(screen)) {
     for (const booking of data.bookings) {
-      const date = onDate(booking.startsAt);
+      const date = onDate(booking.startsAt, booking.timezone);
       if (screen === "today" && date !== todayDate) continue;
       documents.push({ id: `booking:${booking.id}`, title: booking.title, kind: "Booking / document", date, fields: [...bookingFields(booking.id), ...fields({ type: booking.type, date: dateText(date), status: booking.status, amount: booking.amount && `${booking.currency ?? ""} ${booking.amount}` })], href: `/bookings?open=${encodeURIComponent(booking.id)}`, action: "Open record" });
     }

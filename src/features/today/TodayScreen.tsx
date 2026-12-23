@@ -13,6 +13,7 @@ import { MoveItemModal } from "../../components/app/MoveItemModal";
 import { calculateBudgetUsage } from "../budgets/usage";
 import { formatDuration } from "../../lib/dates/duration";
 import { SectionSearch } from "../search/SectionSearch";
+import { itineraryDate, zoneLabel } from "../../lib/dates/trip-time";
 import { greetingForHour } from "./greeting";
 
 export function TodayScreen({ data }: { data: TripBoardData }) {
@@ -26,7 +27,7 @@ export function TodayScreen({ data }: { data: TripBoardData }) {
   }, []);
   const now = DateTime.fromMillis(nowMillis).setZone(data.trip.timezone);
   const greeting = greetingForHour(now.hour);
-  const viewDate = data.demoMode ? "2026-12-28" : now.toISODate()!;
+  const viewDate = data.demoMode ? "2026-12-28" : itineraryDate(now, data.itinerary);
   const today = data.itinerary.filter((item) => item.date === viewDate).sort((a, b) => a.sequence - b.sequence);
   const pending = today.filter((item) => item.status === "PLANNED" || item.status === "MOVED");
   const completed = today.filter((item) => item.status === "COMPLETED").length;
@@ -56,14 +57,18 @@ export function TodayScreen({ data }: { data: TripBoardData }) {
     </div>
     <div className="progress-track" aria-label={`${completed} of ${today.length} itinerary items completed`}><span style={{ width: `${today.length ? (completed / today.length) * 100 : 0}%` }}/></div>
 
+    {data.checklist.filter((item) => item.status === "PLANNED" && item.remindAt && item.plannedDay === viewDate).map((item) =>
+      <section key={item.id} className="panel guide-reminder"><Bell size={16}/><div><strong>{item.title}</strong>
+        <p>{DateTime.fromISO(item.remindAt!, { zone: data.trip.timezone }).toFormat("HH:mm")} {zoneLabel(data.trip.timezone)}</p></div>
+        <a href={`/checklist?focus=${item.id}`}>Checklist <ChevronRight size={14}/></a></section>)}
     {next ? <article className="next-card">
       <div className="next-card-main">
         <div className="next-label"><span className="pulse"/> UP NEXT</div>
-        <p className="next-time">{displayTime(next.plannedStartTime)}</p>
+        <p className="next-time">{displayTime(next.plannedStartTime)} {zoneLabel(next.details?.timezone)}</p>
         <h3>{next.title}</h3>
         <p className="next-meta">{next.description ?? `${formatDuration(next.expectedDurationMinutes ?? 60)} · ${next.type}`}</p>
         {next.recommendedDepartureTime && <div className="leave-row"><span className="leave-icon"><Navigation size={15}/></span><div><small>RECOMMENDED DEPARTURE</small><strong>Leave by {displayTime(next.recommendedDepartureTime)}</strong></div><span className="countdown">in 42 min</span></div>}
-        {next.transportInstructions && <p className="transport-note"><Map size={14}/>{next.transportInstructions}</p>}
+        {next.transportInstructions && next.transportInstructions !== next.description && <p className="transport-note"><Map size={14}/>{next.transportInstructions}</p>}
         <div className="primary-actions">
           <button className="primary" onClick={() => void data.completeItinerary(next.id)}><Check size={16}/> Mark done</button>
           <button onClick={() => next.mapsUrl && window.open(next.mapsUrl, "_blank", "noopener,noreferrer")} disabled={!next.mapsUrl}><Navigation size={15}/> Directions</button>
@@ -86,7 +91,7 @@ export function TodayScreen({ data }: { data: TripBoardData }) {
       <section className="panel schedule-panel">
         <div className="panel-heading"><h3>Coming up</h3><a href="/plan">View full plan <ChevronRight size={13}/></a></div>
         <div className="schedule-list">{pending.slice(1, 5).map((item) => <article key={item.id} className="schedule-item">
-          <time>{displayTime(item.plannedStartTime)}</time><span className={`timeline-dot priority-${item.priority.toLowerCase()}`}/><div><strong>{item.title}</strong><p>{formatDuration(item.expectedDurationMinutes ?? 60)} · {item.priority}</p></div>
+          <time>{displayTime(item.plannedStartTime)} {zoneLabel(item.details?.timezone)}</time><span className={`timeline-dot priority-${item.priority.toLowerCase()}`}/><div><strong>{item.title}</strong><p>{formatDuration(item.expectedDurationMinutes ?? 60)} · {item.priority}</p></div>
           <button onClick={() => void data.completeItinerary(item.id)} aria-label={`Mark ${item.title} done`}><Check size={17}/></button>
         </article>)}{pending.length <= 1 && <div className="mini-empty">Nothing else scheduled today.</div>}</div>
       </section>
